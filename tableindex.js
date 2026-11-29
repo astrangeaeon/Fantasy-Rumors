@@ -437,6 +437,8 @@ const tables = {
 	{ value: " who performed their dawn ablutions with ${huntingmonster_singular} blood,", weight: 1 },
 	{ value: " who stood up next to mountains and chopped them down with the edge of their hand,", weight: 1 },
 	{ value: " who called the baby ugly,", weight: 1 },
+	{ value: " who purged the realm of ${huntingmonster} to astonish the world,", weight: 1 },
+	{ value: " whose name appears 226 times in the Annals of Human Cruelty,", weight: 1 },
   ],
 
   hundred_words: [
@@ -1170,6 +1172,7 @@ const tables = {
     { value: "usury", weight: 1 },
     { value: "vandalism", weight: 1 },
     { value: "plagiarism", weight: 1 },
+	{ value: "sabotage", weight: 1 },
   ],
 
   culprit: [
@@ -2224,6 +2227,7 @@ const tables = {
 	{ value: "a race of miniature ${humanoids_nonhuman} who live on the back of ${a:AnimalCanine} in ${foreignland}", weight: 1 },
 	{ value: "a tiny knight known as the Knight of the Thimble who wore a thimble for a helmet", weight: 1 },
 	{ value: "${a:daemontype} daemon outfitted as a knight who hunts his own kind", weight: 1 },
+	{ value: "caverns under the earth where strange creatures slumber until the end of the world awakens them", weight: 1 },
   ],
 
   feature: [
@@ -2532,6 +2536,8 @@ const tables = {
 	{ value: "failing to ring the bell of warning when ${huntingmonster} approached the walls of ${urbn_cityname} under cover of darkness", weight: 1 },
 	{ value: "trespassing in the sacred ${landscape_types} of ${a:maneating} blessed by Law", weight: 1 },
 	{ value: "calling the divine ${po:FantasyGodNameFemale} baby ugly", weight: 1 },
+	{ value: "extinguishing the Lamp of Bliss in the Chamber of Felicity", weight: 1 },
+	{ value: "befouling the Lake of Dreams", weight: 1 },
   ],
 
   hero_fate: [
@@ -3698,6 +3704,7 @@ const tables = {
 	{ value: "the locals still tell tales of the deeds and exploits of the heroes of an earlier age, like when ${heroes_and_villains} ${tale_of_old}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, believes cities like ${urbn_cityname} are desperate warrens peopled solely by worshippers of gold and stranglers of the weak", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been known to ${mindaltering} at ${boundary_times} in their ${local_domestic_spaces} to make theosophical ventures into the garden of esoteric knowledge", weight: 1 },
+	{ value: "${a:fairy_folk} fell in love with ${a:QuickNPCJob} and carried them off to the enchanted ${otherworld_names}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -4367,6 +4374,7 @@ const tables = {
 	{ value: "${a:monsterA} on the ${floors} floor wears the ${Metallic} key to a forgotten workshop of ${vancian_wizards} on a chain around its neck", weight: 1 },
 	{ value: "${monstertype} guards the skeleton of Saint ${SaintName}, whose bones have slowly transformed into ${Jewels} after they were martyred by being ${martyrdom} ${when} ago", weight: 1 },
 	{ value: "a strange creature that looks vaguely like an upside-down ${AnimalMain} and smells like ${Smells_Bad} is a devout follower of ${FantasyGods}", weight: 1 },
+	{ value: "${a:humanoid_monsters} known to wield ${a:Weapons} forged in the Hell ${hell_names} by demon elf-smiths guards a stairway, challenging all comers to a blood-duel", weight: 1 },
   ],
   
   monster_hybrid: [
@@ -6489,6 +6497,7 @@ trap_location: [
 	{ value: "Gemblours", weight: 1 },
 	{ value: "Kedron", weight: 1 },
 	{ value: "Oliban", weight: 1 },
+	{ value: "Mommur", weight: 1 },
   ],
 //need to overhaul nicknames, city of the x, jewels, masked beggars, and just more specific nouns like of color silk, of infrastructure, urbnplace plural, etc
   urbn_citynickname: [
@@ -7045,6 +7054,8 @@ trap_location: [
 	{ value: "the great artist ${artists}, said to also be ${a:criminal_singular},", weight: 1 },
 	{ value: "a neutral colporteur with books about the divine ${RealGods} and saints like Saint ${SaintName} as well as tomes about the daemon lord ${DemonName} and infernal ${military_rank}s with names like ${LowerRankedDemonName}", weight: 1 },
 	{ value: "a master of bowing and handclaspings", weight: 1 },
+	{ value: "an ambassador from the Hell ${hell_names}", weight: 1 },
+	{ value: "the Prince of Ghost Country", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -9754,6 +9765,7 @@ trap_location: [
     { value: "best", weight: 1 },
 	{ value: "worst", weight: 1 },
 	{ value: "most original", weight: 1 },
+	{ value: "falsest", weight: 1 },
   ],
   
    triad_person_claim: [
@@ -9763,6 +9775,7 @@ trap_location: [
 	{ value: "dressers", weight: 1 },
 	{ value: "${MusicalInstrument} players", weight: 5 },
 	{ value: "${QuickNPCJobMid}s", weight: 3 },
+	{ value: "knaves", weight: 1 },
   ],
   
   triad_person_scope: [
@@ -9853,6 +9866,7 @@ trap_location: [
 	{ value: "died, struck blind by unicorns", weight: 1 },
 	{ value: "beheld the nude form of the goddess ${FantasyGodNameFemale} and vanished from the realms of men", weight: 1 },
 	{ value: "was stomped to pulp by the bull god's hooves", weight: 1 },
+	{ value: "was devoured by both a leopard and a lion", weight: 1 },
 ],
 
 cod_ose: [
@@ -12288,6 +12302,7 @@ ship_type: [
 	{ value: "a dark lantern", weight: 1 },
 	{ value: "the ring of protection", weight: 1 },
 	{ value: "an oracle small enough to live in ${a:liquid_containers_personal}", weight: 1 },
+	{ value: "${a:AnimalHorseType} that can stretch to accommodate up to 4 riders", weight: 1 },
   ],
   
   undead: [
@@ -13672,6 +13687,7 @@ door_type: [
 	{ value: "with no hope for the throne have decided to swell the world's roster of ${QuickNPCJobExotic}s", weight: 1 },
 	{ value: "have taken to wearing ${duo_clothing_adj} ${Colors} ${duo_clothing}", weight: 1 },
 	{ value: "sleep in stone sepulchres dreaming of ${creepyvillain}", weight: 1 },
+	{ value: "dwell in the labyrinthine series of cave tunnels the ancient ${ancientpeople} called the Paradise of Serpents", weight: 1 },
   ],
   
   dragon_name: [
@@ -14083,6 +14099,7 @@ door_type: [
 	{ value: "real ${trap_builder} have moved into the picturesque artifical ruins on the grounds of the baron's ${aristocratic_home}", weight: 1 },
 	{ value: "the nearby farms have been mysteriously abandoned, threatening the city with famine", weight: 1 },
 	{ value: "${FantasyNameMale} the great ${criminal_singular} was captured and sentenced to hang, but the sentence was poorly executed, and so by law he was let go and remains at large", weight: 1 },
+	{ value: "the People of the ${uc:landscape_types_basic_singular} who live outside the city have been encouraging ${crime_singular} to further their revolutionary political goals", weight: 1 },
   ],
   
   damaged_city_thing: [
