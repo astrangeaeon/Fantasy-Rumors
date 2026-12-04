@@ -439,6 +439,7 @@ const tables = {
 	{ value: " who called the baby ugly,", weight: 1 },
 	{ value: " who purged the realm of ${huntingmonster} to astonish the world,", weight: 1 },
 	{ value: " whose name appears 226 times in the Annals of Human Cruelty,", weight: 1 },
+	{ value: " who spent their ${season}s in ${foreign_adj}${foreignland},", weight: 1 },
   ],
 
   hundred_words: [
@@ -914,6 +915,7 @@ const tables = {
     { value: "to honor the Lords of ${slumberplace}", weight: 1 },
     { value: "to rival ${landmark_manmade}", weight: 1 },
 	{ value: "to atone for their great sins during the war", weight: 1 },
+	{ value: "to forge a weapon giants and sorcerers could not withstand", weight: 1 },
   ],
 
   coveringthing: [
@@ -2400,6 +2402,7 @@ const tables = {
 	{ value: "vegetable seeds are placed in the mouths of the dead that grow into communal crops called graveyard ${FantasyMeal_Vegetable} or the like", weight: 1 },
 	{ value: "the dead are clothed in feathers like birds", weight: 1 },
 	{ value: "bodies are buried standing up, not at rest", weight: 1 },
+	{ value: "tombs contain artifical stone skeletons, each individual bone carefully carved and polished", weight: 1 },
   ],
 
   geas: [
@@ -2659,6 +2662,7 @@ const tables = {
 	{ value: "during the Age of the Black Moon", weight: 1 },
 	{ value: "back before the city of ${urbn_cityname} was demolished by ${huntingmonster}", weight: 1 },
 	{ value: "during the reign of King ${FantasyNameMale} and Queen ${FantasyNameFemale}", weight: 1 },
+	{ value: "back before Captain ${FantasyLastName} set sail on ${ShipNames} for parts unknown", weight: 1 },
   ],
   
   historicalbuilders: [
@@ -5422,6 +5426,7 @@ const tables = {
 	{ value: "a maelstrom of pleasure", weight: 1 },
 	{ value: "${a:Metallic} eel that swam through ${elemntl_type}", weight: 1 },
 	{ value: "menacing octopus creatures with human hands at the ends of their tentacles", weight: 1 },
+	{ value: "cat-eels and cat-serpents", weight: 1 },
   ],
 
   secret: [
@@ -6545,6 +6550,7 @@ trap_location: [
 	{ value: "Hot Iron", weight: 1 },
 	{ value: "Rascals", weight: 1 },
 	{ value: "${uc:violent_profession_plural}", weight: 1 },
+	{ value: "Grime and Grey-Steel", weight: 1 },
   ],
 
   urbn_danger: [
@@ -12177,6 +12183,7 @@ ship_type: [
 	{ value: "rumored ${aristocratic_quirk}", weight: 2 },
 	{ value: "who made their fortune ${aristocratic_new_money}", weight: 2 },
 	{ value: "who is said to display hunting trophies in their great hall: the skeleton of ${a:AnimalTrophy}, the skins of ${AnimalSnake}s, the preserved body of ${a:AnimalSimian}, and, shown only to special guests, ${aristocratic_head}", weight: 1 },
+	{ value: "whose neighbors' ${aristocratic_home}s are filled with moths and rodents", weight: 1 },
   ],
   
   aristocratic_home: [
@@ -13473,6 +13480,7 @@ door_type: [
 	{ value: "Zilifant", weight: 1 },
 	{ value: "Sesphra of the Dreams", weight: 1 },
 	{ value: "Fizzburp the Gay", weight: 1 },
+	{ value: "Phasellus Vo", weight: 1 },
   ],
   
   handwriting: [
@@ -13587,6 +13595,7 @@ door_type: [
 	{ value: "the scattered bones of ${a:AnimalPredator}", weight: 1 },
 	{ value: "ashes and a broken ${broken_objects}", weight: 2 },
 	{ value: "ogre-sized ${duo_clothing}", weight: 2 },
+	{ value: "skulls with etchings of ${a:AnimalMainExpanded} on them", weight: 1 },
   ],
   
   fetch_quest_object: [
@@ -13815,6 +13824,7 @@ door_type: [
 	{ value: "the ${ancientpeople} being punished for their ${sins} by ${dungeon_mural_divine} in the Hell ${hell_names}", weight: 1 },
 	{ value: "a giant ${AnimalInsect} laying clutches of loathsome eggs in tunnels below the major ${humanoid} cities of the continent", weight: 1 },
 	{ value: "what can only be ${dragon_name}, the blasphemous iridescent wyrm whose black blood taints the golden fields", weight: 1 },
+	{ value: "${dungeon_mural_human_adj} ${humanoids} ${dungeon_mural_human_verb}", weight: 1 },
   ],
   
   dungeon_mural_individual: [
@@ -13928,6 +13938,24 @@ door_type: [
 	{ value: "trapping ${a:dungeon_mural_monster_primal} inside a huge ${Jewel_singular}", weight: 1 },
 	{ value: "leading a parade of ${humanoid_young} away from a vanquished city towards ${a:landscape_types_basic_singular}", weight: 1 },
 	{ value: "playing ${a:MusicalInstrument} deep underground before ${a:dungeon_mural_monster_primal} that slumbers", weight: 1 },
+  ],
+  
+  dungeon_mural_human_adj: [
+    { value: "${Colors}-skinned", weight: 1 },
+	{ value: "wild-haired", weight: 1 },
+	{ value: "barbaric", weight: 1 },
+	{ value: "gaunt", weight: 1 },
+	{ value: "stout", weight: 1 },
+	{ value: "beautiful", weight: 1 },
+  ],
+  
+  dungeon_mural_human_verb: [
+    { value: "playing ${MusicalInstrument}s", weight: 1 },
+	{ value: "dancing ${dance}", weight: 1 },
+	{ value: "building ${a:historicalinfrastructure_singular}", weight: 1 },
+	{ value: "aboard ${a:ship_type}", weight: 1 },
+	{ value: "${flag_extra_humanoids_verb}", weight: 1 },
+	{ value: "${flag_extra_humanoids_verb2} ${a:dungeon_mural_monster_primal}", weight: 1 },
   ],
   
   living_treasure: [
