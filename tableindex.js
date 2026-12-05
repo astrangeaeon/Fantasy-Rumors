@@ -141,6 +141,9 @@ const tables = {
 	{ value: " with its children bald and wrinkled like old men", weight: 1 },
 	{ value: " with its strange tailless ${AnimalPest}s", weight: 1 },
 	{ value: " where it's so cold bread must be chopped with an axe", weight: 1 },
+	{ value: " with its dim purple smell", weight: 1 },
+	{ value: " where the ${landscape_types} smell like ${Smells}", weight: 1 },
+	{ value: " where even the ruins have perished", weight: 1 },
   ],
 
   herdwith: [
@@ -440,6 +443,9 @@ const tables = {
 	{ value: " who purged the realm of ${huntingmonster} to astonish the world,", weight: 1 },
 	{ value: " whose name appears 226 times in the Annals of Human Cruelty,", weight: 1 },
 	{ value: " who spent their ${season}s in ${foreign_adj}${foreignland},", weight: 1 },
+	{ value: " who shown so bright with holy radiance they could be seen by the blind, or those with closed eyes, and through walls,", weight: 1 },
+	{ value: " at whose birth the hungry ravens cawed one to another and welcomed the wolf-eyed child who would cause them to thrive with blood and the flesh of slaughtered men,", weight: 1 },
+	{ value: " who wore fierce slippers into war,", weight: 1 },
   ],
 
   hundred_words: [
@@ -2593,6 +2599,7 @@ const tables = {
 	{ value: "was defeated by ${a:humanoid_monsters} who played ${a:MusicalInstrument} and wore ${a:Colors} ${duo_clothing_singular}", weight: 1 },
 	{ value: "escaped with their life, but none of their luck", weight: 1 },
 	{ value: "learnt a bitter truth from an oracular fish on the ${floors} floor, that they had died ${when} ago, but forgotten, and the memory restored, they watched as their body ${cause_of_death}", weight: 1 },
+	{ value: "was cut to pieces by invisible swords", weight: 1 },
   ],
 
   hero_goal: [
@@ -4270,6 +4277,7 @@ const tables = {
 	{ value: "the Sons of the ${uc:CompassDirectionPrimary}", weight: 1 },
 	{ value: "the Daughters of the ${uc:CompassDirectionPrimary}", weight: 1 },
 	{ value: "the ${tc:guild_adj} ${tc:guild_synonym} of ${tc:QuickNPCJobMid}s", weight: 1 },
+	{ value: "the Cult of the Arrow", weight: 1 },
   ],
 
   membership_initiation: [
@@ -5767,6 +5775,7 @@ const tables = {
 	{ value: "children are given three names at birth, their human name, their ${AnimalMain} name, and their secret name", weight: 1 },
 	{ value: "the people are said to heap praises on those who are as ${animal_analogy_adj} as ${a:animal_analogy_subject}", weight: 1 },
 	{ value: "the people value ${exchangething} more than ${Jewels}, more than good health and long life", weight: 1 },
+	{ value: "members of the Cult of the Arrow practice archery so fanatically that they are probably the best in the world, able to shoot the bow-strings of enemy archers in the first volley", weight: 1 },
   ],
 
   strangenoises: [
@@ -6041,6 +6050,7 @@ const tables = {
 	{ value: "scimitar birds", weight: 1 },
 	{ value: "assassin snails", weight: 1 },
 	{ value: "creeping arms", weight: 1 },
+	{ value: "a pyromedusa whose gaze turns people into fire", weight: 1 },
   ],
   
   
@@ -13137,6 +13147,10 @@ door_type: [
 	{ value: "weighted clothing", weight: 1 },
 	{ value: "wooden swords", weight: 1 },
 	{ value: "ripe ${FantasyMeal_Fruit_plural}", weight: 1 },
+	{ value: "copper coins with holes in them", weight: 1 },
+	{ value: "${AnimalVenomous} venom", weight: 1 },
+	{ value: "opposing ${vehicle}s", weight: 1 },
+	{ value: "trained ${living_treasure_monster}s", weight: 1 },
   ],
   
   former_owner: [
