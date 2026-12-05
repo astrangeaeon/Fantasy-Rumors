@@ -144,6 +144,7 @@ const tables = {
 	{ value: " with its dim purple smell", weight: 1 },
 	{ value: " where the ${landscape_types} smell like ${Smells}", weight: 1 },
 	{ value: " where even the ruins have perished", weight: 1 },
+	{ value: " where they trust the purity of the maze to test the virtue of strangers", weight: 1 },
   ],
 
   herdwith: [
@@ -446,6 +447,7 @@ const tables = {
 	{ value: " who shown so bright with holy radiance they could be seen by the blind, or those with closed eyes, and through walls,", weight: 1 },
 	{ value: " at whose birth the hungry ravens cawed one to another and welcomed the wolf-eyed child who would cause them to thrive with blood and the flesh of slaughtered men,", weight: 1 },
 	{ value: " who wore fierce slippers into war,", weight: 1 },
+	{ value: " who hunted and consumed ${severe_weather}s,", weight: 1 },
   ],
 
   hundred_words: [
@@ -487,6 +489,8 @@ const tables = {
 	{ value: "can grant an audience with the Kings of Sleep", weight: 1 },
 	{ value: "if touched against the skin allows the language of ${AnimalCategory} to be understood", weight: 1 },
 	{ value: "looks like gold under ${light_type}", weight: 1 },
+	{ value: "will burn in a fire producing ${Colors} smoke", weight: 1 },
+	{ value: "can be used in a ritual to summon ${trap_summon} or ${summon_item}, depending on the season", weight: 1 },
   ],
 
   addiction: [
@@ -1570,6 +1574,7 @@ const tables = {
 	{ value: "a magic kangaroo bone", weight: 1 },
 	{ value: "a quiver of arrows blessed by ${a:daemontype} daemon", weight: 1 },
 	{ value: "a powerful wand carved from a branch of ${a:cod_tree_type} tree that was used to kill a snake", weight: 1 },
+	{ value: "a blunt knife of ${DecorativeStone} that gives the wielder uncanny command of ${command_item}", weight: 1 },
   ],
 
   decade_event: [
@@ -2144,6 +2149,7 @@ const tables = {
 	{ value: "eyes full of sullen fire", weight: 1 },
 	{ value: "the Katla mark on the back of their neck", weight: 1 },
 	{ value: "gigantic mirths and gigantic melancholies", weight: 1 },
+	{ value: "a heart filled with rain", weight: 1 },
   ],
 
   fd_tale: [
@@ -2409,6 +2415,7 @@ const tables = {
 	{ value: "the dead are clothed in feathers like birds", weight: 1 },
 	{ value: "bodies are buried standing up, not at rest", weight: 1 },
 	{ value: "tombs contain artifical stone skeletons, each individual bone carefully carved and polished", weight: 1 },
+	{ value: "the chiefs and their loved ones are buried secretly in a deep pit so their enemies can't dig up their bones to use as fishooks or as arrows to hunt mice with", weight: 1 },
   ],
 
   geas: [
@@ -2547,6 +2554,7 @@ const tables = {
 	{ value: "calling the divine ${po:FantasyGodNameFemale} baby ugly", weight: 1 },
 	{ value: "extinguishing the Lamp of Bliss in the Chamber of Felicity", weight: 1 },
 	{ value: "befouling the Lake of Dreams", weight: 1 },
+	{ value: "following ${vancian_wizards} up a magical ladder when they ascended to the moon", weight: 1 },
   ],
 
   hero_fate: [
@@ -3136,6 +3144,7 @@ const tables = {
 	{ value: "with an old tower of ${po:vancian_wizards} who kept ${wizard_servant} as servants", weight: 2 },
 	{ value: "where all share the same evil dream of two serpents intertwined, ${a:AnimalPest} with the voice of a man, a blood-stained ${duo_clothing_singular} and a talking ${magicalcommonobject}", weight: 1 },
 	{ value: "where a choir of ${AnimalBird}s sing the song that conjures up the storm", weight: 1 },
+	{ value: "with an inscription carved in huge letters on the cliff facing the bay: '${tc:AnimalMainExpanded} Island / Discovered by ${FantasyNameMale} X / King of ${foreignland} / ${tomb_anecdote} etc. / in the ${ordinal} / year of his reign / Here, as we suppose, the Lord ${FantasyLastName} / had his death'", weight: 1 },
   ],
 
   island_bound: [
@@ -6895,6 +6904,7 @@ trap_location: [
 	{ value: "nymphs of the ${landscape_types_artificial}", weight: 1 },
 	{ value: "diplomats representing the ${monster_royalty}", weight: 1 },
 	{ value: "apprentices from the ${tc:guild_adj} ${tc:guild_synonym} of ${tc:QuickNPCJobMid}s", weight: 1 },
+	{ value: "an imp and ${a:fairy_folk} from another dimension here on a mission to sabotage reality", weight: 1 },
   ],
 
   urbn_subjectsingular: [
@@ -9931,6 +9941,7 @@ inherited_traits: [
 	{ value: "are said to be descended from those unfortunate ${trap_builder} who were forced to spend their lives digging mile-wide graves so they'd be ready when the titans died at last", weight: 1 },
 	{ value: "can hold their breath forever", weight: 1 },
 	{ value: "are known to be hated by all ${AnimalCategory}", weight: 1 },
+	{ value: "can change their forms from a dog to a snake to a camel to a fire", weight: 1 },
   ],
 
 tail_type: [
@@ -13626,6 +13637,7 @@ door_type: [
 	{ value: "one of the Living Treasures of Sultan Abdullah Abdullah: ${living_treasure}", weight: 2 },
 	{ value: "a runaway from the Harem of Flowers named ${tc:flowers_singular}", weight: 1 },
 	{ value: "a tame ${AnimalPredator}, the mascot of the city of ${urbn_cityname}, which has gone missing and must be returned before ${holiday}", weight: 1 },
+	{ value: "the lucky cricket from the ${aristocratic_home} of the ${royals}", weight: 1 },
   ],
   
   fetch_quest_reward: [
