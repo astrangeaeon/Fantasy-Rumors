@@ -14030,6 +14030,7 @@ door_type: [
 	{ value: "${a:AnimalFarm} that when fed ${humanoid} hair shits ${Jewels}", weight: 1 },
 	{ value: "one of the ${monster_hybrid} abominations created by Hector the Pest for the Nightsoil Queen", weight: 1 },
 	{ value: "${a:daemontype} daemon from the Hell ${hell_names}", weight: 1 },
+	{ value: "the tree of a suicide transplanted from the inferno that bleeds red blood when cut", weight: 1 },
   ],
   
   living_treasure_monster: [
