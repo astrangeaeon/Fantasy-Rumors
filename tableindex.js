@@ -7792,6 +7792,7 @@ trap_location: [
     { value: "must pass through the ${landscape_types_artificial} where ${huntingmonster} ${between_landmarks_monster_verb}", weight: 20 },
 	{ value: "will pass ${a:shrine_adj} ${shrine_type} that marks where ${shrine}", weight: 10 },
 	{ value: "must walk among the ancient ${historicalinfrastructure} and ${historicalinfrastructure} built by ${humanoid_monsters} masons or their ${humanoid} slaves ${historicalage}", weight: 10 },
+	{ value: "must pass a lake shore patrolled by herds of evil ${herdanimal}", weight: 5 },
   ],
   
   between_landmarks_monster_verb: [
@@ -14155,6 +14156,7 @@ door_type: [
 	{ value: "the nearby farms have been mysteriously abandoned, threatening the city with famine", weight: 1 },
 	{ value: "${FantasyNameMale} the great ${criminal_singular} was captured and sentenced to hang, but the sentence was poorly executed, and so by law he was let go and remains at large", weight: 1 },
 	{ value: "the People of the ${uc:landscape_types_basic_singular} who live outside the city have been encouraging ${crime_singular} to further their revolutionary political goals", weight: 1 },
+	{ value: "${gates_prefix} Gate has been sealed, leaving the narrow and congested Gate ${gates_suffix} as the only way into or out of the city", weight: 1 },
   ],
   
   damaged_city_thing: [
