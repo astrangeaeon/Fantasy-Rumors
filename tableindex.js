@@ -2614,6 +2614,7 @@ const tables = {
 	{ value: "learnt a bitter truth from an oracular fish on the ${floors} floor, that they had died ${when} ago, but forgotten, and the memory restored, they watched as their body ${cause_of_death}", weight: 1 },
 	{ value: "was cut to pieces by invisible swords", weight: 1 },
 	{ value: "left too weak to crack an egg, their strength stolen by ${a:undead_intangible}", weight: 1 },
+	{ value: "this was their last adventure; now they run a pub in ${urbn_cityname} called ${tavern_names}", weight: 1 },
   ],
 
   hero_goal: [
@@ -9860,6 +9861,7 @@ trap_location: [
 	{ value: "was unhorsed and unmanned by ${posse_quality} ${posse} from ${placebeyond} during the Battle of ${propheticbattle}", weight: 1 },
 	{ value: "fell while scaling the walls of Castle ${slumberplace}", weight: 1 },
 	{ value: "was ironically stabbed by an archer's belt dagger", weight: 1 },
+	{ value: "was killed in a bar fight in ${tavern_names} in ${urbn_cityname}", weight: 1 },
   ],
   
   cod_choke: [
@@ -12954,6 +12956,7 @@ door_type: [
 	{ value: "to have been built by a drunk carpenter and an idiotic mason", weight: 1 },
 	{ value: "to have a courtyard that rings at all hours with the clangor of sword-play and manly sport", weight: 1 },
 	{ value: "to have trained ${AnimalSimian}s that dance ${dance}", weight: 1 },
+	{ value: "to have a well that draws elf blood from the river that runs beneath the world", weight: 1 },
   ],
   
   castle_moat: [
@@ -14583,6 +14586,15 @@ door_type: [
 	{ value: " that was last seen as part of the dowry of ${tc:RoyalTitleFemale} ${FantasyNameFemale},", weight: 1 },
   ],
   
+  tavern_names: [
+    { value: "the ${uc:Colors} Dragon", weight: 1 },
+	{ value: "the Silent Woman", weight: 1 },
+	{ value: "the Headless Man", weight: 1 },
+	{ value: "the Three ${tc:magicalcommonobject_plural}", weight: 1 },
+	{ value: "the ${tc:po:religious_ranks} ${tc:duo_clothing_singular} ", weight: 1 },
+	{ value: "the ${tc:AnimalBird}s", weight: 1 },
+	{ value: "the Moon Under Water", weight: 1 },
+  ],
   
   //urbn subject single whose missingthing is trapped in missingthing place
   
