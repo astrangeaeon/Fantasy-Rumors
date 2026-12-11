@@ -145,6 +145,8 @@ const tables = {
 	{ value: " where the ${landscape_types} smell like ${Smells}", weight: 1 },
 	{ value: " where even the ruins have perished", weight: 1 },
 	{ value: " where they trust the purity of the maze to test the virtue of strangers", weight: 1 },
+	{ value: " where the savage centaurs prefer raw meat", weight: 1 },
+	{ value: " with its fat poi-fed dogs and fathom-long swine", weight: 1 },
   ],
 
   herdwith: [
@@ -448,6 +450,7 @@ const tables = {
 	{ value: " at whose birth the hungry ravens cawed one to another and welcomed the wolf-eyed child who would cause them to thrive with blood and the flesh of slaughtered men,", weight: 1 },
 	{ value: " who wore fierce slippers into war,", weight: 1 },
 	{ value: " who hunted and consumed ${severe_weather}s,", weight: 1 },
+	{ value: " who built ${a:historicalinfrastructure_singular} for the gods and was paid with the sun and the moon,", weight: 1 },
   ],
 
   hundred_words: [
@@ -2013,6 +2016,7 @@ const tables = {
 	{ value: "the roots of ${cod_tree_type} trees", weight: 1 },
 	{ value: "stout iron nails used in crucifixions", weight: 1 },
 	{ value: "horse-medicine", weight: 1 },
+	{ value: "witch-lilies that bloom every ${fairy_number} years", weight: 1 },
   ],
 
   excitingemployer: [
@@ -2242,6 +2246,7 @@ const tables = {
 	{ value: "a tiny knight known as the Knight of the Thimble who wore a thimble for a helmet", weight: 1 },
 	{ value: "${a:daemontype} daemon outfitted as a knight who hunts his own kind", weight: 1 },
 	{ value: "caverns under the earth where strange creatures slumber until the end of the world awakens them", weight: 1 },
+	{ value: "${a:AnimalBird} who was granted a vision of the enchanted ${otherworld_names} right before they died which is why their last song was so melodious", weight: 1 },
   ],
 
   feature: [
@@ -2608,6 +2613,7 @@ const tables = {
 	{ value: "escaped with their life, but none of their luck", weight: 1 },
 	{ value: "learnt a bitter truth from an oracular fish on the ${floors} floor, that they had died ${when} ago, but forgotten, and the memory restored, they watched as their body ${cause_of_death}", weight: 1 },
 	{ value: "was cut to pieces by invisible swords", weight: 1 },
+	{ value: "left too weak to crack an egg, their strength stolen by ${a:undead_intangible}", weight: 1 },
   ],
 
   hero_goal: [
@@ -5345,6 +5351,7 @@ const tables = {
 	{ value: "that gets struck continuously by mystical lightning bolts", weight: 1 },
 	{ value: "which contains the eye of a god which allows one to see anything that transpires in darkness, no matter the distance", weight: 1 },
 	{ value: "that's infested with ${trap_builder} that have been polymorphed into bats", weight: 1 },
+	{ value: "where ${a:magicusertype} draws the circle and prepares the blue fire", weight: 1 },
   ],
 
   I_herd: [
@@ -6449,6 +6456,7 @@ trap_location: [
 	{ value: "${urbn_cityname} is said to be home to a secretive and dangerous sect of assassins who specialize in killing ${classic_classes_plural} and are recognizable by the tattoo of ${tattoos} they all bear somewhere on their body", weight: 1 },
 	{ value: "${urbn_cityname}, the City of ${urbn_citynickname}, is full of plastic men who change values and beliefs like others change their ${duo_clothing}", weight: 1 },
 	{ value: "due to an old tradition, ${violent_profession_plural} and ${classic_classes_plural} gather in the ${urbn_place_plural} of ${urbn_cityname} to swap stories and share ${alcohol} in celebration of ${holiday}", weight: 1 },
+	{ value: "a down on their luck adventuring party whose ${classic_classes} was slain by ${a:huntingmonster_singular} and their equipment stolen by a gang led by an irate ${QuickNPCJob} they'd wronged somehow are selling a map to ${classic_dungeons} to try to get back on their feet", weight: 1 },
   ],
 
    urbn_traders: [
@@ -7082,6 +7090,7 @@ trap_location: [
 	{ value: "a master of bowing and handclaspings", weight: 1 },
 	{ value: "an ambassador from the Hell ${hell_names}", weight: 1 },
 	{ value: "the Prince of Ghost Country", weight: 1 },
+	{ value: "a former ${criminal_singular} who has seen the light and gone straight", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -9371,6 +9380,7 @@ trap_location: [
 	{ value: "lucky", weight: 1 },
 	{ value: "polite", weight: 1 },
 	{ value: "sweaty", weight: 1 },
+	{ value: "unblinking", weight: 1 },
   ],
 
   QuickNPCJob: [
@@ -11729,6 +11739,7 @@ vehicle: [
 	{ value: "from a mountain of water", weight: 1 },
 	{ value: "from a well in ${slumberplace} that's fed by a subterranean channel from paradise", weight: 1 },
 	{ value: "from the bottom of the ocean", weight: 1 },
+	{ value: "from a terrible river in ${foreign_adj}${foreignland} that dissolves glass, stone, pottery and gold", weight: 1 },
   ],
   
   exotic_water_types: [
@@ -13639,6 +13650,7 @@ door_type: [
 	{ value: "a runaway from the Harem of Flowers named ${tc:flowers_singular}", weight: 1 },
 	{ value: "a tame ${AnimalPredator}, the mascot of the city of ${urbn_cityname}, which has gone missing and must be returned before ${holiday}", weight: 1 },
 	{ value: "the lucky cricket from the ${aristocratic_home} of the ${royals}", weight: 1 },
+	{ value: "the hands and tongue of the Great ${tc:bard_titles} ${FantasyNameMale}", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -14325,6 +14337,7 @@ door_type: [
 	{ value: "'${FantasyName} the ${classic_classes} was here'", weight: 1 },
 	{ value: "a sorrowful ${AnimalOrdinary}", weight: 1 },
 	{ value: "'Blood alone unlocks the door'", weight: 1 },
+	{ value: "'Redselille lies dead in the wood, with two sons in her bosom'", weight: 1 },
   ],
   
   corpse_condition: [
