@@ -453,7 +453,8 @@ const tables = {
 	{ value: " who built ${a:historicalinfrastructure_singular} for the gods and was paid with the sun and the moon,", weight: 1 },
 	{ value: " whose names were nine-and-forty,", weight: 1 },
 	{ value: " from whom permission is asked,", weight: 1 },
-	{ value: " who ruled over their own dreams as emperor,", weight: 1 },
+	{ value: " who ruled as an emperor over their own dreams,", weight: 1 },
+	{ value: " who locked the Gate of Love and threw the key into the Lake of Dreams,", weight: 1 },
   ],
 
   hundred_words: [
@@ -3739,6 +3740,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, believes cities like ${urbn_cityname} are desperate warrens peopled solely by worshippers of gold and stranglers of the weak", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been known to ${mindaltering} at ${boundary_times} in their ${local_domestic_spaces} to make theosophical ventures into the garden of esoteric knowledge", weight: 1 },
 	{ value: "${a:fairy_folk} fell in love with ${a:QuickNPCJob} and carried them off to the enchanted ${otherworld_names}", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, found a cave with seven sleeping men attired like ancient ${ancientpeople} in ${duo_clothing_adj} ${Colors} ${duo_clothing}; when they tried to disrobe one of them, their arm withered", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -5800,6 +5802,7 @@ const tables = {
 	{ value: "the people are said to heap praises on those who are as ${animal_analogy_adj} as ${a:animal_analogy_subject}", weight: 1 },
 	{ value: "the people value ${exchangething} more than ${Jewels}, more than good health and long life", weight: 1 },
 	{ value: "members of the Cult of the Arrow practice archery so fanatically that they are probably the best in the world, able to shoot the bow-strings of enemy archers in the first volley", weight: 1 },
+	{ value: "forest lions are given great honor for having once attacked the camels of an invading army", weight: 1 },
   ],
 
   strangenoises: [
@@ -13664,6 +13667,7 @@ door_type: [
 	{ value: "a tame ${AnimalPredator}, the mascot of the city of ${urbn_cityname}, which has gone missing and must be returned before ${holiday}", weight: 1 },
 	{ value: "the lucky cricket from the ${aristocratic_home} of the ${royals}", weight: 1 },
 	{ value: "the hands and tongue of the Great ${tc:bard_titles} ${FantasyNameMale}", weight: 1 },
+	{ value: "the heir to the ${uc:AnimalThroneType} Throne, who is currently trapped at the top of a mountain of glass", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -13779,6 +13783,7 @@ door_type: [
 	{ value: "a bewitching naga curled around an enormous ${cod_tree_type} tree", weight: 1 },
 	{ value: "${landmark}", weight: 1 },
 	{ value: "a badly neglected ${aristocratic_home} in the wilds, where screech-owls nest", weight: 1 },
+	{ value: "an underground water-cave said to house the ${prophecyartifact}", weight: 1 },
   ],
   
   tax_table: [
@@ -14353,6 +14358,7 @@ door_type: [
 	{ value: "a sorrowful ${AnimalOrdinary}", weight: 1 },
 	{ value: "'Blood alone unlocks the door'", weight: 1 },
 	{ value: "'Redselille lies dead in the wood, with two sons in her bosom'", weight: 1 },
+	{ value: "'Ask the mermaids who live beneath the ice'", weight: 1 },
   ],
   
   corpse_condition: [
