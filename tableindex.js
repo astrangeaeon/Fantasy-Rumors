@@ -451,6 +451,9 @@ const tables = {
 	{ value: " who wore fierce slippers into war,", weight: 1 },
 	{ value: " who hunted and consumed ${severe_weather}s,", weight: 1 },
 	{ value: " who built ${a:historicalinfrastructure_singular} for the gods and was paid with the sun and the moon,", weight: 1 },
+	{ value: " whose names were nine-and-forty,", weight: 1 },
+	{ value: " from whom permission is asked,", weight: 1 },
+	{ value: " who ruled over their own dreams as emperor,", weight: 1 },
   ],
 
   hundred_words: [
@@ -1054,6 +1057,7 @@ const tables = {
 	{ value: "Thade, whose hated name spells death", weight: 1 },
 	{ value: "the False ${uc:FamilyMember}", weight: 1 },
 	{ value: "the Kisser of Wounds", weight: 1 },
+	{ value: "the Gelder of Men", weight: 1 },
   ],
 
   criminals: [
@@ -1488,6 +1492,7 @@ const tables = {
 	{ value: "Elsu Flying-Falcon", weight: 1 },
 	{ value: "Peragur Thorgils", weight: 1 },
 	{ value: "Onacona White-Owl", weight: 1 },
+	{ value: "Baby Lon", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -2102,6 +2107,7 @@ const tables = {
 	{ value: "wearing silk and ${Jewels}", weight: 1 },
 	{ value: "whom stern old Time has rubbed with his iron tooth", weight: 1 },
 	{ value: "covered in scratches", weight: 1 },
+	{ value: "whose teeth are of gold", weight: 1 },
   ],
 
   fd: [
@@ -3437,6 +3443,7 @@ const tables = {
 	{ value: "what happened to the fabulous green sphinx moth", weight: 1 },
 	{ value: "Those Still to Come", weight: 1 },
 	{ value: "the ${elemntl_type}-fairies and their prey", weight: 1 },
+	{ value: "the ceremonies necessary to see and communicate with wraiths", weight: 1 },
   ],
 
   landmark: [
@@ -6593,6 +6600,7 @@ trap_location: [
     { value: "an immortal ${profession} ${facial_desc}", weight: 1 },
 	{ value: "${fairy_folk_named}", weight: 1 },
 	{ value: "monstrous ${huntingmonster} that eat horses in two bites", weight: 1 },
+	{ value: "trolls who fly hither and thither carrying bundles of sticks and have power to change their shape", weight: 1 },
   ],
 
   urbn_locn: [
@@ -9644,6 +9652,7 @@ trap_location: [
 	{ value: "horse sweat", weight: 1 },
 	{ value: "unwashed ${humanoid}", weight: 1 },
 	{ value: "${alcohol_liquor}", weight: 1 },
+	{ value: "burnt ${AnimalOrdinary}", weight: 1 },
   ],
   
   Smells_Bad: [
@@ -9659,6 +9668,7 @@ trap_location: [
     { value: "unwashed ${humanoid}", weight: 1 },
     { value: "horse sweat", weight: 1 },
     { value: "offal", weight: 1 },
+	{ value: "burnt ${AnimalOrdinary}", weight: 1 },
   ],
 
   TradeGoods: [
@@ -13752,6 +13762,7 @@ door_type: [
 	{ value: "Sortagyar", weight: 1 },
 	{ value: "Alkmaar", weight: 1 },
 	{ value: "Callantsoog", weight: 1 },
+	{ value: "Black Terror Gleam", weight: 1 },
   ],
   
   treasure_map: [
@@ -13876,6 +13887,7 @@ door_type: [
 	{ value: "Roko balancing on a flying tortoise", weight: 1 },
 	{ value: "Kume falling from his chariot of cloud", weight: 1 },
 	{ value: "Torgo touching the fire", weight: 1 },
+	{ value: "Asterion giving laws to his waters and to his nymphs", weight: 1 },
   ],
   
   boyorgirl: [
