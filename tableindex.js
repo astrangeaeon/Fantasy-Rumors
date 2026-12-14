@@ -150,6 +150,9 @@ const tables = {
 	{ value: " where lovers swear by the moon and keep their vows", weight: 1 },
 	{ value: " where the trees give live birth", weight: 1 },
 	{ value: " land of swan-mays and unicorns", weight: 1 },
+	{ value: " country of trolls and werewolves", weight: 1 },
+	{ value: " where the hornless dragons carry bears on their backs for sport", weight: 1 },
+	{ value: " where superstitions survive longer than monuments", weight: 1 },
   ],
 
   herdwith: [
@@ -458,6 +461,7 @@ const tables = {
 	{ value: " from whom permission is asked,", weight: 1 },
 	{ value: " who ruled as an emperor over their own dreams,", weight: 1 },
 	{ value: " who locked the Gate of Love and threw the key into the Lake of Dreams,", weight: 1 },
+	{ value: " who kept the red elf of dawn in their dungeon,", weight: 1 },
   ],
 
   hundred_words: [
@@ -1066,6 +1070,7 @@ const tables = {
 	{ value: "the Kisser of Wounds", weight: 1 },
 	{ value: "the Gelder of Men", weight: 1 },
 	{ value: "the Nightmare Dogs", weight: 1 },
+	{ value: "Cipactli, the Chaos-Giant or Giantess", weight: 1 },
   ],
 
   criminals: [
@@ -2171,6 +2176,7 @@ const tables = {
 	{ value: "the Katla mark on the back of their neck", weight: 1 },
 	{ value: "gigantic mirths and gigantic melancholies", weight: 1 },
 	{ value: "a heart filled with rain", weight: 1 },
+	{ value: "a facial scar shaped like a centipede", weight: 1 },
   ],
 
   fd_tale: [
@@ -2669,6 +2675,7 @@ const tables = {
 	{ value: "to retrieve a device created by ${vancian_wizards} that can create or reverse ${a:severe_weather} for the ${monster_royalty}", weight: 1 },
 	{ value: "to carry light from the surface deep underground", weight: 1 },
 	{ value: "to wake the slumbering ${AnimalHorseType} whose dream has been the last 400 years of history", weight: 1 },
+	{ value: "to deliver a message to the Oracle of the Dead, whom the dead in the underworld consult to find out what is happening above in the land of the living", weight: 1 },
   ],
 
   heroname: [
@@ -3640,6 +3647,7 @@ const tables = {
 	{ value: "the Cave of the Cats", weight: 1 },
 	{ value: "the harsh desert of Pityus", weight: 1 },
 	{ value: "Mount Athos", weight: 1 },
+	{ value: "the holy spring where Saint ${SaintName} once bathed", weight: 1 },
   ],
 
   lawnornament: [
@@ -3864,6 +3872,7 @@ const tables = {
 	{ value: "learn the ways of the ${ancientpeople}, who were known as the ${tc:type_peoples}-People", weight: 1 },
 	{ value: "domesticate one of the ${animal_adj1} ${animal_adj2} ${AnimalPest}s found in ${foreignland}", weight: 1 },
 	{ value: "see the disorderly magnificence of the inside of a wizard's tower", weight: 1 },
+	{ value: "wrestle the Hag, who is Old Age, and win", weight: 1 },
   ],
 
   local_racist: [
@@ -6100,6 +6109,7 @@ const tables = {
 	{ value: "assassin snails", weight: 1 },
 	{ value: "creeping arms", weight: 1 },
 	{ value: "a pyromedusa whose gaze turns people into fire", weight: 1 },
+	{ value: "a hinn, the dog of a djinn", weight: 1 },
   ],
   
   
@@ -6948,6 +6958,7 @@ trap_location: [
 	{ value: "apprentices from the ${tc:guild_adj} ${tc:guild_synonym} of ${tc:QuickNPCJobMid}s", weight: 1 },
 	{ value: "an imp and ${a:fairy_folk} from another dimension here on a mission to sabotage reality", weight: 1 },
 	{ value: "a trio of boastful giant-killers", weight: 1 },
+	{ value: "seven King's-daughters", weight: 1 },
   ],
 
   urbn_subjectsingular: [
@@ -7213,7 +7224,7 @@ trap_location: [
 	{ value: "won't stop spitting on the floor", weight: 1 },
 	{ value: "are known for worshipping gold and strangling the weak", weight: 1 },
 	{ value: "inflict spiritual wounds that their victims won't feel until they arrive in the afterlife greviously wounded", weight: 1 },
-	{ value: "boasts of knowing all but one of the 240,000 spells of the ${ancientpeople}", weight: 1 },
+	{ value: "boast of knowing all but one of the 240,000 spells of the ${ancientpeople}", weight: 1 },
 	{ value: "sip on powerfully weak tea from ${foreignland}${foreign_phrase}", weight: 1 },
 	{ value: "drink eagle's water to prolong their lives", weight: 1 },
 	{ value: "take offense at the holy stench of God", weight: 1 },
@@ -9947,6 +9958,7 @@ trap_location: [
 	{ value: "beheld the nude form of the goddess ${FantasyGodNameFemale} and vanished from the realms of men", weight: 1 },
 	{ value: "was stomped to pulp by the bull god's hooves", weight: 1 },
 	{ value: "was devoured by both a leopard and a lion", weight: 1 },
+	{ value: "was eaten by ${a:AnimalPredator} in ${foreignland}${foreign_phrase}", weight: 1 },
 ],
 
 cod_ose: [
@@ -13366,6 +13378,7 @@ door_type: [
 	{ value: "Book of ${DemonName}", weight: 1 },
 	{ value: "Book of ${uc:crowns_metal_type}", weight: 1 },
 	{ value: "Annals of Saint ${SaintName}", weight: 1 },
+	{ value: "Records of the Grand Historian", weight: 1 },
   ],
   
   book_synonyms: [
