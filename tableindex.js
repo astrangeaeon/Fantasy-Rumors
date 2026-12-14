@@ -147,6 +147,8 @@ const tables = {
 	{ value: " where they trust the purity of the maze to test the virtue of strangers", weight: 1 },
 	{ value: " where the savage centaurs prefer raw meat", weight: 1 },
 	{ value: " with its fat poi-fed dogs and fathom-long swine", weight: 1 },
+	{ value: " where lovers swear by the moon and keep their vows", weight: 1 },
+	{ value: " where the trees give live birth", weight: 1 },
   ],
 
   herdwith: [
@@ -910,6 +912,7 @@ const tables = {
 	{ value: "ghosts of rain from the Baarish Desert", weight: 1 },
 	{ value: "peculiar ${MusicalInstrument}s and other instruments from ${foreignland}", weight: 1 },
 	{ value: "the tiny skeletons of hobbits and gnomes and fairies", weight: 1 },
+	{ value: "ancient ${ancientpeople_singular} ${historical_object_category_plural}", weight: 1 },
   ],
 
   construction_help: [
@@ -7804,6 +7807,7 @@ trap_location: [
 	{ value: "the way to the enchanted ${otherworld_names} can be found by wounding a wild ${AnimalPrey} and then giving chase as it flees away", weight: 1 },
 	{ value: "if you travel far enough ${CompassDirectionPrimary}, you'll come across signs of the army of Prince Axum who marched to the edge of the world", weight: 1 },
 	{ value: "a band of ${humanoid} ${violent_profession_plural} marching under the ${flag} have been spotted near the ${regions} of ${foreignland}", weight: 1 },
+	{ value: "the great dragon ${dragon_name} is said to keep in its hoard among the common gold and jewels a room filled with ${altdragonhoard} and a special chamber dedicated to its collection of ${collection}", weight: 1 },
   ],
   
   
@@ -10172,6 +10176,7 @@ saint_curse: [
 	{ value: "${prophetic_subject} stole ${tomb_loot} from ${prophetic_vision_born_subject}", weight: 1 },
 	{ value: "${prophetic_subject} ate ${FantasyMeal} with the corpse of ${ntc}", weight: 1 },
 	{ value: "${prophetic_subject} scooped fistfuls of ${crowns_metal_type} ${coins} from a river of blood", weight: 1 },
+	{ value: "${a:AnimalBird} which was also a god breathed life into the corpse of ${ntc}", weight: 1 },
   ],
   
   prophetic_vision_born_subject: [
@@ -13405,6 +13410,7 @@ door_type: [
 	{ value: "${heroes_and_villains} was visited by ${FantasyGods} in the guise of ${a:AnimalThroneType}", weight: 1 },
 	{ value: "${dragon_name} the great wyrm was defeated by a pack of wolves and snake-eagles", weight: 1 },
 	{ value: "${heroes_and_villains} captured the ${daemontype} daemon ${DemonName} by a ruse, later burying them alive near ${landmark}", weight: 1 },
+	{ value: "Saint ${SaintName} began practicing shoelessness", weight: 1 },
   ],
   
   shrine_type: [
@@ -13668,6 +13674,7 @@ door_type: [
 	{ value: "the lucky cricket from the ${aristocratic_home} of the ${royals}", weight: 1 },
 	{ value: "the hands and tongue of the Great ${tc:bard_titles} ${FantasyNameMale}", weight: 1 },
 	{ value: "the heir to the ${uc:AnimalThroneType} Throne, who is currently trapped at the top of a mountain of glass", weight: 1 },
+	{ value: "the ${cod_tree_type} tree that ${ntc} rested beneath on their way to the enchanted ${otherworld_names}", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -13692,6 +13699,7 @@ door_type: [
 	{ value: "${a:MusicalInstrument_String} strung with silver strings", weight: 1 },
 	{ value: "${a:magicalcommonobject} made of gold", weight: 1 },
 	{ value: "a life-sized ${DecorativeStone} sculpture of ${a:AnimalBigCat} in repose by ${artists}", weight: 1 },
+	{ value: "a spellbook in the ${handwriting} of ${vancian_wizards}", weight: 1 },
   ],
   
   hallucination: [
@@ -14609,9 +14617,38 @@ door_type: [
 	{ value: "the Silent Woman", weight: 1 },
 	{ value: "the Headless Man", weight: 1 },
 	{ value: "the Three ${tc:magicalcommonobject_plural}", weight: 1 },
-	{ value: "the ${tc:po:religious_ranks} ${tc:duo_clothing_singular} ", weight: 1 },
+	{ value: "the ${tc:po:religious_ranks} ${tc:duo_clothing_singular}", weight: 1 },
 	{ value: "the ${tc:AnimalBird}s", weight: 1 },
 	{ value: "the Moon Under Water", weight: 1 },
+  ],
+  //ancient samothracian pottery, etc
+  historical_object_category_plural: [
+    { value: "pottery", weight: 1 },
+	{ value: "weapons", weight: 1 },
+	{ value: "shields", weight: 1 },
+	{ value: "helmets", weight: 1 },
+	{ value: "metalwork", weight: 1 },
+	{ value: "cutlery", weight: 1 },
+	{ value: "furniture", weight: 1 },
+	{ value: "water-pipes", weight: 1 },
+	{ value: "tobacco pipes", weight: 1 },
+	{ value: "saddles", weight: 1 },
+	{ value: "dolls and toys", weight: 1 },
+	{ value: "stoneware", weight: 1 },
+	{ value: "agricultural tools", weight: 1 },
+	{ value: "jewelry", weight: 1 },
+	{ value: "footwear", weight: 1 },
+  ],
+  
+  altdragonhoard: [
+    { value: "ancient books", weight: 1 },
+	{ value: "exotic animals", weight: 1 },
+	{ value: "puissant keys", weight: 1 },
+	{ value: "celebrated wines", weight: 1 },
+	{ value: "sheaths and scabbards", weight: 1 },
+	{ value: "the relics of saints", weight: 1 },
+	{ value: "idols of monster tribes", weight: 1 },
+	{ value: "the blades and shields of famous heroes", weight: 1 },
   ],
   
   //urbn subject single whose missingthing is trapped in missingthing place
