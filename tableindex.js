@@ -149,6 +149,7 @@ const tables = {
 	{ value: " with its fat poi-fed dogs and fathom-long swine", weight: 1 },
 	{ value: " where lovers swear by the moon and keep their vows", weight: 1 },
 	{ value: " where the trees give live birth", weight: 1 },
+	{ value: " land of swan-mays and unicorns", weight: 1 },
   ],
 
   herdwith: [
@@ -834,6 +835,7 @@ const tables = {
 	{ value: "the fires will all be smothered by snow", weight: 1 },
 	{ value: "the loud and loathsome clang of the bell which wakes the Dreamer from his slumbers will be heard across the land", weight: 1 },
 	{ value: "the Calendar of Martyrs on both sides of the ${slumberplace} heresy will receive a considerable augmentation", weight: 1 },
+	{ value: "Heaven, black and grim, will crash down upon the earth", weight: 1 },
   ],
 
   coastal: [
@@ -925,6 +927,7 @@ const tables = {
     { value: "the raw muscle of a hundred thousand slaves", weight: 1 },
 	{ value: "the devils that build castles in a single night", weight: 1 },
 	{ value: "hammers and dynamite", weight: 1 },
+	{ value: "deities from the stars", weight: 1 },
   ],
 
   construction_motivation: [
@@ -1062,6 +1065,7 @@ const tables = {
 	{ value: "the False ${uc:FamilyMember}", weight: 1 },
 	{ value: "the Kisser of Wounds", weight: 1 },
 	{ value: "the Gelder of Men", weight: 1 },
+	{ value: "the Nightmare Dogs", weight: 1 },
   ],
 
   criminals: [
@@ -1497,6 +1501,7 @@ const tables = {
 	{ value: "Peragur Thorgils", weight: 1 },
 	{ value: "Onacona White-Owl", weight: 1 },
 	{ value: "Baby Lon", weight: 1 },
+	{ value: "Smooth Rupert", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -1587,6 +1592,8 @@ const tables = {
 	{ value: "a quiver of arrows blessed by ${a:daemontype} daemon", weight: 1 },
 	{ value: "a powerful wand carved from a branch of ${a:cod_tree_type} tree that was used to kill a snake", weight: 1 },
 	{ value: "a blunt knife of ${DecorativeStone} that gives the wielder uncanny command of ${command_item}", weight: 1 },
+	{ value: "a spear made from sea monster bones", weight: 1 },
+	{ value: "a crossbow whose quarrels turn into snakes mid-flight", weight: 1 },
   ],
 
   decade_event: [
@@ -2454,6 +2461,7 @@ const tables = {
 	{ value: "travel to the resting place of ${ntc} in ${foreign_adj}${foreignland}${foreign_phrase}", weight: 1 },
 	{ value: "wait at ${a:urbn_place} in ${urbn_cityname} until one dark and lithe and shiny-eyed provides further instructions", weight: 1 },
 	{ value: "climb Mount Taurus in ${foreign_adj}${foreignland}", weight: 1 },
+	{ value: "steal a kiss from ${a:AnimalBigCat}", weight: 1 },
   ],
 
   geyserspray: [
@@ -2570,6 +2578,7 @@ const tables = {
 	{ value: "extinguishing the Lamp of Bliss in the Chamber of Felicity", weight: 1 },
 	{ value: "befouling the Lake of Dreams", weight: 1 },
 	{ value: "following ${vancian_wizards} up a magical ladder when they ascended to the moon", weight: 1 },
+	{ value: "hearing the howl of the Nightmare Dogs", weight: 1 },
   ],
 
   hero_fate: [
@@ -2625,6 +2634,8 @@ const tables = {
 	{ value: "was cut to pieces by invisible swords", weight: 1 },
 	{ value: "left too weak to crack an egg, their strength stolen by ${a:undead_intangible}", weight: 1 },
 	{ value: "this was their last adventure; now they run a pub in ${urbn_cityname} called ${tavern_names}", weight: 1 },
+	{ value: "toils now as a fish-slave in Misery Bay", weight: 1 },
+	{ value: "became a tale to frighten the world a thousand years hence", weight: 1 },
   ],
 
   hero_goal: [
@@ -3448,6 +3459,8 @@ const tables = {
 	{ value: "Those Still to Come", weight: 1 },
 	{ value: "the ${elemntl_type}-fairies and their prey", weight: 1 },
 	{ value: "the ceremonies necessary to see and communicate with wraiths", weight: 1 },
+	{ value: "why the Second Sun is no longer in the sky", weight: 1 },
+	{ value: "the affinity between all those who have been sung the same lullaby as a baby", weight: 1 },
   ],
 
   landmark: [
@@ -3674,6 +3687,7 @@ const tables = {
 	{ value: "the bright golden eyes of the sun goddess", weight: 1 },
 	{ value: "the candles in the paintings that line the walls", weight: 1 },
 	{ value: "glowing ${Jewels} in the floor, walls and ceiling", weight: 1 },
+	{ value: "pulsing, blood-colored lamps", weight: 1 },
   ],
 
   Local: [
@@ -3849,6 +3863,7 @@ const tables = {
 	{ value: "join the ${tc:guild_adj} ${tc:guild_synonym} of ${tc:QuickNPCJobMid}s and become ${tc:a:guild_rank}", weight: 1 },
 	{ value: "learn the ways of the ${ancientpeople}, who were known as the ${tc:type_peoples}-People", weight: 1 },
 	{ value: "domesticate one of the ${animal_adj1} ${animal_adj2} ${AnimalPest}s found in ${foreignland}", weight: 1 },
+	{ value: "see the disorderly magnificence of the inside of a wizard's tower", weight: 1 },
   ],
 
   local_racist: [
@@ -3998,6 +4013,8 @@ const tables = {
 	{ value: "a pixie has moved into ${po:FantasyName} bird house", weight: 1 },
 	{ value: "the vines have grown dagger-sized thorns", weight: 1 },
 	{ value: "the cats have begun to lick the words out of books", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, has been haunted by ${a:undead_intangible} visible only to its own descendants", weight: 1 },
+	{ value: "${a:po:QuickNPCJobPoor} son has been in misery since swallowing an itching-fish on a dare", weight: 1 },
   ],
 
   localtopic: [
@@ -4365,6 +4382,7 @@ const tables = {
 	{ value: "a lake of dragon water not meant for mortal eyes", weight: 1 },
 	{ value: "a subterranean ${severe_weather}", weight: 1 },
 	{ value: "a subterranean prison for criminals from Dimension ${Letters}", weight: 1 },
+	{ value: "fossilized sunlight from the Second Sun whose light shines no longer", weight: 1 },
   ],
 
   mirage: [
@@ -4415,6 +4433,7 @@ const tables = {
 	{ value: "${monstertype} guards the skeleton of Saint ${SaintName}, whose bones have slowly transformed into ${Jewels} after they were martyred by being ${martyrdom} ${when} ago", weight: 1 },
 	{ value: "a strange creature that looks vaguely like an upside-down ${AnimalMain} and smells like ${Smells_Bad} is a devout follower of ${FantasyGods}", weight: 1 },
 	{ value: "${a:humanoid_monsters} known to wield ${a:Weapons} forged in the Hell ${hell_names} by demon elf-smiths guards a stairway, challenging all comers to a blood-duel", weight: 1 },
+	{ value: "due to a powerful enchantment emanating from ${a:DungeonObject} on the ${floors} floor, the ghouls and living skeletons here must be slain in a single blow, for further attacks merely invest them with new energy", weight: 1 },
   ],
   
   monster_hybrid: [
@@ -6928,6 +6947,7 @@ trap_location: [
 	{ value: "diplomats representing the ${monster_royalty}", weight: 1 },
 	{ value: "apprentices from the ${tc:guild_adj} ${tc:guild_synonym} of ${tc:QuickNPCJobMid}s", weight: 1 },
 	{ value: "an imp and ${a:fairy_folk} from another dimension here on a mission to sabotage reality", weight: 1 },
+	{ value: "a trio of boastful giant-killers", weight: 1 },
   ],
 
   urbn_subjectsingular: [
@@ -7106,6 +7126,7 @@ trap_location: [
 	{ value: "an ambassador from the Hell ${hell_names}", weight: 1 },
 	{ value: "the Prince of Ghost Country", weight: 1 },
 	{ value: "a former ${criminal_singular} who has seen the light and gone straight", weight: 1 },
+	{ value: "a prophet of the centaur tribes", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -7203,6 +7224,7 @@ trap_location: [
 	{ value: "seek to demolish with sacrilegious hands the labors of their ancestors", weight: 1 },
 	{ value: "have no qualms about using urine for evil", weight: 1 },
 	{ value: "teach lessons in blood to the over-curious", weight: 1 },
+	{ value: "brood gloomily on memories of temptations resisted", weight: 1 },
   ],
 
   urbn_verbsingular: [
@@ -8646,6 +8668,7 @@ trap_location: [
 	{ value: "Orvar", weight: 1 },
 	{ value: "Rafoo", weight: 1 },
 	{ value: "Gleb", weight: 1 },
+	{ value: "Cor", weight: 1 },
   ],
 
   FantasyNameFemale: [
@@ -8675,6 +8698,7 @@ trap_location: [
 	{ value: "Kubbitha", weight: 1 },
 	{ value: "Ratri", weight: 1 },
 	{ value: "Chacurra", weight: 1 },
+	{ value: "Aravis", weight: 1 },
   ],
 
   FantasyLastName: [
@@ -9972,6 +9996,7 @@ inherited_traits: [
 	{ value: "can hold their breath forever", weight: 1 },
 	{ value: "are known to be hated by all ${AnimalCategory}", weight: 1 },
 	{ value: "can change their forms from a dog to a snake to a camel to a fire", weight: 1 },
+	{ value: "can drink the puddled rain in an animal's tracks and transform into that animal", weight: 1 },
   ],
 
 tail_type: [
@@ -13306,6 +13331,7 @@ door_type: [
 	{ value: "the Black Spiral", weight: 1 },
 	{ value: "the Factory of Blood", weight: 1 },
 	{ value: "the Chateau of the Black Fly", weight: 1 },
+	{ value: "the Ancient ${ancientpeople_singular} Treasure-House", weight: 1 },
   ],
   
   pain_synonyms: [
@@ -13675,6 +13701,7 @@ door_type: [
 	{ value: "the hands and tongue of the Great ${tc:bard_titles} ${FantasyNameMale}", weight: 1 },
 	{ value: "the heir to the ${uc:AnimalThroneType} Throne, who is currently trapped at the top of a mountain of glass", weight: 1 },
 	{ value: "the ${cod_tree_type} tree that ${ntc} rested beneath on their way to the enchanted ${otherworld_names}", weight: 1 },
+	{ value: "a cure for leprosy, plague, ${diseases} and hangover", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -14197,6 +14224,7 @@ door_type: [
 	{ value: "${FantasyNameMale} the great ${criminal_singular} was captured and sentenced to hang, but the sentence was poorly executed, and so by law he was let go and remains at large", weight: 1 },
 	{ value: "the People of the ${uc:landscape_types_basic_singular} who live outside the city have been encouraging ${crime_singular} to further their revolutionary political goals", weight: 1 },
 	{ value: "${gates_prefix} Gate has been sealed, leaving the narrow and congested Gate ${gates_suffix} as the only way into or out of the city", weight: 1 },
+	{ value: "a great castle has fallen down and a great forest has grown up, surely the work of god-magic", weight: 1 },
   ],
   
   damaged_city_thing: [
