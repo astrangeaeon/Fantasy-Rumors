@@ -156,6 +156,8 @@ const tables = {
 	{ value: " where superstitions survive longer than monuments", weight: 1 },
 	{ value: " where the trees grow feathers instead of leaves", weight: 1 },
 	{ value: " where the ${huntingmonster} gather for nocturnal assemblies", weight: 1 },
+	{ value: " where they serve teeth in the soup", weight: 1 },
+	{ value: " with its saltwater lakes and rivers", weight: 1 },
   ],
 
   herdwith: [
@@ -466,6 +468,7 @@ const tables = {
 	{ value: " who locked the Gate of Love and threw the key into the Lake of Dreams,", weight: 1 },
 	{ value: " who kept the red elf of dawn in their dungeon,", weight: 1 },
 	{ value: " who had three bands of iron around their heart to keep it from breaking,", weight: 1 },
+	{ value: " who commanded the daemons to go forth and multiply,", weight: 1 },
   ],
 
   hundred_words: [
@@ -1511,6 +1514,7 @@ const tables = {
 	{ value: "Onacona White-Owl", weight: 1 },
 	{ value: "Baby Lon", weight: 1 },
 	{ value: "Smooth Rupert", weight: 1 },
+	{ value: "William Longsword", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -2938,6 +2942,7 @@ const tables = {
 	{ value: "performing the Rites of Hamm", weight: 1 },
 	{ value: "smoking the pungent ${cod_tree_type} leaves", weight: 1 },
 	{ value: "organizing a three-day festival centered on the wonders of ${FantasyMeal_Vegetable_plural}", weight: 1 },
+	{ value: "revelling ${celebration_type} with flowers, singing, torches and bells", weight: 1 },
   ],
 
   housething: [
@@ -5847,6 +5852,7 @@ const tables = {
 	{ value: "the people value ${exchangething} more than ${Jewels}, more than good health and long life", weight: 1 },
 	{ value: "members of the Cult of the Arrow practice archery so fanatically that they are probably the best in the world, able to shoot the bow-strings of enemy archers in the first volley", weight: 1 },
 	{ value: "forest lions are given great honor for having once attacked the camels of an invading army", weight: 1 },
+	{ value: "the fishermen bait their hooks with human flesh to catch large swarms of blood-eels", weight: 1 },
   ],
 
   strangenoises: [
@@ -7419,6 +7425,7 @@ trap_location: [
 	{ value: "sells wands carved from the bones of ${a:AnimalBigCat}", weight: 1 },
 	{ value: "sells timeshares to ${a:aristocratic_home} in the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "seeks ${grand_scheme}", weight: 1 },
+	{ value: "has devised a system of categorizing living things into Nawa or Namu, noisy beings or silent beings, and for a gold coin, will tell you where you belong", weight: 1 },
 	
   ],
 
@@ -7860,6 +7867,7 @@ trap_location: [
 	{ value: "a band of ${humanoid} ${violent_profession_plural} marching under the ${flag} have been spotted near the ${regions} of ${foreignland}", weight: 1 },
 	{ value: "the great dragon ${dragon_name} is said to keep in its hoard among the common gold and jewels a room filled with ${altdragonhoard} and a special chamber dedicated to its collection of ${collection}", weight: 1 },
 	{ value: "a powerful ${bard_titles} who can enchant wild ${AnimalCategory} with their ${MusicalInstrument} has been seen ${wilds_specific_locn}", weight: 1 },
+	{ value: "${wilds_specific_locn} on a great boulder someone has carved ${dungeon_graffiti}", weight: 1 },
   ],
   
   
@@ -10237,6 +10245,7 @@ saint_curse: [
 	{ value: "${prophetic_subject} ate ${FantasyMeal} with the corpse of ${ntc}", weight: 1 },
 	{ value: "${prophetic_subject} scooped fistfuls of ${crowns_metal_type} ${coins} from a river of blood", weight: 1 },
 	{ value: "${a:AnimalBird} which was also a god breathed life into the corpse of ${ntc}", weight: 1 },
+	{ value: "${prophetic_subject} sobbed behind their shield upon seeing the towers of ${urbn_cityname}", weight: 1 },
   ],
   
   prophetic_vision_born_subject: [
@@ -13406,6 +13415,8 @@ door_type: [
 	{ value: "Book of ${uc:crowns_metal_type}", weight: 1 },
 	{ value: "Annals of Saint ${SaintName}", weight: 1 },
 	{ value: "Records of the Grand Historian", weight: 1 },
+	{ value: "Echtrai and Immrama", weight: 1 },
+	{ value: "Practical Spidering", weight: 1 },
   ],
   
   book_synonyms: [
@@ -14435,6 +14446,9 @@ door_type: [
 	{ value: "'Blood alone unlocks the door'", weight: 1 },
 	{ value: "'Redselille lies dead in the wood, with two sons in her bosom'", weight: 1 },
 	{ value: "'Ask the mermaids who live beneath the ice'", weight: 1 },
+	{ value: "'You can chop off the Devil's tail but it will grow back again'", weight: 1 },
+	{ value: "'Curse you, ${vancian_wizards}!'", weight: 1 },
+	{ value: "'${humanoids} sleep with ${AnimalFarm}s'", weight: 1 },
   ],
   
   corpse_condition: [
