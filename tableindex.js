@@ -17,6 +17,7 @@ const tables = {
 	{ value: "dark ", weight: 1 },
 	{ value: "ruined ", weight: 1 },
 	{ value: "distant ", weight: 1 },
+	{ value: "hungry-grassed ", weight: 1 },
   ],
 
   foreign_phrase: [
@@ -153,6 +154,8 @@ const tables = {
 	{ value: " country of trolls and werewolves", weight: 1 },
 	{ value: " where the hornless dragons carry bears on their backs for sport", weight: 1 },
 	{ value: " where superstitions survive longer than monuments", weight: 1 },
+	{ value: " where the trees grow feathers instead of leaves", weight: 1 },
+	{ value: " where the ${huntingmonster} gather for nocturnal assemblies", weight: 1 },
   ],
 
   herdwith: [
@@ -462,6 +465,7 @@ const tables = {
 	{ value: " who ruled as an emperor over their own dreams,", weight: 1 },
 	{ value: " who locked the Gate of Love and threw the key into the Lake of Dreams,", weight: 1 },
 	{ value: " who kept the red elf of dawn in their dungeon,", weight: 1 },
+	{ value: " who had three bands of iron around their heart to keep it from breaking,", weight: 1 },
   ],
 
   hundred_words: [
@@ -2038,6 +2042,7 @@ const tables = {
 	{ value: "stout iron nails used in crucifixions", weight: 1 },
 	{ value: "horse-medicine", weight: 1 },
 	{ value: "witch-lilies that bloom every ${fairy_number} years", weight: 1 },
+	{ value: "bottles of flavored smoke", weight: 1 },
   ],
 
   excitingemployer: [
@@ -2585,6 +2590,7 @@ const tables = {
 	{ value: "befouling the Lake of Dreams", weight: 1 },
 	{ value: "following ${vancian_wizards} up a magical ladder when they ascended to the moon", weight: 1 },
 	{ value: "hearing the howl of the Nightmare Dogs", weight: 1 },
+	{ value: "following the invisible imp who carries the fetch-light", weight: 1 },
   ],
 
   hero_fate: [
@@ -2642,6 +2648,7 @@ const tables = {
 	{ value: "this was their last adventure; now they run a pub in ${urbn_cityname} called ${tavern_names}", weight: 1 },
 	{ value: "toils now as a fish-slave in Misery Bay", weight: 1 },
 	{ value: "became a tale to frighten the world a thousand years hence", weight: 1 },
+	{ value: "broke every bone in their body", weight: 1 },
   ],
 
   hero_goal: [
@@ -3334,6 +3341,7 @@ const tables = {
 	{ value: "amphibious vampires who feed on the blood of sharks and squid", weight: 1 },
 	{ value: "a child vampire", weight: 1 },
 	{ value: "giants whose stone-hard teeth have no trouble crunching the teeth and bones of men, which they treat as a delicacy", weight: 1 },
+	{ value: "a hydralisk, a basilisk with multiple heads", weight: 1 },
   ],
 
   island_riches: [
@@ -3467,7 +3475,8 @@ const tables = {
 	{ value: "the ${elemntl_type}-fairies and their prey", weight: 1 },
 	{ value: "the ceremonies necessary to see and communicate with wraiths", weight: 1 },
 	{ value: "why the Second Sun is no longer in the sky", weight: 1 },
-	{ value: "the affinity between all those who have been sung the same lullaby as a baby", weight: 1 },
+	{ value: "the strange affinity between all those who have been sung the same lullaby as a baby", weight: 1 },
+	{ value: "the parasite in the Lake of Dreams", weight: 1 },
   ],
 
   landmark: [
@@ -4024,6 +4033,8 @@ const tables = {
 	{ value: "the cats have begun to lick the words out of books", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been haunted by ${a:undead_intangible} visible only to its own descendants", weight: 1 },
 	{ value: "${a:po:QuickNPCJobPoor} son has been in misery since swallowing an itching-fish on a dare", weight: 1 },
+	{ value: "${a:QuickNPC} has filled a hole with ${alcohol_wine} and begun stirring it with a stick", weight: 1 },
+	{ value: "a farmer's ${AnimalFarm}s were all tied with dozens of tiny bells overnight", weight: 1 },
   ],
 
   localtopic: [
@@ -4949,6 +4960,7 @@ const tables = {
 	{ value: "We asked for signs and signs were sent: ${prophecy_signs}", weight: 2 },
 	{ value: "${vancian_wizards} captured the secret lore of ${knowledgething} in a book with ${Metallic} pages in a dream they had after celebrating ${holiday}", weight: 1 },
 	{ value: "The ${uc:prophetic_visionary} of ${urbn_cityname} revealed that the ${prophecyartifact}, a powerful artifact, can be found in the once glorious city of ${urbn_cityname}, its ruins crawling with ${huntingmonster} and ${undead_intangible}s now", weight: 2 },
+	{ value: "The Grand Magician of ${urbn_cityname} challenged ${vancian_wizards} to wizard-duel; afterwards, all that remained of their tower was ${deadlootmisc}", weight: 2 },
 
   ],
 
@@ -5153,6 +5165,7 @@ const tables = {
 	{ value: "merciless ${huntingmonster} appointed by Saint ${SaintName} serve as judges for terms of ${fairy_number} years", weight: 1 },
 	{ value: "they punish strangers the same way they martyred Saint ${SaintName}, who was ${martyrdom}", weight: 2 },
 	{ value: "confessions drawn from Fire Torture are weighted less than confessions drawn from Blade or Blood Torture", weight: 1 },
+	{ value: "those accused of wizardism are left out for the imp Vinegar Tom to take his share", weight: 1 },
   ],
 
   punishment: [
@@ -5864,6 +5877,7 @@ const tables = {
 	{ value: "horrible machines crashing into each other", weight: 1 },
 	{ value: "the distinct sound of ${a:MusicalInstrument}", weight: 1 },
 	{ value: "the music of forests and streams", weight: 1 },
+	{ value: "the human-like scream of a horse", weight: 1 },
   ],
 
   studysubject: [
@@ -6500,6 +6514,7 @@ trap_location: [
 	{ value: "${urbn_cityname}, the City of ${urbn_citynickname}, is full of plastic men who change values and beliefs like others change their ${duo_clothing}", weight: 1 },
 	{ value: "due to an old tradition, ${violent_profession_plural} and ${classic_classes_plural} gather in the ${urbn_place_plural} of ${urbn_cityname} to swap stories and share ${alcohol} in celebration of ${holiday}", weight: 1 },
 	{ value: "a down on their luck adventuring party whose ${classic_classes} was slain by ${a:huntingmonster_singular} and their equipment stolen by a gang led by an irate ${QuickNPCJob} they'd wronged somehow are selling a map to ${classic_dungeons} to try to get back on their feet", weight: 1 },
+	{ value: "some call ${urbn_cityname} the ${uc:Jewel_singular} of the ${uc:CompassDirectionPrimary}; others call it the ${tc:Smells_Bad}", weight: 1 },
   ],
 
    urbn_traders: [
@@ -6573,6 +6588,7 @@ trap_location: [
 	{ value: "Kedron", weight: 1 },
 	{ value: "Oliban", weight: 1 },
 	{ value: "Mommur", weight: 1 },
+	{ value: "Dornoch", weight: 1 },
   ],
 //need to overhaul nicknames, city of the x, jewels, masked beggars, and just more specific nouns like of color silk, of infrastructure, urbnplace plural, etc
   urbn_citynickname: [
@@ -7138,6 +7154,8 @@ trap_location: [
 	{ value: "the Prince of Ghost Country", weight: 1 },
 	{ value: "a former ${criminal_singular} who has seen the light and gone straight", weight: 1 },
 	{ value: "a prophet of the centaur tribes", weight: 1 },
+	{ value: "a veteran of light-battles and fierce nature-wars", weight: 1 },
+	{ value: "the old queen", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -7738,7 +7756,7 @@ trap_location: [
 
   wilds_specific_locn: [
     { value: "among the trackless sands of the southern deserts", weight: 1 },
-    { value: "at the bottom of Drear Lake", weight: 1 },
+    { value: "on the shores of Drear Lake", weight: 1 },
     { value: "at the crest of Mockingbird Hill", weight: 1 },
     { value: "beside the mouth of a vast cave", weight: 1 },
     { value: "by the banks of the Mitares", weight: 1 },
@@ -7841,6 +7859,7 @@ trap_location: [
 	{ value: "if you travel far enough ${CompassDirectionPrimary}, you'll come across signs of the army of Prince Axum who marched to the edge of the world", weight: 1 },
 	{ value: "a band of ${humanoid} ${violent_profession_plural} marching under the ${flag} have been spotted near the ${regions} of ${foreignland}", weight: 1 },
 	{ value: "the great dragon ${dragon_name} is said to keep in its hoard among the common gold and jewels a room filled with ${altdragonhoard} and a special chamber dedicated to its collection of ${collection}", weight: 1 },
+	{ value: "a powerful ${bard_titles} who can enchant wild ${AnimalCategory} with their ${MusicalInstrument} has been seen ${wilds_specific_locn}", weight: 1 },
   ],
   
   
@@ -8795,6 +8814,8 @@ trap_location: [
 	{ value: ", accompanied always by ${a:AnimalBigCat} and ${a:AnimalCanine}", weight: 1 },
 	{ value: ", who wears a jeweled ${BladedWeapons_Sword} scabbard", weight: 1 },
 	{ value: ", who is so holy, not even other gods can look into their eyes", weight: 1 },
+	{ value: ", depicted as a gentleman or lady dressed in ${Colors} holding ${a:Weapons} in one hand and ${a:Tools} in the other", weight: 1 },
+	{ value: ", who appears as a shapeless dark mass like the trunk of a blasted tree", weight: 1 },
   ],
   
    FantasyGodExtraTaught: [
@@ -9664,6 +9685,7 @@ trap_location: [
     { value: "the ${uc:Colors} ${uc:AnimalBird}", weight: 3 },
 	{ value: "the Luminous Maiden", weight: 1 },
 	{ value: "${fairy_folk_named}", weight: 1 },
+	{ value: "The Luck of the Scavenger", weight: 1 },
   ],
 
   Smells: [
@@ -10086,6 +10108,7 @@ saint_curse: [
 	{ value: "to only gain sustenance from swallowing ${AnimalInsect}s and other insects", weight: 1 },
 	{ value: "to be hated by dogs", weight: 1 },
 	{ value: "to find clean fresh water too plain", weight: 1 },
+	{ value: "to melt jewels with their touch as though they were ice crystals", weight: 1 },
   ],
   
   light_type: [
@@ -10363,6 +10386,7 @@ celebration_type: [
 	{ value: "the Unborn", weight: 1 },
 	{ value: "Saint ${SaintName}", weight: 2 },
 	{ value: "${uc:Jewels}", weight: 2 },
+	{ value: "the Scavenger", weight: 1 },
   ],
 
     art_visual: [
@@ -11348,6 +11372,7 @@ celebration_type: [
 	{ value: "the Hag of Warning", weight: 1 },
 	{ value: "the Queen of Springtime", weight: 1 },
 	{ value: "Grandmother Spider", weight: 1 },
+	{ value: "Vinegar Tom", weight: 1 },
   ],
   
   afterlife: [
@@ -11900,6 +11925,7 @@ ship_type: [
 	{ value: "whose crew all bear tattoos of ${tattoos}", weight: 1 },
 	{ value: "whose ${ship_crew_rank} has been seen flashing around ${a:former_object} matching the description of the one belonging to ${former_owner}", weight: 1 },
 	{ value: "flying the ${flag} updside-down (a signal of distress)", weight: 1 },
+	{ value: "with a figurehead of Sweet Jane, who knew every future but her own, carved from dryad wood and said to speak prophecies,", weight: 1 },
   ],
   
   ship_crew_rank: [
@@ -13012,6 +13038,7 @@ door_type: [
 	{ value: "to have a courtyard that rings at all hours with the clangor of sword-play and manly sport", weight: 1 },
 	{ value: "to have trained ${AnimalSimian}s that dance ${dance}", weight: 1 },
 	{ value: "to have a well that draws elf blood from the river that runs beneath the world", weight: 1 },
+	{ value: "to have been installed with nightingale floors", weight: 1 },
   ],
   
   castle_moat: [
@@ -13265,7 +13292,7 @@ door_type: [
 	{ value: "journey across ${body_of_water} to an island fortress populated by ${islandpop} and protected by ${islandprotector}", weight: 1 },
 	{ value: "tread on secret paths through the enchanted ${otherworld_names} to get to ${classic_dungeons}", weight: 1 },
 	{ value: "confront a fearsome ${huntingmonster_singular} that feeds on the ${body_part_plural} of men in its lair", weight: 1 },
-	{ value: "gag the watchmen and muffle the bells of the wicked city of ${urbn_cityname}", weight: 1 },
+	{ value: "strangle the watch-dogs and muffle the bells of the wicked city of ${urbn_cityname}", weight: 1 },
   ],
   
   religious_ranks: [
