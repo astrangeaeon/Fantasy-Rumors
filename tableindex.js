@@ -158,6 +158,8 @@ const tables = {
 	{ value: " where the ${huntingmonster} gather for nocturnal assemblies", weight: 1 },
 	{ value: " where they serve teeth in the soup", weight: 1 },
 	{ value: " with its saltwater lakes and rivers", weight: 1 },
+	{ value: " where evil men find the tears of a ${fairy_folk_female} to be a potent aphrodisiac", weight: 1 },
+	{ value: " where they pound drums made from ${AnimalLeather} leather", weight: 1 },
   ],
 
   herdwith: [
@@ -1515,6 +1517,7 @@ const tables = {
 	{ value: "Baby Lon", weight: 1 },
 	{ value: "Smooth Rupert", weight: 1 },
 	{ value: "William Longsword", weight: 1 },
+	{ value: "Drunk Ken", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -2133,6 +2136,7 @@ const tables = {
 	{ value: "whom stern old Time has rubbed with his iron tooth", weight: 1 },
 	{ value: "covered in scratches", weight: 1 },
 	{ value: "whose teeth are of gold", weight: 1 },
+	{ value: "clad only in jewellery, piercings and tattoos", weight: 1 },
   ],
 
   fd: [
@@ -3482,6 +3486,7 @@ const tables = {
 	{ value: "why the Second Sun is no longer in the sky", weight: 1 },
 	{ value: "the strange affinity between all those who have been sung the same lullaby as a baby", weight: 1 },
 	{ value: "the parasite in the Lake of Dreams", weight: 1 },
+	{ value: "the multi-souled creatures like dragons and ${AnimalBird}s, spiritually higher than mortals", weight: 1 },
   ],
 
   landmark: [
@@ -3710,6 +3715,7 @@ const tables = {
 	{ value: "the candles in the paintings that line the walls", weight: 1 },
 	{ value: "glowing ${Jewels} in the floor, walls and ceiling", weight: 1 },
 	{ value: "pulsing, blood-colored lamps", weight: 1 },
+	{ value: "torches that can only be extinguished by the blood of ${humanoids}", weight: 1 },
   ],
 
   Local: [
@@ -9262,7 +9268,7 @@ trap_location: [
     { value: "cloth", weight: 1 },
     { value: "leather", weight: 1 },
     { value: "wine", weight: 1 },
-    { value: "jewelry", weight: 1 },
+    { value: "jewellery", weight: 1 },
     { value: "weaponry", weight: 1 },
     { value: "armor", weight: 1 },
     { value: "water", weight: 1 },
@@ -11339,6 +11345,21 @@ celebration_type: [
 	{ value: "dryads", weight: 1 },
   ],
   
+  fairy_folk_female: [
+    { value: "white fairy", weight: 1 },
+	{ value: "black fairy", weight: 1 },
+	{ value: "green fairy", weight: 1 },
+	{ value: "banshee", weight: 1 },
+	{ value: "lake maiden", weight: 1 },
+	{ value: "river maiden", weight: 1 },
+	{ value: "pixie", weight: 1 },
+	{ value: "selkie", weight: 1 },
+	{ value: "nine-tailed fox", weight: 1 },
+	{ value: "nymph", weight: 1 },
+	{ value: "swan-may", weight: 1 },
+	{ value: "dryad", weight: 1 },
+  ],
+  
   fairy_folk_named: [
     { value: "Granny Squannit", weight: 1 },
 	{ value: "Yallery Brown", weight: 1 },
@@ -12862,6 +12883,7 @@ door_type: [
 	{ value: "breaking the magic of ${vancian_wizards}, who crumbled to dust, being old and full of days", weight: 1 },
 	{ value: "commanding the lions and serpents of the desert to dig graves for the ${ancientpeople}", weight: 1 },
 	{ value: "restoring life to the stray dog struck by a runaway ${vehicle}", weight: 1 },
+	{ value: "driving the ${AnimalPest}s out of ${foreignland}", weight: 1 },
   ],
   
   diseases: [
@@ -13605,7 +13627,7 @@ door_type: [
 	{ value: "Shan Farway", weight: 1 },
 	{ value: "Simbilis XVI", weight: 1 },
 	{ value: "Snodbeth the Gay", weight: 1 },
-	{ value: "Tamurello", weight: 1 },
+	{ value: "Tamurello the Selcouth", weight: 1 },
 	{ value: "Tchamast the Misogynist", weight: 1 },
 	{ value: "Teutch of the Private Infinity", weight: 1 },
 	{ value: "Turjan of Miir", weight: 1 },
@@ -13617,6 +13639,7 @@ door_type: [
 	{ value: "Sesphra of the Dreams", weight: 1 },
 	{ value: "Fizzburp the Gay", weight: 1 },
 	{ value: "Phasellus Vo", weight: 1 },
+	{ value: "the Recognizer", weight: 1 },
   ],
   
   handwriting: [
@@ -13753,6 +13776,7 @@ door_type: [
 	{ value: "the heir to the ${uc:AnimalThroneType} Throne, who is currently trapped at the top of a mountain of glass", weight: 1 },
 	{ value: "the ${cod_tree_type} tree that ${ntc} rested beneath on their way to the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "a cure for leprosy, plague, ${diseases} and hangover", weight: 1 },
+	{ value: "a vial of ${fairy_folk_female} tears", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -14150,6 +14174,8 @@ door_type: [
 	{ value: "one of the ${monster_hybrid} abominations created by Hector the Pest for the Nightsoil Queen", weight: 1 },
 	{ value: "${a:daemontype} daemon from the Hell ${hell_names}", weight: 1 },
 	{ value: "the tree of a suicide transplanted from the inferno that bleeds red blood when cut", weight: 1 },
+	{ value: "a massive pulsating egg, unctuous and vile-smelling, brought back from the ${Letters} Dimension by ${vancian_wizards}", weight: 1 },
+	{ value: "the unmistakable body of ${heroes_and_villains} frozen in a block of magical ice", weight: 1 },
   ],
   
   living_treasure_monster: [
@@ -14162,7 +14188,7 @@ door_type: [
   ],
   
   living_treasure_mimic_children: [
-    { value: "jewelry box", weight: 1 },
+    { value: "jewellery box", weight: 1 },
 	{ value: "hat box", weight: 1 },
 	{ value: "humidor", weight: 1 },
 	{ value: "safe", weight: 1 },
@@ -14718,7 +14744,7 @@ door_type: [
 	{ value: "dolls and toys", weight: 1 },
 	{ value: "stoneware", weight: 1 },
 	{ value: "agricultural tools", weight: 1 },
-	{ value: "jewelry", weight: 1 },
+	{ value: "jewellery", weight: 1 },
 	{ value: "footwear", weight: 1 },
   ],
   
