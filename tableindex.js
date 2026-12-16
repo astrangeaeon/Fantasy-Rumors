@@ -3429,6 +3429,7 @@ const tables = {
 	{ value: "${EgyptianNameMale}, the ${ordinal} prince of the ${uc:ordinal} Dynasty, mummified when he was eight years old", weight: 1 },
 	{ value: "the ${AnimalFamiliar}-god ${FantasyGodName}", weight: 1 },
 	{ value: "the ${uc:Colors} Priests and ${uc:Jewel_singular}-wearers of ${foreign_adj}${foreignland}", weight: 1 },
+	{ value: "${dragon_name}, an elephant-dragon from distant ${foreignland}${foreign_phrase}", weight: 1 },
   ],
 
   kinganimal: [
@@ -4089,8 +4090,8 @@ const tables = {
 
   magic_compass: [
     { value: "${urbn_place}", weight: 3 },
-    { value: "${magicusertype}", weight: 1 },
-    { value: "${mysterymeat}", weight: 1 },
+    { value: "${magicusertype}", weight: 2 },
+    { value: "${mysterymeat}", weight: 2 },
     { value: "cemetery", weight: 1 },
     { value: "dimensional gateway", weight: 1 },
     { value: "fruit-bearing tree", weight: 1 },
@@ -4103,6 +4104,10 @@ const tables = {
     { value: "source of royal blood", weight: 1 },
     { value: "source of water", weight: 1 },
     { value: "undead creature", weight: 1 },
+	{ value: "${criminal_singular}", weight: 2 },
+	{ value: "${huntingmonster_singular}", weight: 2 },
+	{ value: "${aristocratic_robbed_place_religious}", weight: 2 },
+	{ value: "${Jewel_singular}", weight: 2 },
   ],
 
   magicalcommonobject: [
@@ -4330,6 +4335,7 @@ const tables = {
 	{ value: "the bejeweled skull of ${vancian_wizards} with its 300 teeth", weight: 1 },
 	{ value: "the ten-fingered skeletal left arm of ${vancian_wizards}", weight: 1 },
 	{ value: "a golden urn filled with the tears of Saint ${SaintName}", weight: 1 },
+	{ value: "a magic rod that can be adjusted to point towards the nearest ${magic_compass}, ${magic_compass} or ${magic_compass}", weight: 1 },
   ],
 
   membership: [
@@ -5859,6 +5865,7 @@ const tables = {
 	{ value: "members of the Cult of the Arrow practice archery so fanatically that they are probably the best in the world, able to shoot the bow-strings of enemy archers in the first volley", weight: 1 },
 	{ value: "forest lions are given great honor for having once attacked the camels of an invading army", weight: 1 },
 	{ value: "the fishermen bait their hooks with human flesh to catch large swarms of blood-eels", weight: 1 },
+	{ value: "they believe the ${AnimalMainExpanded} is so holy, not even the Devil, the ultimate shapeshifter, can assume its form", weight: 1 },
   ],
 
   strangenoises: [
@@ -6379,6 +6386,7 @@ trap_location: [
 	{ value: "${a:humanoid_monsters} roams the ${floors} floor, randomly firing a magic crossbow whose quarrels slip effortlessly through solid doors and stone walls but not the flesh of men", weight: 1 },
 	{ value: "the boss of a gang of ${trap_builder} on the ${floors} floor found an ancient ${ancientpeople_singular} weapon inscribed with text roughly translated as ${po:FantasyGodName} ${tc:MusicalInstrument} in ${a:DungeonRoom} but has not figured out how to use it yet", weight: 1 },
 	{ value: "for some mysterious reason, ${vancian_wizards} gave an arcane device known only as ${po:FantasyGodName} ${tc:magicalcommonobject} to ${a:humanoid_monsters} with ${a:vocal_range} voice on the ${floors} floor who has been creating havoc with it ever since", weight: 1 },
+	{ value: "${a:humanoid_monsters} roams the ${floors} floor wearing mismatched gloves, on the right hand ${a:duo_clothing_material} mitten that points towards the nearest ${magic_compass} and on the left ${a:Metallic} gauntlet that points towards the nearest ${magic_compass}", weight: 1 },
   ],
 
   treasureA: [
@@ -6987,6 +6995,7 @@ trap_location: [
 	{ value: "an imp and ${a:fairy_folk} from another dimension here on a mission to sabotage reality", weight: 1 },
 	{ value: "a trio of boastful giant-killers", weight: 1 },
 	{ value: "seven King's-daughters", weight: 1 },
+	{ value: "two dreamy philosophers from ${foreignland}${foreign_phrase}", weight: 1 },
   ],
 
   urbn_subjectsingular: [
@@ -7613,6 +7622,7 @@ trap_location: [
 	{ value: "attracts an uncivilized giant whose stony shits are the size of ${a:AnimalDogBreed}", weight: 1 },
 	{ value: "marks a plot of land where fallen trees lay undecayed, where nature's works are stopt", weight: 1 },
 	{ value: "marks where a group of ${huntingmonster}, blessed by the ${AnimalFamiliar}-god ${FantasyGodName}, make their home", weight: 1 },
+	{ value: "marks where an atavistic tribe of ${trap_builder}, ignorant of how to start a fire, drag burning logs with them wherever they go", weight: 1 },
   ],
 
   wilds_hook2: [
@@ -7723,6 +7733,7 @@ trap_location: [
 	{ value: "there stand three ancient wells whose waters reflect scenes of the past, present and future", weight: 1 },
 	{ value: "lays the scattered wreckage of an ancient ${ship_type}, with the ${flag} faded but recognizable not far away", weight: 1 },
 	{ value: "${a:living_treasure_monster} has made its lair in the discarded boot of a giant", weight: 1 },
+	{ value: "there's a river where mimics who disguise themselves as golden treasures drown those who reach into the water for them, but someone has thrown a real treasure among them to keep it safe", weight: 1 },
   ],
 
   wilds_locn: [
@@ -7738,6 +7749,7 @@ trap_location: [
     { value: "only visible by starlight", weight: 1 },
     { value: "that you must say a holy word to see", weight: 1 },
 	{ value: "on a high hill", weight: 2 },
+	{ value: "in ${foreign_adj}${foreignland}${foreign_phrase}", weight: 2 },
   ],
 
   wilds_noun: [
@@ -13755,6 +13767,7 @@ door_type: [
 	{ value: "ashes and a broken ${broken_objects}", weight: 2 },
 	{ value: "ogre-sized ${duo_clothing}", weight: 2 },
 	{ value: "skulls with etchings of ${a:AnimalMainExpanded} on them", weight: 1 },
+	{ value: "${trap_builder} spoor and a discarded ${Weapons} bearing the thunder rune", weight: 2 },
   ],
   
   fetch_quest_object: [
@@ -13802,6 +13815,7 @@ door_type: [
 	{ value: "${a:magicalcommonobject} made of gold", weight: 1 },
 	{ value: "a life-sized ${DecorativeStone} sculpture of ${a:AnimalBigCat} in repose by ${artists}", weight: 1 },
 	{ value: "a spellbook in the ${handwriting} of ${vancian_wizards}", weight: 1 },
+	{ value: "${a:AnimalBird} that has fed from the Prophet's ear", weight: 1 },
   ],
   
   hallucination: [
@@ -13993,6 +14007,7 @@ door_type: [
 	{ value: "a giant ${AnimalInsect} laying clutches of loathsome eggs in tunnels below the major ${humanoid} cities of the continent", weight: 1 },
 	{ value: "what can only be ${dragon_name}, the blasphemous iridescent wyrm whose black blood taints the golden fields", weight: 1 },
 	{ value: "${dungeon_mural_human_adj} ${humanoids} ${dungeon_mural_human_verb}", weight: 1 },
+	{ value: "${a:AnimalWater} bearing the souls of the dead across ${Colors} waters to the enchanted ${otherworld_names}", weight: 1 },
   ],
   
   dungeon_mural_individual: [
