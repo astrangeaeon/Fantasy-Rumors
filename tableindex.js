@@ -2419,6 +2419,7 @@ const tables = {
 	{ value: "Firalond", weight: 1 },
 	{ value: "Karlysh", weight: 1 },
 	{ value: "Parigi", weight: 1 },
+	{ value: "Tashbaan", weight: 1 },
   ],
 
   funeralcustom: [
@@ -4449,7 +4450,7 @@ const tables = {
     { value: "A greedy ${monsterA} on the ${floors} floor can be bargained with if its desire for ${collection} to add to its collection is appeased", weight: 1 },
     { value: "${a:monsterA} on the ${floors} floor, pregnant for over a decade, offers to free ${urbn_subjectsingular} they hold captive if any can offer relief", weight: 1 },
     { value: "Here the ${huntingmonster} of ${foreign_adj}${foreignland}${foreign_phrase} dwell amid squalor and noise, bellowing and vomiting black gore", weight: 1 },
-	{ value: "${monstertype} prays to ${a:idol} in the ruins of ${a:DungeonRoom} on the ${floors} floor", weight: 1 },
+	{ value: "${monstertype} prays to ${a:idol} ${obj_or_room} on the ${floors} floor", weight: 1 },
 	{ value: "${monstertype} will grant sanctuary for three days in its castle if given a gift of ${Jewels}", weight: 1 },
 	{ value: "in a desolate ${DungeonRoom}, with only ${a:DungeonObject} and a dead ${magicusertype} for company, one of the ${monster_hybrid} abominations created by Hector the Pest for the Nightsoil Queen roars in anguish and confusion", weight: 1 },
 	{ value: "a sphinx looms at the top of every staircase, each requiring an answer to a different question", weight: 1 },
@@ -6996,6 +6997,7 @@ trap_location: [
 	{ value: "a trio of boastful giant-killers", weight: 1 },
 	{ value: "seven King's-daughters", weight: 1 },
 	{ value: "two dreamy philosophers from ${foreignland}${foreign_phrase}", weight: 1 },
+	{ value: "dwarf connoisseurs of the brave smells of different stones", weight: 1 },
   ],
 
   urbn_subjectsingular: [
@@ -7177,6 +7179,7 @@ trap_location: [
 	{ value: "a prophet of the centaur tribes", weight: 1 },
 	{ value: "a veteran of light-battles and fierce nature-wars", weight: 1 },
 	{ value: "the old queen", weight: 1 },
+	{ value: "a dragonslayer from ${foreign_adj}${foreignland}", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -11116,6 +11119,7 @@ celebration_type: [
 	{ value: " that changes form with the phases of the moon", weight: 1 },
 	{ value: " painted with a design of ${a:foreignland} ${ship_type} consumed by ${Colors} flames,", weight: 1 },
 	{ value: " made from an unbreakable mirror", weight: 1 },
+	{ value: " painted with a design of two ${trap_builder} wrestling on ${a:Jewel_singular}", weight: 1 },
   ],
   
    shield_type: [
@@ -13816,6 +13820,7 @@ door_type: [
 	{ value: "a life-sized ${DecorativeStone} sculpture of ${a:AnimalBigCat} in repose by ${artists}", weight: 1 },
 	{ value: "a spellbook in the ${handwriting} of ${vancian_wizards}", weight: 1 },
 	{ value: "${a:AnimalBird} that has fed from the Prophet's ear", weight: 1 },
+	{ value: "a fierce war-stallion, trained to kick and bite", weight: 1 },
   ],
   
   hallucination: [
@@ -13997,7 +14002,7 @@ door_type: [
 	{ value: "${a:dungeon_mural_monster_primal} dressing a shadow in the flesh of ${a:humanoid}", weight: 1 },
 	{ value: "${hieroglyphics}", weight: 1 },
 	{ value: "a great warrior, wounded in a battle with ${hiero_b}, being laid to sleep on a stone slab in a cave protected by ${a:dungeon_mural_monster_primal}", weight: 1 },
-	{ value: "a great disaster, after which a bent-backed elder hands a key, a mask and a staff to an apprentice, little more than ${a:boyorgirl}", weight: 1 },
+	{ value: "a great disaster, after which a bent-backed elder hands a key, a mask, ${a:Weapons} and ${a:MusicalInstrument} to an apprentice, little more than ${a:boyorgirl}", weight: 1 },
 	{ value: "${dungeon_mural_divine} having a nightmare of ${creepyvillain} emerging into the world", weight: 1 },
 	{ value: "the city of ${urbn_cityname} being overrun by ${hiero_b} and a handful of ${humanoid} refugees escaping", weight: 1 },
 	{ value: "${dungeon_mural_divine} chaining ${creepyvillain} to ${a:Colors} comet", weight: 1 },
@@ -14090,7 +14095,7 @@ door_type: [
    dungeon_mural_human_dress: [
     { value: "adorned with ${Colors} feathers", weight: 1 },
 	{ value: "pierced with ${Jewels}", weight: 1 },
-	{ value: "draped in primiitve furs", weight: 1 },
+	{ value: "draped in primitive furs", weight: 1 },
 	{ value: "wearing ${a:Colors} goblin mask", weight: 1 },
 	{ value: "wearing ${a:necklace_type}", weight: 1 },
 	{ value: "wearing only ${a:Colors} ${duo_clothing_singular}", weight: 1 },
@@ -14191,6 +14196,7 @@ door_type: [
 	{ value: "the tree of a suicide transplanted from the inferno that bleeds red blood when cut", weight: 1 },
 	{ value: "a massive pulsating egg, unctuous and vile-smelling, brought back from the ${Letters} Dimension by ${vancian_wizards}", weight: 1 },
 	{ value: "the unmistakable body of ${heroes_and_villains} frozen in a block of magical ice", weight: 1 },
+	{ value: "a confused and elderly human who claims to be ${larger_than_life}, and may well be", weight: 1 },
   ],
   
   living_treasure_monster: [
