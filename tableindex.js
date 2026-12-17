@@ -160,6 +160,7 @@ const tables = {
 	{ value: " with its saltwater lakes and rivers", weight: 1 },
 	{ value: " where evil men find the tears of a ${fairy_folk_female} to be a potent aphrodisiac", weight: 1 },
 	{ value: " where they pound drums made from ${AnimalLeather} leather", weight: 1 },
+	{ value: " where they vomit in joy and laugh in sorrow", weight: 1 },
   ],
 
   herdwith: [
@@ -1269,6 +1270,49 @@ const tables = {
     { value: "the Scorpion Ballet", weight: 1 },
     { value: "the tarantella dance", weight: 1 },
     { value: "the Tykon Wiggle", weight: 1 },
+  ],
+  
+  dance_adj: [
+    { value: "intimate", weight: 1 },
+    { value: "primitive", weight: 1 },
+    { value: "exciting", weight: 1 },
+    { value: "controversial", weight: 1 },
+    { value: "old-fashioned", weight: 1 },
+    { value: "trendy", weight: 1 },
+    { value: "improvisational", weight: 1 },
+	{ value: "simple", weight: 1 },
+    { value: "complex", weight: 1 },
+  ],
+  
+  dance_type: [
+    { value: "dance", weight: 1 },
+    { value: "jive", weight: 1 },
+    { value: "jig", weight: 1 },
+    { value: "hop", weight: 1 },
+    { value: "swing dance", weight: 1 },
+    { value: "shuffle", weight: 1 },
+    { value: "slow dance", weight: 1 },
+	{ value: "square dance", weight: 1 },
+    { value: "waltz", weight: 1 },
+    { value: "country dance", weight: 1 },
+    { value: "court dance", weight: 1 },
+  ],
+  
+  dance_prop: [
+    { value: "fire", weight: 1 },
+    { value: "a trained ${AnimalFarm}", weight: 1 },
+    { value: "a practice ${BladedWeapons_Sword}", weight: 1 },
+    { value: "${duo_clothing_adj} ${Colors} ${duo_clothing}", weight: 1 },
+    { value: "${thingbeyond}", weight: 1 },
+    { value: "${sport_obj}", weight: 1 },
+    { value: "${AnimalBird} masks", weight: 1 },
+  ],
+  
+  dance_name: [
+    { value: "the ${uc:huntingmonster_singular}", weight: 1 },
+    { value: "the ${uc:severe_weather}", weight: 1 },
+    { value: "the ${uc:AnimalInsect}", weight: 1 },
+    { value: "the ${foreignland} Bop", weight: 1 },
   ],
 
   heroes_and_villains: [
@@ -3352,6 +3396,7 @@ const tables = {
 	{ value: "a child vampire", weight: 1 },
 	{ value: "giants whose stone-hard teeth have no trouble crunching the teeth and bones of men, which they treat as a delicacy", weight: 1 },
 	{ value: "a hydralisk, a basilisk with multiple heads", weight: 1 },
+	{ value: "smoke artists whose creations linger", weight: 1 },
   ],
 
   island_riches: [
@@ -5867,6 +5912,7 @@ const tables = {
 	{ value: "forest lions are given great honor for having once attacked the camels of an invading army", weight: 1 },
 	{ value: "the fishermen bait their hooks with human flesh to catch large swarms of blood-eels", weight: 1 },
 	{ value: "they believe the ${AnimalMainExpanded} is so holy, not even the Devil, the ultimate shapeshifter, can assume its form", weight: 1 },
+	{ value: "the people believe ${a:Jewel_singular} is poisonous if swallowed, creates a rash if it touches skin and causes disease if kept in close proximity", weight: 1 },
   ],
 
   strangenoises: [
@@ -6536,6 +6582,7 @@ trap_location: [
 	{ value: "due to an old tradition, ${violent_profession_plural} and ${classic_classes_plural} gather in the ${urbn_place_plural} of ${urbn_cityname} to swap stories and share ${alcohol} in celebration of ${holiday}", weight: 1 },
 	{ value: "a down on their luck adventuring party whose ${classic_classes} was slain by ${a:huntingmonster_singular} and their equipment stolen by a gang led by an irate ${QuickNPCJob} they'd wronged somehow are selling a map to ${classic_dungeons} to try to get back on their feet", weight: 1 },
 	{ value: "some call ${urbn_cityname} the ${uc:Jewel_singular} of the ${uc:CompassDirectionPrimary}; others call it the ${tc:Smells_Bad}", weight: 1 },
+	{ value: "${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} that sometimes involves ${dance_prop} called ${dance_name}", weight: 1 },
   ],
 
    urbn_traders: [
@@ -8845,6 +8892,7 @@ trap_location: [
 	{ value: ", who is so holy, not even other gods can look into their eyes", weight: 1 },
 	{ value: ", depicted as a gentleman or lady dressed in ${Colors} holding ${a:Weapons} in one hand and ${a:Tools} in the other", weight: 1 },
 	{ value: ", who appears as a shapeless dark mass like the trunk of a blasted tree", weight: 1 },
+	{ value: ", depicted with their ${rune_object} of furious living gold", weight: 1 },
   ],
   
    FantasyGodExtraTaught: [
@@ -14323,6 +14371,7 @@ door_type: [
 	{ value: "the People of the ${uc:landscape_types_basic_singular} who live outside the city have been encouraging ${crime_singular} to further their revolutionary political goals", weight: 1 },
 	{ value: "${gates_prefix} Gate has been sealed, leaving the narrow and congested Gate ${gates_suffix} as the only way into or out of the city", weight: 1 },
 	{ value: "a great castle has fallen down and a great forest has grown up, surely the work of god-magic", weight: 1 },
+	{ value: "the male children of the ${RoyalTitleFemale} have been transformed into ${AnimalBigCat} cubs", weight: 1 },
   ],
   
   damaged_city_thing: [
