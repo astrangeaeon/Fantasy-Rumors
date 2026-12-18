@@ -161,6 +161,7 @@ const tables = {
 	{ value: " where evil men find the tears of a ${fairy_folk_female} to be a potent aphrodisiac", weight: 1 },
 	{ value: " where they pound drums made from ${AnimalLeather} leather", weight: 1 },
 	{ value: " where they vomit in joy and laugh in sorrow", weight: 1 },
+	{ value: " land of wicked ${humanoids} and ${landscape_types_basic_singular} dogs", weight: 1 },
   ],
 
   herdwith: [
@@ -472,6 +473,7 @@ const tables = {
 	{ value: " who kept the red elf of dawn in their dungeon,", weight: 1 },
 	{ value: " who had three bands of iron around their heart to keep it from breaking,", weight: 1 },
 	{ value: " who commanded the daemons to go forth and multiply,", weight: 1 },
+	{ value: " whose dance sustained the world,", weight: 1 },
   ],
 
   hundred_words: [
@@ -1403,7 +1405,7 @@ const tables = {
     { value: "Fergus True-lips", weight: 1 },
     { value: "Filthy Edd", weight: 1 },
     { value: "Flying Swallow", weight: 1 },
-    { value: "Garos of Assam", weight: 1 },
+    { value: "Drakeslayer Garos", weight: 1 },
     { value: "Gragna the Builder", weight: 1 },
     { value: "Graverobber Cinderlad", weight: 1 },
     { value: "Grey-clad Geshtinanna", weight: 1 },
@@ -1562,6 +1564,7 @@ const tables = {
 	{ value: "Smooth Rupert", weight: 1 },
 	{ value: "William Longsword", weight: 1 },
 	{ value: "Drunk Ken", weight: 1 },
+	{ value: "Ombudsman Bernadette", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -3534,6 +3537,9 @@ const tables = {
 	{ value: "the strange affinity between all those who have been sung the same lullaby as a baby", weight: 1 },
 	{ value: "the parasite in the Lake of Dreams", weight: 1 },
 	{ value: "the multi-souled creatures like dragons and ${AnimalBird}s, spiritually higher than mortals", weight: 1 },
+	{ value: "all the beings above the earth", weight: 1 },
+	{ value: "all the beings upon the earth", weight: 1 },
+	{ value: "all the beings below the earth", weight: 1 },
   ],
 
   landmark: [
@@ -3833,6 +3839,8 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been known to ${mindaltering} at ${boundary_times} in their ${local_domestic_spaces} to make theosophical ventures into the garden of esoteric knowledge", weight: 1 },
 	{ value: "${a:fairy_folk} fell in love with ${a:QuickNPCJob} and carried them off to the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, found a cave with seven sleeping men attired like ancient ${ancientpeople} in ${duo_clothing_adj} ${Colors} ${duo_clothing}; when they tried to disrobe one of them, their arm withered", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} playing ${a:sport_adj} sport that combines ${sport_obj}, ${magicalcommonobject_plural} and ${a:AnimalFarm}", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} trying to do ${a:dance_adj} ${dance_type} called ${dance_name} that's popular with ${humanoid_young} in the city of ${urbn_cityname}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -6582,7 +6590,7 @@ trap_location: [
 	{ value: "due to an old tradition, ${violent_profession_plural} and ${classic_classes_plural} gather in the ${urbn_place_plural} of ${urbn_cityname} to swap stories and share ${alcohol} in celebration of ${holiday}", weight: 1 },
 	{ value: "a down on their luck adventuring party whose ${classic_classes} was slain by ${a:huntingmonster_singular} and their equipment stolen by a gang led by an irate ${QuickNPCJob} they'd wronged somehow are selling a map to ${classic_dungeons} to try to get back on their feet", weight: 1 },
 	{ value: "some call ${urbn_cityname} the ${uc:Jewel_singular} of the ${uc:CompassDirectionPrimary}; others call it the ${tc:Smells_Bad}", weight: 1 },
-	{ value: "${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} that sometimes involves ${dance_prop} called ${dance_name}", weight: 1 },
+	{ value: "all the ${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} called ${dance_name} that sometimes involves ${dance_prop}", weight: 1 },
   ],
 
    urbn_traders: [
@@ -8869,6 +8877,15 @@ trap_location: [
 	{ value: "${FantasyGodNameFemale}, ${FantasyGodAdjective} Queen of ${uc:FantasyDomain}${FantasyGodExtra}", weight: 1 },
 	{ value: "${FantasyGodNameMale}, ${FantasyGodAdjective} Despiser of ${uc:FantasyDomain}${FantasyGodExtra}", weight: 1 },
 	{ value: "${FantasyGodNameFemale}, ${FantasyGodAdjective} Eternal Foe of ${uc:FantasyDomain}${FantasyGodExtra}", weight: 1 },
+  ],
+  
+  FantasyGods_noextra: [
+    { value: "${FantasyGodNameFemale}, ${FantasyGodAdjective} Empress of ${uc:FantasyDomain} and ${uc:FantasyDomain}", weight: 1 },
+    { value: "${FantasyGodNameMale}, ${FantasyGodAdjective} High Lord of ${uc:FantasyDomain} and ${uc:FantasyDomain}", weight: 1 },
+	{ value: "${FantasyGodNameMale}, ${FantasyGodAdjective} Guardian of ${uc:FantasyDomain}", weight: 1 },
+	{ value: "${FantasyGodNameFemale}, ${FantasyGodAdjective} Queen of ${uc:FantasyDomain}", weight: 1 },
+	{ value: "${FantasyGodNameMale}, ${FantasyGodAdjective} Despiser of ${uc:FantasyDomain}", weight: 1 },
+	{ value: "${FantasyGodNameFemale}, ${FantasyGodAdjective} Eternal Foe of ${uc:FantasyDomain}", weight: 1 },
   ],
   
   FantasyGodAdjective: [
@@ -13574,6 +13591,7 @@ door_type: [
 	{ value: "${dragon_name} the great wyrm was defeated by a pack of wolves and snake-eagles", weight: 1 },
 	{ value: "${heroes_and_villains} captured the ${daemontype} daemon ${DemonName} by a ruse, later burying them alive near ${landmark}", weight: 1 },
 	{ value: "Saint ${SaintName} began practicing shoelessness", weight: 1 },
+	{ value: "${heroes_and_villains} was spoken to by the divine ${FantasyGods_noextra} in the form of ${a:AnimalMainExpanded}", weight: 1 },
   ],
   
   shrine_type: [
