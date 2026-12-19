@@ -165,6 +165,9 @@ const tables = {
 	{ value: " where they eat ${AnimalReptile}s and butterflies in darkness", weight: 1 },
 	{ value: " with its gods and god-ghosts", weight: 1 },
 	{ value: " with its lightning-scarred ${landscape_types_basic}", weight: 1 },
+	{ value: " where the fish and birds are artificial", weight: 1 },
+	{ value: " where they kill by torture, not simple sword-thrust", weight: 1 },
+	{ value: " where the experiments of ${vancian_wizards} with light amputated the rainbow, so it shines only red, yellow and green", weight: 1 },
   ],
 
   herdwith: [
@@ -477,6 +480,7 @@ const tables = {
 	{ value: " who had three bands of iron around their heart to keep it from breaking,", weight: 1 },
 	{ value: " who commanded the daemons to go forth and multiply,", weight: 1 },
 	{ value: " whose dance sustained the world,", weight: 1 },
+	{ value: " who escaped from his foes on the back of ${a:AnimalWater},", weight: 1 },
   ],
 
   hundred_words: [
@@ -1087,6 +1091,7 @@ const tables = {
 	{ value: "the Gelder of Men", weight: 1 },
 	{ value: "the Nightmare Dogs", weight: 1 },
 	{ value: "Cipactli, the Chaos-Giant or Giantess", weight: 1 },
+	{ value: "the Stone Who Gets Blood From Men", weight: 1 },
   ],
 
   criminals: [
@@ -1734,6 +1739,7 @@ const tables = {
 	{ value: "A gallery curated by ${fire_tender} on the ${floors} floor contains dozens of paintings of ${AnimalMain}s, including one by ${artists}, the famous ${huntingmonster_singular} painter ", weight: 1 },
 	{ value: "${dungeon_mural_type} depicting ${dungeon_mural} ${dungeon_mural_conceals}", weight: 1 },
 	{ value: "the body of ${a:humanoid} wrapped mockingly in the ${flag} hangs from the ceiling of ${a:DungeonRoom} on the ${floors} floor", weight: 1 },
+	{ value: "two-thirds of a triptych painting ${art_verb} ${painting_subject_matter} is the centerpiece of ${a:DungeonRoom} on the ${floors} floor", weight: 1 },
   ],
   
   dungeon_mural_type: [
@@ -1856,6 +1862,7 @@ const tables = {
 	{ value: "diaphanous", weight: 1 },
 	{ value: "uncomfortable", weight: 1 },
 	{ value: "ceremonial", weight: 1 },
+	{ value: "jeweled", weight: 1 },
   ],
   
   duo_clothing_material: [
@@ -2512,7 +2519,7 @@ const tables = {
 	{ value: "vegetable seeds are placed in the mouths of the dead that grow into communal crops called graveyard ${FantasyMeal_Vegetable} or the like", weight: 1 },
 	{ value: "the dead are clothed in feathers like birds", weight: 1 },
 	{ value: "bodies are buried standing up, not at rest", weight: 1 },
-	{ value: "tombs contain artifical stone skeletons, each individual bone carefully carved and polished", weight: 1 },
+	{ value: "tombs contain artificial stone skeletons, each individual bone carefully carved and polished", weight: 1 },
 	{ value: "the chiefs and their loved ones are buried secretly in a deep pit so their enemies can't dig up their bones to use as fishooks or as arrows to hunt mice with", weight: 1 },
 	{ value: "a body is always buried in a separate chamber from its ${body_part}", weight: 1 },
   ],
@@ -3413,6 +3420,7 @@ const tables = {
 	{ value: "giants whose stone-hard teeth have no trouble crunching the teeth and bones of men, which they treat as a delicacy", weight: 1 },
 	{ value: "a hydralisk, a basilisk with multiple heads", weight: 1 },
 	{ value: "smoke artists whose creations linger", weight: 1 },
+	{ value: "${a:humanoid_monsters} not fond of introspection", weight: 1 },
   ],
 
   island_riches: [
@@ -3553,6 +3561,7 @@ const tables = {
 	{ value: "all the beings above the earth", weight: 1 },
 	{ value: "all the beings upon the earth", weight: 1 },
 	{ value: "all the beings below the earth", weight: 1 },
+	{ value: "the 14th Imperfection", weight: 1 },
   ],
 
   landmark: [
@@ -3644,6 +3653,7 @@ const tables = {
 	{ value: "the Court of Fallen Stars", weight: 1 },
 	{ value: "the Pyramid of the Sun", weight: 1 },
 	{ value: "the Cradle of Despair", weight: 1 },
+	{ value: "the elven ${Jewel_singular} mine", weight: 1 },
   ],
   
   inn_name_subjects: [
@@ -4115,6 +4125,7 @@ const tables = {
 	{ value: "${a:po:QuickNPCJobPoor} son has been in misery since swallowing an itching-fish on a dare", weight: 1 },
 	{ value: "${a:QuickNPC} has filled a hole with ${alcohol_wine} and begun stirring it with a stick", weight: 1 },
 	{ value: "a farmer's ${AnimalFarm}s were all tied with dozens of tiny bells overnight", weight: 1 },
+	{ value: "a Talking Dog from ${foreign_adj}${foreignland}${foreign_phrase} has arrived, warning about the rise of ${creepyvillain}", weight: 1 },
   ],
 
   localtopic: [
@@ -7252,6 +7263,7 @@ trap_location: [
 	{ value: "the old queen", weight: 1 },
 	{ value: "a dragonslayer from ${foreign_adj}${foreignland}", weight: 1 },
 	{ value: "a princess reverse-glamoured by ${fairy_folk_named} to appear as a ragged beggar-maid", weight: 1 },
+	{ value: "a wizard from the tomb-world Charn", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -9488,6 +9500,7 @@ trap_location: [
     { value: "deserted by men, a home for ${herdanimal} now ", weight: 1 },
 	{ value: "the last known location of ${relic}", weight: 1 },
 	{ value: "famous for producing ${a:idol}", weight: 1 },
+	{ value: "famous for its Tombs for the Living", weight: 1 },
   ],
 
   QuickNPC: [
@@ -12326,6 +12339,7 @@ ship_type: [
 	{ value: "Bowstrings and Arrowheads", weight: 1 },
 	{ value: "The Raccoon Opera", weight: 1 },
 	{ value: "Crossing the Border", weight: 1 },
+	{ value: "Jewels for Eyes, a Cape of Human Ears", weight: 1 },
   ],
   
   
@@ -13747,6 +13761,7 @@ door_type: [
 	{ value: "Fizzburp the Gay", weight: 1 },
 	{ value: "Phasellus Vo", weight: 1 },
 	{ value: "the Recognizer", weight: 1 },
+	{ value: "the Warlock of Firetop Mountain", weight: 1 },
   ],
   
   handwriting: [
@@ -14410,7 +14425,7 @@ door_type: [
 	{ value: "as a symbol of high justice a permanent and busy gallows has been set up in the center of town", weight: 1 },
 	{ value: "the ${DecorativeStone} statue of the ${tc:statue_adj} ${statue_subject} that's stood for decades near ${urbn_street_names} has ${statue_condition}", weight: 1 },
 	{ value: "the king's ${prophetic_visionary} gave displeasing counsel and was forced from their roomy ${aristocratic_home} to live in ${a:liquid_containers_large} in an alcove on the outer walls of the city", weight: 1 },
-	{ value: "real ${trap_builder} have moved into the picturesque artifical ruins on the grounds of the baron's ${aristocratic_home}", weight: 1 },
+	{ value: "real ${trap_builder} have moved into the picturesque artificial ruins on the grounds of the baron's ${aristocratic_home}", weight: 1 },
 	{ value: "the nearby farms have been mysteriously abandoned, threatening the city with famine", weight: 1 },
 	{ value: "${FantasyNameMale} the great ${criminal_singular} was captured and sentenced to hang, but the sentence was poorly executed, and so by law he was let go and remains at large", weight: 1 },
 	{ value: "the People of the ${uc:landscape_types_basic_singular} who live outside the city have been encouraging ${crime_singular} to further their revolutionary political goals", weight: 1 },
@@ -14453,7 +14468,7 @@ door_type: [
   bar_stories: [
     { value: "was born of noble twins who committed incest at the behest of either the ${daemontype} daemon ${DemonName} or ${FantasyGods}", weight: 1 },
     { value: "and eating flies spent ${fairy_number} years as ${a:AnimalReptile} for breaking a taboo in the enchanted ${otherworld_names} that they ${taboo_donot}", weight: 1 },
-	{ value: "has a tattoo of ${tattoos} they got in prison serving time for ${crime_singular}", weight: 1 },
+	{ value: "has a tattoo of ${tattoos} they got in ${a:dwarfclanname} Clan prison serving time for ${crime_singular}", weight: 1 },
 	{ value: "is no friend of time -- they returned from the enchanted ${otherworld_names} to find their children old, their lovers dead, and their deeds forgotten", weight: 1 },
   ],
   
