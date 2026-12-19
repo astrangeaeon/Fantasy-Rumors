@@ -1308,6 +1308,7 @@ const tables = {
     { value: "${thingbeyond}", weight: 1 },
     { value: "${sport_obj}", weight: 1 },
     { value: "${AnimalBird} masks", weight: 1 },
+	{ value: "bells, rattles, sticks and whips", weight: 1 },
   ],
   
   dance_name: [
@@ -2647,6 +2648,7 @@ const tables = {
 	{ value: "following ${vancian_wizards} up a magical ladder when they ascended to the moon", weight: 1 },
 	{ value: "hearing the howl of the Nightmare Dogs", weight: 1 },
 	{ value: "following the invisible imp who carries the fetch-light", weight: 1 },
+	{ value: "mocking ${FantasyGods}", weight: 1 },
   ],
 
   hero_fate: [
@@ -2705,6 +2707,7 @@ const tables = {
 	{ value: "toils now as a fish-slave in Misery Bay", weight: 1 },
 	{ value: "became a tale to frighten the world a thousand years hence", weight: 1 },
 	{ value: "broke every bone in their body", weight: 1 },
+	{ value: "faced the wrath of ${FantasyGods_noextra}", weight: 1 },
   ],
 
   hero_goal: [
@@ -3049,7 +3052,7 @@ const tables = {
     { value: "djinni", weight: 1 },
     { value: "dryads", weight: 1 },
     { value: "hydras", weight: 1 },
-    { value: "ghosts", weight: 1 },
+    { value: "${undead_intangible}s", weight: 1 },
     { value: "ghouls", weight: 1 },
 	{ value: "nagas", weight: 1 },
     { value: "human rats", weight: 1 },
@@ -3076,7 +3079,7 @@ const tables = {
     { value: "djinn", weight: 1 },
     { value: "dryad", weight: 1 },
     { value: "hydra", weight: 1 },
-    { value: "ghost", weight: 1 },
+    { value: "${undead_intangible}", weight: 1 },
     { value: "ghoul", weight: 1 },
 	{ value: "naga", weight: 1 },
     { value: "rat", weight: 1 },
@@ -3841,6 +3844,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, found a cave with seven sleeping men attired like ancient ${ancientpeople} in ${duo_clothing_adj} ${Colors} ${duo_clothing}; when they tried to disrobe one of them, their arm withered", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} playing ${a:sport_adj} sport that combines ${sport_obj}, ${magicalcommonobject_plural} and ${a:AnimalFarm}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} trying to do ${a:dance_adj} ${dance_type} called ${dance_name} that's popular with ${humanoid_young} in the city of ${urbn_cityname}", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, has been blaming the ${blame_effect} on ${blame_cause} and claims to have proof", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -7235,6 +7239,7 @@ trap_location: [
 	{ value: "a veteran of light-battles and fierce nature-wars", weight: 1 },
 	{ value: "the old queen", weight: 1 },
 	{ value: "a dragonslayer from ${foreign_adj}${foreignland}", weight: 1 },
+	{ value: "a princess reverse-glamoured by ${fairy_folk_named} to appear as a ragged beggar-maid", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -7333,6 +7338,8 @@ trap_location: [
 	{ value: "have no qualms about using urine for evil", weight: 1 },
 	{ value: "teach lessons in blood to the over-curious", weight: 1 },
 	{ value: "brood gloomily on memories of temptations resisted", weight: 1 },
+	{ value: "tear pagan philosophers limb from limb", weight: 1 },
+	{ value: "keen the coronach for ${larger_than_life}", weight: 1 },
   ],
 
   urbn_verbsingular: [
@@ -7944,6 +7951,7 @@ trap_location: [
 	{ value: "the great dragon ${dragon_name} is said to keep in its hoard among the common gold and jewels a room filled with ${altdragonhoard} and a special chamber dedicated to its collection of ${collection}", weight: 1 },
 	{ value: "a powerful ${bard_titles} who can enchant wild ${AnimalCategory} with their ${MusicalInstrument} has been seen ${wilds_specific_locn}", weight: 1 },
 	{ value: "${wilds_specific_locn} on a great boulder someone has carved ${dungeon_graffiti}", weight: 1 },
+	{ value: "several ancient ${historicalinfrastructure} recently uncovered in the ${landscape_types_basic} of ${foreign_adj}${foreignland}${foreign_phrase} have been attributed to a race of cyclopean giants who no longer stalk the earth", weight: 1 },
   ],
   
   
@@ -11584,6 +11592,7 @@ celebration_type: [
 	{ value: "of Roses", weight: 1 },
 	{ value: "of Metal Boxes", weight: 1 },
 	{ value: "of Flowers", weight: 1 },
+	{ value: "of the ${tc:AnimalMainExpanded}", weight: 1 },
   ],
   
     taboo: [
@@ -12490,6 +12499,7 @@ ship_type: [
 	{ value: "by inventing and marketing ${aristocratic_new_money_invention}", weight: 1 },
 	{ value: "by discovering and exploiting the gold and silver mines of ${slumberplace}", weight: 1 },
 	{ value: "by having ${a:undead_thinking} in the family tree that continues to enrich their descendants to preserve the family honor", weight: 1 },
+	{ value: "by finding a really big ${Jewel_singular} and selling it to the ${monster_royalty}", weight: 1 },
   ],
   
    aristocratic_robbed_place: [
@@ -13775,6 +13785,7 @@ door_type: [
 	{ value: "${exotic_water_body}s", weight: 1 },
 	{ value: "${golem_types}", weight: 1 },
 	{ value: "${local_domestic_spaces}s", weight: 1 },
+	{ value: "the miracles of Saint ${SaintName}", weight: 1 },
   ],
   
    local_domestic_spaces: [
@@ -14089,6 +14100,7 @@ door_type: [
 	{ value: "Kume falling from his chariot of cloud", weight: 1 },
 	{ value: "Torgo touching the fire", weight: 1 },
 	{ value: "Asterion giving laws to his waters and to his nymphs", weight: 1 },
+	{ value: "Ulysses sleeping in the cave of the nymphs", weight: 1 },
   ],
   
   boyorgirl: [
@@ -14390,6 +14402,7 @@ door_type: [
 	{ value: "${gates_prefix} Gate has been sealed, leaving the narrow and congested Gate ${gates_suffix} as the only way into or out of the city", weight: 1 },
 	{ value: "a great castle has fallen down and a great forest has grown up, surely the work of god-magic", weight: 1 },
 	{ value: "the male children of the ${RoyalTitleFemale} have been transformed into ${AnimalBigCat} cubs", weight: 1 },
+	{ value: "a high edict from the king's spiritual advisor has forbidden the meeting places of ${RealGods} worshippers from being called churches or temples", weight: 1 },
   ],
   
   damaged_city_thing: [
@@ -14845,6 +14858,23 @@ door_type: [
 	{ value: "the relics of saints", weight: 1 },
 	{ value: "idols of monster tribes", weight: 1 },
 	{ value: "the blades and shields of famous heroes", weight: 1 },
+  ],
+  
+  
+  blame_effect: [
+    { value: "troublesome influx of ${huntingmonster}", weight: 1 },
+	{ value: "recent ${severe_weather}", weight: 1 },
+	{ value: "increased brazenness of ${membership}", weight: 1 },
+	{ value: "epidemic of ${diseases} among the ${AnimalFarm}s", weight: 1 },
+	{ value: "myriad of ${AnimalInsectStinging}s showing up everywhere", weight: 1 },
+  ],
+  
+  blame_cause: [
+    { value: "a tribe of nearby ${humanoids} who prefer the coolness underground", weight: 1 },
+	{ value: "the ${trap_builder} living in an ancient low orbit satellite", weight: 1 },
+	{ value: "the mischevious sorceries of ${vancian_wizards}", weight: 1 },
+	{ value: "the antics of dissolute ${humanoid_young} in the neighboring village of ${village_names}", weight: 1 },
+	{ value: "${travelers}s from the city of ${urbn_cityname} who recently passed through", weight: 1 },
   ],
   
   //urbn subject single whose missingthing is trapped in missingthing place
