@@ -162,6 +162,9 @@ const tables = {
 	{ value: " where they pound drums made from ${AnimalLeather} leather", weight: 1 },
 	{ value: " where they vomit in joy and laugh in sorrow", weight: 1 },
 	{ value: " land of wicked ${humanoids} and ${landscape_types_basic_singular} dogs", weight: 1 },
+	{ value: " where they eat ${AnimalReptile}s and butterflies in darkness", weight: 1 },
+	{ value: " with its gods and god-ghosts", weight: 1 },
+	{ value: " with its lightning-scarred ${landscape_types_basic}", weight: 1 },
   ],
 
   herdwith: [
@@ -944,6 +947,7 @@ const tables = {
 	{ value: "the devils that build castles in a single night", weight: 1 },
 	{ value: "hammers and dynamite", weight: 1 },
 	{ value: "deities from the stars", weight: 1 },
+	{ value: "the aid of potions and chants", weight: 1 },
   ],
 
   construction_motivation: [
@@ -1217,6 +1221,7 @@ const tables = {
     { value: "vandalism", weight: 1 },
     { value: "plagiarism", weight: 1 },
 	{ value: "sabotage", weight: 1 },
+	{ value: "water transgression", weight: 1 },
   ],
 
   culprit: [
@@ -1309,6 +1314,7 @@ const tables = {
     { value: "${sport_obj}", weight: 1 },
     { value: "${AnimalBird} masks", weight: 1 },
 	{ value: "bells, rattles, sticks and whips", weight: 1 },
+	{ value: "imitating ${a:daemontype} daemon's movements", weight: 1 },
   ],
   
   dance_name: [
@@ -1566,6 +1572,7 @@ const tables = {
 	{ value: "William Longsword", weight: 1 },
 	{ value: "Drunk Ken", weight: 1 },
 	{ value: "Ombudsman Bernadette", weight: 1 },
+	{ value: "Lady Ghost Crab", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -1658,6 +1665,7 @@ const tables = {
 	{ value: "a blunt knife of ${DecorativeStone} that gives the wielder uncanny command of ${command_item}", weight: 1 },
 	{ value: "a spear made from sea monster bones", weight: 1 },
 	{ value: "a crossbow whose quarrels turn into snakes mid-flight", weight: 1 },
+	{ value: "a rancid oil that makes one smell like a corpse to deceive the dead and their ruler in the place the ${ancientpeople} called ${underworld_names}", weight: 1 },
   ],
 
   decade_event: [
@@ -2506,6 +2514,7 @@ const tables = {
 	{ value: "bodies are buried standing up, not at rest", weight: 1 },
 	{ value: "tombs contain artifical stone skeletons, each individual bone carefully carved and polished", weight: 1 },
 	{ value: "the chiefs and their loved ones are buried secretly in a deep pit so their enemies can't dig up their bones to use as fishooks or as arrows to hunt mice with", weight: 1 },
+	{ value: "a body is always buried in a separate chamber from its ${body_part}", weight: 1 },
   ],
 
   geas: [
@@ -2708,6 +2717,7 @@ const tables = {
 	{ value: "became a tale to frighten the world a thousand years hence", weight: 1 },
 	{ value: "broke every bone in their body", weight: 1 },
 	{ value: "faced the wrath of ${FantasyGods_noextra}", weight: 1 },
+	{ value: "now their feet are back to front and they have no mouth", weight: 1 },
   ],
 
   hero_goal: [
@@ -4724,6 +4734,7 @@ const tables = {
 	{ value: "in ${a:DungeonRoom} where an eidolon of ${vancian_wizards} can be seen writing in a book behind a window of impenetrable glass", weight: 1 },
 	{ value: "in the ${DungeonRoom} where Saint ${SaintName} was supposedly immured with only ${a:magicalcommonobject}, a book, and a candlestick", weight: 1 },
 	{ value: "in ${a:DungeonRoom} where someone has drawn ${dungeon_graffiti} on the wall", weight: 2 },
+	{ value: "in ${a:DungeonRoom} with ${a:liquid_containers_large} that has a dead ${AnimalPest} in it", weight: 1 },
   ],
 
   occupation: [
@@ -6202,6 +6213,7 @@ const tables = {
 	{ value: "creeping arms", weight: 1 },
 	{ value: "a pyromedusa whose gaze turns people into fire", weight: 1 },
 	{ value: "a hinn, the dog of a djinn", weight: 1 },
+	{ value: "flowers like rooted snakes that hiss and lunge", weight: 1 },
   ],
   
   
@@ -6594,7 +6606,7 @@ trap_location: [
 	{ value: "due to an old tradition, ${violent_profession_plural} and ${classic_classes_plural} gather in the ${urbn_place_plural} of ${urbn_cityname} to swap stories and share ${alcohol} in celebration of ${holiday}", weight: 1 },
 	{ value: "a down on their luck adventuring party whose ${classic_classes} was slain by ${a:huntingmonster_singular} and their equipment stolen by a gang led by an irate ${QuickNPCJob} they'd wronged somehow are selling a map to ${classic_dungeons} to try to get back on their feet", weight: 1 },
 	{ value: "some call ${urbn_cityname} the ${uc:Jewel_singular} of the ${uc:CompassDirectionPrimary}; others call it the ${tc:Smells_Bad}", weight: 1 },
-	{ value: "all the ${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} called ${dance_name} that sometimes involves ${dance_prop}", weight: 1 },
+	{ value: "all the ${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} called ${dance_name} that often involves ${dance_prop}", weight: 1 },
   ],
 
    urbn_traders: [
@@ -7952,6 +7964,7 @@ trap_location: [
 	{ value: "a powerful ${bard_titles} who can enchant wild ${AnimalCategory} with their ${MusicalInstrument} has been seen ${wilds_specific_locn}", weight: 1 },
 	{ value: "${wilds_specific_locn} on a great boulder someone has carved ${dungeon_graffiti}", weight: 1 },
 	{ value: "several ancient ${historicalinfrastructure} recently uncovered in the ${landscape_types_basic} of ${foreign_adj}${foreignland}${foreign_phrase} have been attributed to a race of cyclopean giants who no longer stalk the earth", weight: 1 },
+	{ value: "ancient folk melodies like '${ballad_titles}' and '${ballad_titles}' derive from early ${bard_titles}s who overheard the invisible ${MusicalInstrument}s of fairies", weight: 1 },
   ],
   
   
@@ -8926,6 +8939,7 @@ trap_location: [
 	{ value: "the art of war", weight: 1 },
 	{ value: "how to build a fire", weight: 1 },
 	{ value: "agriculture", weight: 1 },
+	{ value: "how to dance ${dance}", weight: 1 },
   ],
 	
 	
@@ -13209,6 +13223,7 @@ door_type: [
     { value: "bloated", weight: 1 },
 	{ value: "huge but unexplainably light", weight: 1 },
     { value: "still bleeding", weight: 1 },
+	{ value: "headless", weight: 1 },
   ],
   
   god_funeral_extra: [
@@ -14576,6 +14591,8 @@ door_type: [
 	{ value: "'You can chop off the Devil's tail but it will grow back again'", weight: 1 },
 	{ value: "'Curse you, ${vancian_wizards}!'", weight: 1 },
 	{ value: "'${humanoids} sleep with ${AnimalFarm}s'", weight: 1 },
+	{ value: "'Gods may enter, men may not'", weight: 1 },
+	{ value: "'the mana house is at ${foreignland}, the drum house is at ${foreignland}'", weight: 1 },
   ],
   
   corpse_condition: [
