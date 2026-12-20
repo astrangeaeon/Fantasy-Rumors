@@ -1671,6 +1671,7 @@ const tables = {
 	{ value: "a spear made from sea monster bones", weight: 1 },
 	{ value: "a crossbow whose quarrels turn into snakes mid-flight", weight: 1 },
 	{ value: "a rancid oil that makes one smell like a corpse to deceive the dead and their ruler in the place the ${ancientpeople} called ${underworld_names}", weight: 1 },
+	{ value: "a pair of twin ${BladedWeapons_Sword}s forged from star-metal, one enchanted, one cursed", weight: 1 },
   ],
 
   decade_event: [
@@ -3865,6 +3866,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} playing ${a:sport_adj} sport that combines ${sport_obj}, ${magicalcommonobject_plural} and ${a:AnimalFarm}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} trying to do ${a:dance_adj} ${dance_type} called ${dance_name} that's popular with ${humanoid_young} in the city of ${urbn_cityname}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been blaming the ${blame_effect} on ${blame_cause} and claims to have proof", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC},${claim_to_fame} keeps an ancient ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale} in their ${local_domestic_spaces}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -4415,6 +4417,7 @@ const tables = {
 	{ value: "the ten-fingered skeletal left arm of ${vancian_wizards}", weight: 1 },
 	{ value: "a golden urn filled with the tears of Saint ${SaintName}", weight: 1 },
 	{ value: "a magic rod that can be adjusted to point towards the nearest ${magic_compass}, ${magic_compass} or ${magic_compass}", weight: 1 },
+	{ value: "${a:Jewel_singular} that can hold many objects, which appear as miniature versions within", weight: 1 },
   ],
 
   membership: [
@@ -5106,6 +5109,7 @@ const tables = {
 	{ value: "Scepter of Dominion", weight: 1 },
 	{ value: "Book of the Law", weight: 1 },
 	{ value: "Battlehorn of Cormyn", weight: 1 },
+	{ value: "War-Skirt of Queen Namaka", weight: 1 },
   ],
 
   prophecyfate: [
@@ -6225,6 +6229,7 @@ const tables = {
 	{ value: "a pyromedusa whose gaze turns people into fire", weight: 1 },
 	{ value: "a hinn, the dog of a djinn", weight: 1 },
 	{ value: "flowers like rooted snakes that hiss and lunge", weight: 1 },
+	{ value: "a high silver sound and golden tintinnabulation", weight: 1 },
   ],
   
   
@@ -6469,6 +6474,7 @@ trap_location: [
 	{ value: "the boss of a gang of ${trap_builder} on the ${floors} floor found an ancient ${ancientpeople_singular} weapon inscribed with text roughly translated as ${po:FantasyGodName} ${tc:MusicalInstrument} in ${a:DungeonRoom} but has not figured out how to use it yet", weight: 1 },
 	{ value: "for some mysterious reason, ${vancian_wizards} gave an arcane device known only as ${po:FantasyGodName} ${tc:magicalcommonobject} to ${a:humanoid_monsters} with ${a:vocal_range} voice on the ${floors} floor who has been creating havoc with it ever since", weight: 1 },
 	{ value: "${a:humanoid_monsters} roams the ${floors} floor wearing mismatched gloves, on the right hand ${a:duo_clothing_material} mitten that points towards the nearest ${magic_compass} and on the left ${a:Metallic} gauntlet that points towards the nearest ${magic_compass}", weight: 1 },
+	{ value: "${a:classic_classes} brought back an ancient ${ancientpeople_singular} ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale}; they claimed they found it in ${a:DungeonRoom} on the ${floors} floor", weight: 1 },
   ],
 
   treasureA: [
@@ -6618,6 +6624,7 @@ trap_location: [
 	{ value: "a down on their luck adventuring party whose ${classic_classes} was slain by ${a:huntingmonster_singular} and their equipment stolen by a gang led by an irate ${QuickNPCJob} they'd wronged somehow are selling a map to ${classic_dungeons} to try to get back on their feet", weight: 1 },
 	{ value: "some call ${urbn_cityname} the ${uc:Jewel_singular} of the ${uc:CompassDirectionPrimary}; others call it the ${tc:Smells_Bad}", weight: 1 },
 	{ value: "all the ${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} called ${dance_name} that often involves ${dance_prop}", weight: 1 },
+	{ value: "an ancient ${ancientpeople_singular} ${liquid_containers_personal} painted with scenes from a story about ${fd_tale} recently surfaced in a vendor's tent on ${urbn_street_names}", weight: 3 },
   ],
 
    urbn_traders: [
@@ -9288,7 +9295,7 @@ trap_location: [
 	],
 	
 	BladedWeapons_Sword: [
-    { value: "khopesh", weight: 1 },
+    { value: "sickle-sword", weight: 1 },
     { value: "nimsha", weight: 1 },
     { value: "shotel", weight: 1 },
     { value: "sabre", weight: 1 },
@@ -9296,7 +9303,7 @@ trap_location: [
     { value: "katana", weight: 1 },
     { value: "gauntlet-sword", weight: 1 },
     { value: "scimitar", weight: 1 },
-    { value: "gladius", weight: 1 },
+    { value: "falcata", weight: 1 },
     { value: "shortsword", weight: 1 },
     { value: "broadsword", weight: 1 },
     { value: "longsword", weight: 1 },
@@ -9308,7 +9315,7 @@ trap_location: [
     { value: "falchion", weight: 1 },
 	{ value: "flamberge", weight: 1 },
     { value: "bastard sword", weight: 1 },
-    { value: "cutlass", weight: 1 },
+    { value: "dusack", weight: 1 },
     { value: "rapier", weight: 1 },
     { value: "hunting sword", weight: 1 },
     { value: "greatsword", weight: 1 },
@@ -11932,6 +11939,7 @@ vehicle: [
 	{ value: "tub", weight: 1 },
 	{ value: "bucket", weight: 1 },
 	{ value: "drum", weight: 1 },
+	{ value: "vase", weight: 1 },
   ],
   
   liquid_cargo: [
@@ -14198,6 +14206,7 @@ door_type: [
 	{ value: "${a:severe_weather} given vaguely human form", weight: 1 },
 	{ value: "a hideous ${Colors} slime", weight: 1 },
 	{ value: "an enormous floating ${Colors} ${shapes3d}", weight: 1 },
+	{ value: "a monstrously large ${AnimalBird}", weight: 1 },
   ],
   
    dungeon_mural_human_dress: [
