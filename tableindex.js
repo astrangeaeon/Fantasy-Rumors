@@ -1672,6 +1672,7 @@ const tables = {
 	{ value: "a crossbow whose quarrels turn into snakes mid-flight", weight: 1 },
 	{ value: "a rancid oil that makes one smell like a corpse to deceive the dead and their ruler in the place the ${ancientpeople} called ${underworld_names}", weight: 1 },
 	{ value: "a pair of twin ${BladedWeapons_Sword}s forged from star-metal, one enchanted, one cursed", weight: 1 },
+	{ value: "a ${duo_clothing_material} pouch containing ${coins} with ${a:AnimalBird} on one side and the symbol of ${vancian_wizards}, ${a:MiscSymbol}, on the other", weight: 1 },
   ],
 
   decade_event: [
@@ -4619,6 +4620,7 @@ const tables = {
 	{ value: "Apu the Luck-bringer, ${a:daemontype} daemon,", weight: 1 },
 	{ value: "an ancient ${humanoid_monsters} known as the Librarian, originally from the ${landscape_types_basic} of ${foreignland},", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who hoards false ${Jewels}, fool's gold and cursed objects,", weight: 1 },
+	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who wears ${shield} around its neck as a pendant,", weight: 1 },
   ],
   
   monstertype_ntc: [
@@ -4646,6 +4648,7 @@ const tables = {
 	{ value: "Apu the Luck-bringer, ${a:daemontype} daemon", weight: 1 },
 	{ value: "an ancient ${humanoid_monsters} known as the Librarian", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who hoards false ${Jewels}, fool's gold and cursed objects", weight: 1 },
+	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who wears ${shield} around its neck as a pendant", weight: 1 },
   ],
 
   monstervalue: [
