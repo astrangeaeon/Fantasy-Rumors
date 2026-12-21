@@ -1675,7 +1675,7 @@ const tables = {
 	{ value: "a crossbow whose quarrels turn into snakes mid-flight", weight: 1 },
 	{ value: "a rancid oil that makes one smell like a corpse to deceive the dead and their ruler in the place the ${ancientpeople} called ${underworld_names}", weight: 1 },
 	{ value: "a pair of twin ${BladedWeapons_Sword}s forged from star-metal, one enchanted, one cursed", weight: 1 },
-	{ value: "a ${duo_clothing_material} pouch containing ${coins} with ${a:AnimalBird} on one side and the symbol of ${vancian_wizards}, ${a:MiscSymbol}, on the other", weight: 1 },
+	{ value: "a ${duo_clothing_material} ${container_bag} containing ${coins} with ${a:AnimalBird} on one side and the symbol of ${vancian_wizards}, ${a:SignetSymbol}, on the other", weight: 1 },
   ],
 
   decade_event: [
@@ -1962,6 +1962,17 @@ const tables = {
 	{ value: "light", weight: 1 },
 	{ value: "gold", weight: 1 },
 	{ value: "cloud", weight: 1 },
+  ],
+  
+  elemntl_type_basic: [
+    { value: "earth", weight: 1 },
+    { value: "fire", weight: 1 },
+    { value: "ice", weight: 1 },
+    { value: "water", weight: 1 },
+    { value: "air", weight: 1 },
+    { value: "stone", weight: 1 },
+    { value: "water", weight: 1 },
+    { value: "wind", weight: 1 },
   ],
 
   eucatastrophe: [
@@ -2731,6 +2742,7 @@ const tables = {
 	{ value: "broke every bone in their body", weight: 1 },
 	{ value: "faced the wrath of ${FantasyGods_noextra}", weight: 1 },
 	{ value: "now their feet are back to front and they have no mouth", weight: 1 },
+	{ value: "their soul was split into three ${Jewels} that lay scattered among the hoard of the great ${monsterdragontype} drake ${dragon_name}", weight: 1 },
   ],
 
   hero_goal: [
@@ -2765,6 +2777,9 @@ const tables = {
 	{ value: "to carry light from the surface deep underground", weight: 1 },
 	{ value: "to wake the slumbering ${AnimalHorseType} whose dream has been the last 400 years of history", weight: 1 },
 	{ value: "to deliver a message to the Oracle of the Dead, whom the dead in the underworld consult to find out what is happening above in the land of the living", weight: 1 },
+	{ value: "to seek a rare ${Colors} mushroom that can be used to cure ${diseases} that only grows in the dung of ${trap_builder}", weight: 1 },
+	{ value: "to lay eyes upon the ${Jewel_singular} sculpture of ${a:elemntl_type_basic} elemental crafted by the ${dwarfclanname} Clan dwarfs during the Age of Miracles, said to be the most beautiful object ever created by mortal hands", weight: 1 },
+	{ value: "to recover the ${flag_color} ${flag_type} of the ${flag_provenance}${flag_extra} kept in the trophy chamber of ${a:humanoid} warlord", weight: 1 },
   ],
 
   heroname: [
@@ -4339,6 +4354,7 @@ const tables = {
 	{ value: "${vancian_wizards} is said to dwell in ${a:aristocratic_home} under the ${tc:Colors} Sea, attended by ${undersea_dwellers} and ${wizard_servant}", weight: 2 },
 	{ value: "there's a stretch of water in the ${tc:Colors} Sea where the ${undersea_dwellers} who live far below float their dead, bringing joy to the ocean vultures", weight: 1 },
 	{ value: "there's an underwater race of ${undersea_dwellers} who speak the tongue of Old ${foreignland} and believe ${larger_than_life}, still roams the lands above", weight: 1 },
+	{ value: "the desire of any mortal, above or below the waves, is able to be fulfilled in the House of Red and White Coral", weight: 1 },
   ],
   
   undersea_dwellers: [
@@ -4895,6 +4911,7 @@ const tables = {
     { value: "the ${ancientpeople}", weight: 1 },
     { value: "the ${royals}", weight: 1 },
     { value: "the brother of ${heroes_and_villains}", weight: 1 },
+	{ value: "${vancian_wizards}", weight: 1 },
   ],
 
   origin_prison: [
@@ -4905,6 +4922,7 @@ const tables = {
     { value: "the ${huntingmonster} of ${foreign_adj}${foreignland}${foreign_phrase}", weight: 1 },
     { value: "the half-decomposed Queen of ${foreignland}", weight: 1 },
     { value: "unrepentant ${criminals}", weight: 1 },
+	{ value: "${vancian_wizards}", weight: 1 },
   ],
 
   pet: [
@@ -6247,6 +6265,8 @@ const tables = {
 	{ value: "${a:defeated_adj} ${classic_classes} told everyone at the bar who would listen about ${trap_specific}", weight: 2 },
 	{ value: "a network of secret passages concealed by jib doors allow the dungeon's ${trap_builder} to travel unseen", weight: 1 },
 	{ value: "the ${corpse_condition} ${god_funeral_body} of ${ntc} can be seen ${obj_or_room} on the ${floors} floor", weight: 1 },
+	{ value: "a group of ${trap_builder} ${trap_builder_origin} have been worshipping the ${corpse_condition} ${god_funeral_body} of ${vancian_wizards} in ${a:DungeonRoom} on the ${floors} floor", weight: 2 },
+	{ value: "one of the ${trap_builder} ${trap_builder_origin} has been seen commanding ${undead_intangible}s with the aid of ${a:magicalcommonobject} they found ${obj_or_room} on the ${floors} floor", weight: 1 },
   ],
   
   trap_builder: [
@@ -9442,6 +9462,7 @@ trap_location: [
     { value: "open book", weight: 1 },
     { value: "eye", weight: 1 },
 	{ value: "ship", weight: 1 },
+	{ value: "${Jewel_singular}", weight: 3 },
   ],
 
   ModernOccupation: [
