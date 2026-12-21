@@ -168,6 +168,7 @@ const tables = {
 	{ value: " where the fish and birds are artificial", weight: 1 },
 	{ value: " where they kill by torture, not simple sword-thrust", weight: 1 },
 	{ value: " where the experiments of ${vancian_wizards} with light amputated the rainbow, so it shines only red, yellow and green", weight: 1 },
+	{ value: " where anything dropped upon the ground quickly gets covered with tiny red bugs", weight: 1 },
   ],
 
   herdwith: [
@@ -481,6 +482,8 @@ const tables = {
 	{ value: " who commanded the daemons to go forth and multiply,", weight: 1 },
 	{ value: " whose dance sustained the world,", weight: 1 },
 	{ value: " who escaped from his foes on the back of ${a:AnimalWater},", weight: 1 },
+	{ value: " whose son went sailing island to island, robbing people,", weight: 1 },
+	{ value: " whose daughter went to live with the wild People of the ${uc:landscape_types_basic_singular},", weight: 1 },
   ],
 
   hundred_words: [
@@ -2667,6 +2670,7 @@ const tables = {
 	{ value: "hearing the howl of the Nightmare Dogs", weight: 1 },
 	{ value: "following the invisible imp who carries the fetch-light", weight: 1 },
 	{ value: "mocking ${FantasyGods}", weight: 1 },
+	{ value: "taunting ${creepyvillain}", weight: 1 },
   ],
 
   hero_fate: [
@@ -6144,6 +6148,8 @@ const tables = {
 	{ value: "an urn of sacred paint that renders one invisible to both daemons and the undead", weight: 1 },
 	{ value: "the Emperor's dragonfly", weight: 1 },
 	{ value: "a machine or device created by ${vancian_wizards} that creates ${a:severe_weather}", weight: 1 },
+	{ value: "mummified hawks, cats and horses", weight: 1 },
+	{ value: "the Book of Kings which details past and future lesser kings and high kings, kings of the north and kings of the south", weight: 1 },
   ],
 
   tombprotection: [
@@ -10221,6 +10227,7 @@ tail_type: [
 	{ value: "beaks like snapping turtles", weight: 1 },
 	{ value: "long bifurcated fingernails", weight: 1 },
 	{ value: "skin hard as tortoise shell", weight: 1 },
+	{ value: "the long thin legs of a camel", weight: 1 },
   ],
   
   saint_blessing: [
@@ -14163,6 +14170,7 @@ door_type: [
 	{ value: "cyclops", weight: 1 },
 	{ value: "daemon", weight: 1 },
 	{ value: "mermaid", weight: 1 },
+	{ value: "night hag", weight: 1 },
   ],
   
   dungeon_mural_conceals: [
