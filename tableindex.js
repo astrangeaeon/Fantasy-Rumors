@@ -485,6 +485,7 @@ const tables = {
 	{ value: " who escaped from his foes on the back of ${a:AnimalWater},", weight: 1 },
 	{ value: " whose son went sailing island to island, robbing people,", weight: 1 },
 	{ value: " whose daughter went to live with the wild People of the ${uc:landscape_types_basic_singular},", weight: 1 },
+	{ value: " who burnt the entire Library of Axumandria to eradicate one specific text, 'the ${book_titles}',", weight: 1 },
   ],
 
   hundred_words: [
@@ -1096,6 +1097,7 @@ const tables = {
 	{ value: "the Nightmare Dogs", weight: 1 },
 	{ value: "Cipactli, the Chaos-Giant or Giantess", weight: 1 },
 	{ value: "the Stone Who Gets Blood From Men", weight: 1 },
+	{ value: "Kuna Loa the Long Eel", weight: 1 },
   ],
 
   criminals: [
@@ -3444,6 +3446,7 @@ const tables = {
 	{ value: "a hydralisk, a basilisk with multiple heads", weight: 1 },
 	{ value: "smoke artists whose creations linger", weight: 1 },
 	{ value: "${a:humanoid_monsters} not fond of introspection", weight: 1 },
+	{ value: "a slobbering dog sphinx", weight: 1 },
   ],
 
   island_riches: [
@@ -3766,6 +3769,7 @@ const tables = {
 	{ value: "the harsh desert of Pityus", weight: 1 },
 	{ value: "Mount Athos", weight: 1 },
 	{ value: "the holy spring where Saint ${SaintName} once bathed", weight: 1 },
+	{ value: "the Infinite Plateau", weight: 1 },
   ],
 
   lawnornament: [
@@ -4576,6 +4580,7 @@ const tables = {
 	{ value: "a strange creature that looks vaguely like an upside-down ${AnimalMain} and smells like ${Smells_Bad} is a devout follower of ${FantasyGods}", weight: 1 },
 	{ value: "${a:humanoid_monsters} known to wield ${a:Weapons} forged in the Hell ${hell_names} by demon elf-smiths guards a stairway, challenging all comers to a blood-duel", weight: 1 },
 	{ value: "due to a powerful enchantment emanating from ${a:DungeonObject} on the ${floors} floor, the ghouls and living skeletons here must be slain in a single blow, for further attacks merely invest them with new energy", weight: 1 },
+	{ value: "${monstertype} will experience extreme narcosis if wounded by a weapon of ${natural_metal_type}", weight: 1 },
   ],
   
   monster_hybrid: [
@@ -4627,7 +4632,7 @@ const tables = {
     { value: "${a:WeirdFantasyMonster}", weight: 1 },
 	{ value: "${DemonName}, cow-repelling, antelope-footed and bull-toothed,", weight: 1 },
 	{ value: "Lord ${DemonName} the Polite, ${a:undead_thinking} obsessed with the etiquette of the ancient ${ancientpeople},", weight: 1 },
-	{ value: "${DemonName} the ${uc:QuickNPCDescriptor}, a lesser daemon who can only be injured by a cursed weapon,", weight: 1 },
+	{ value: "${DemonName} the ${uc:QuickNPCDescriptor}, a lesser daemon who can only be killed by a cursed weapon,", weight: 1 },
 	{ value: "${DemonName}, ${a:daemontype} daemon who secretly longs for ${thingbeyond} from the childhood of the world, before man, when the earth gave birth only to trees, animals and gods,", weight: 1 },
 	{ value: "${a:WeirdFantasyMonster} with a mutation such that it only derives sustenance from consuming ${diet_restriction},", weight: 1 },
 	{ value: "${DemonName}, a granter of boons and deprivation,", weight: 1 },
@@ -6170,6 +6175,7 @@ const tables = {
 	{ value: "a machine or device created by ${vancian_wizards} that creates ${a:severe_weather}", weight: 1 },
 	{ value: "mummified hawks, cats and horses", weight: 1 },
 	{ value: "the Book of Kings which details past and future lesser kings and high kings, kings of the north and kings of the south", weight: 1 },
+	{ value: "${a:Weapons} forged from starlight focused through a narrow hole", weight: 1 },
   ],
 
   tombprotection: [
@@ -8015,6 +8021,7 @@ trap_location: [
 	{ value: "${wilds_specific_locn} on a great boulder someone has carved ${dungeon_graffiti}", weight: 1 },
 	{ value: "several ancient ${historicalinfrastructure} recently uncovered in the ${landscape_types_basic} of ${foreign_adj}${foreignland}${foreign_phrase} have been attributed to a race of cyclopean giants who no longer stalk the earth", weight: 1 },
 	{ value: "ancient folk melodies like '${ballad_titles}' and '${ballad_titles}' derive from early ${bard_titles}s who overheard the invisible ${MusicalInstrument}s of fairies", weight: 1 },
+	{ value: "they say ${a:fairy_folk} can appear as a human if it desires, but in that form, they have ${short_inherited_trait}", weight: 1 },
   ],
   
   
@@ -8691,6 +8698,16 @@ trap_location: [
     { value: "steel", weight: 1 },
     { value: "iron", weight: 1 },
 	{ value: "brass", weight: 1 },
+  ],
+  
+  natural_metal_type: [
+    { value: "silver", weight: 1 },
+    { value: "iron", weight: 1 },
+    { value: "gold", weight: 1 },
+    { value: "tin", weight: 1 },
+    { value: "copper", weight: 1 },
+	{ value: "lead", weight: 1 },
+	{ value: "mercury", weight: 1 },
   ],
 
 
@@ -10199,6 +10216,7 @@ inherited_traits: [
 	{ value: "are known to be hated by all ${AnimalCategory}", weight: 1 },
 	{ value: "can change their forms from a dog to a snake to a camel to a fire", weight: 1 },
 	{ value: "can drink the puddled rain in an animal's tracks and transform into that animal", weight: 1 },
+	{ value: "have seven fingers, seven toes, and seven pupils in each eye", weight: 1 },
   ],
 
 tail_type: [
@@ -10242,7 +10260,7 @@ tail_type: [
 	{ value: "booming powerful voices", weight: 1 },
 	{ value: "tri-forked serpentine tongues", weight: 1 },
 	{ value: "a third arm on the left side", weight: 1 },
-	{ value: "tiny sharp thorns that develop during puberty", weight: 1 },
+	{ value: "a body sprouting tiny sharp thorns", weight: 1 },
 	{ value: "weakly magnetic bones, some attracting, some repelling", weight: 1 },
 	{ value: "leporine fecundity", weight: 1 },
 	{ value: "the ears of ${a:AnimalMammal}", weight: 1 },
@@ -10656,6 +10674,7 @@ celebration_type: [
 	{ value: "the ${FantasyLastName} Expedition, who sought ${expeditions} ${when} ago, coming upon ${landmark_natural} at ${boundary_times}", weight: 1 },
 	{ value: "workers constructing ${landmark_manmade} with the aid of ${construction_help} under order from ${tc:RoyalTitleMale} ${FantasyLastName} ${construction_motivation}", weight: 1 },
 	{ value: "${prophetic_subject} laying down the first stones of what would become the great city of ${urbn_cityname}", weight: 1 },
+	{ value: "${prophetic_subject} wearing an upside-down crown", weight: 1 },
   ],
   
   
@@ -12012,6 +12031,7 @@ vehicle: [
 	{ value: "from a well in ${slumberplace} that's fed by a subterranean channel from paradise", weight: 1 },
 	{ value: "from the bottom of the ocean", weight: 1 },
 	{ value: "from a terrible river in ${foreign_adj}${foreignland} that dissolves glass, stone, pottery and gold", weight: 1 },
+	{ value: "from the netherwaters on which the entire world floats", weight: 1 },
   ],
   
   exotic_water_types: [
@@ -13594,14 +13614,14 @@ door_type: [
 	{ value: "Book of the Strong Hand", weight: 1 },
 	{ value: "Miracles of Saint ${SaintName}", weight: 1 },
 	{ value: "${tc:AnimalMain} Tales", weight: 1 },
-	{ value: "Book of the ${Weapons}", weight: 1 },
+	{ value: "Book of the ${tc:Weapons}", weight: 1 },
 	{ value: "Book of the ${tc:classic_classes}", weight: 1 },
 	{ value: "Book of ${DemonName}", weight: 1 },
 	{ value: "Book of ${uc:crowns_metal_type}", weight: 1 },
 	{ value: "Annals of Saint ${SaintName}", weight: 1 },
 	{ value: "Records of the Grand Historian", weight: 1 },
 	{ value: "Echtrai and Immrama", weight: 1 },
-	{ value: "Practical Spidering", weight: 1 },
+	{ value: "Art of Practical Spidering", weight: 1 },
   ],
   
   book_synonyms: [
@@ -14164,6 +14184,7 @@ door_type: [
 	{ value: "what can only be ${dragon_name}, the blasphemous iridescent wyrm whose black blood taints the golden fields", weight: 1 },
 	{ value: "${dungeon_mural_human_adj} ${humanoids} ${dungeon_mural_human_verb}", weight: 1 },
 	{ value: "${a:AnimalWater} bearing the souls of the dead across ${Colors} waters to the enchanted ${otherworld_names}", weight: 1 },
+	{ value: "${dungeon_mural_divine} smiting an army of ${trap_builder} who turn into black shadows and change sides", weight: 1 },
   ],
   
   dungeon_mural_individual: [
@@ -14175,6 +14196,7 @@ door_type: [
 	{ value: "Torgo touching the fire", weight: 1 },
 	{ value: "Asterion giving laws to his waters and to his nymphs", weight: 1 },
 	{ value: "Ulysses sleeping in the cave of the nymphs", weight: 1 },
+	{ value: "Wu Yi burning ${a:AnimalBird} feather and summoning disaster against his enemies", weight: 1 },
   ],
   
   boyorgirl: [
@@ -14241,7 +14263,7 @@ door_type: [
 	{ value: "a being of pure light", weight: 1 },
 	{ value: "a being of pure darkness", weight: 1 },
 	{ value: "${a:severe_weather} given vaguely human form", weight: 1 },
-	{ value: "a hideous ${Colors} slime", weight: 1 },
+	{ value: "a hideous, horribly wise, ${Colors} slime", weight: 1 },
 	{ value: "an enormous floating ${Colors} ${shapes3d}", weight: 1 },
 	{ value: "a monstrously large ${AnimalBird}", weight: 1 },
   ],
