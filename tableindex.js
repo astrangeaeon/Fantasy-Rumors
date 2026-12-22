@@ -169,6 +169,7 @@ const tables = {
 	{ value: " where they kill by torture, not simple sword-thrust", weight: 1 },
 	{ value: " where the experiments of ${vancian_wizards} with light amputated the rainbow, so it shines only red, yellow and green", weight: 1 },
 	{ value: " where anything dropped upon the ground quickly gets covered with tiny red bugs", weight: 1 },
+	{ value: " land of elephants and vampires", weight: 1 },
   ],
 
   herdwith: [
@@ -1676,6 +1677,7 @@ const tables = {
 	{ value: "a rancid oil that makes one smell like a corpse to deceive the dead and their ruler in the place the ${ancientpeople} called ${underworld_names}", weight: 1 },
 	{ value: "a pair of twin ${BladedWeapons_Sword}s forged from star-metal, one enchanted, one cursed", weight: 1 },
 	{ value: "a ${duo_clothing_material} ${container_bag} containing ${coins} with ${a:AnimalBird} on one side and the symbol of ${vancian_wizards}, ${a:SignetSymbol}, on the other", weight: 1 },
+	{ value: "a lucky lockpick made from a manticore spine", weight: 1 },
   ],
 
   decade_event: [
@@ -7850,7 +7852,7 @@ trap_location: [
 	{ value: "a traveler saw ${a:humanoid} driving a flying ${vehicle} pulled by bats", weight: 1 },
 	{ value: "there's a huge stone at the bottom of a river which is only visible when the water level is very low called the Altar of ${RealGods}", weight: 1 },
 	{ value: "there's a ruined ${aristocratic_robbed_place_religious} where a bell rings, untouched by human hands", weight: 1 },
-	{ value: "there stands an evil ${aristocratic_home}, a harboring place fo thieves and ${criminals} and other ne'er-do-wells", weight: 1 },
+	{ value: "there stands an evil ${aristocratic_home}, a harboring place for thieves and ${criminals} and other ne'er-do-wells", weight: 1 },
 	{ value: "${a:MarbleTypes} marble statue of ${ntc} defies both the tooth of time and the hand of man", weight: 1 },
 	{ value: "a simple stone marks the burying place of a woodsman who feared only the sight of a thousand chimneys spewing smoke", weight: 1 },
 	{ value: "traces of a village and ${historicalinfrastructure} destroyed in some ancient war have yet to be rebuilt", weight: 1 },
@@ -10501,6 +10503,7 @@ saint_curse: [
     { value: "Ambush!", weight: 1 },
 	{ value: "hearts", weight: 3 },
 	{ value: "dice", weight: 3 },
+	{ value: "saints and dragons", weight: 3 },
   ],
   
    board_game_opponent: [
@@ -11779,6 +11782,7 @@ celebration_type: [
 	{ value: "they will dance ${dance} whenever they hear music", weight: 1 },
 	{ value: "they will trade voices with ${a:AnimalMammal}", weight: 1 },
 	{ value: "they will trip over the roots of the ${cod_tree_type} tree", weight: 1 },
+	{ value: "they will take on the appearance of ${a:AnimalFarm} when sleeping", weight: 1 },
 	
   ],
   
@@ -13670,6 +13674,7 @@ door_type: [
 	{ value: "${heroes_and_villains} captured the ${daemontype} daemon ${DemonName} by a ruse, later burying them alive near ${landmark}", weight: 1 },
 	{ value: "Saint ${SaintName} began practicing shoelessness", weight: 1 },
 	{ value: "${heroes_and_villains} was spoken to by the divine ${FantasyGods_noextra} in the form of ${a:AnimalMainExpanded}", weight: 1 },
+	{ value: "the goddess ${FantasyGodNameFemale} grew tired of her lover and transformed them into ${fickle_goddess_transformation}", weight: 1 },
   ],
   
   shrine_type: [
@@ -14948,6 +14953,14 @@ door_type: [
 	{ value: "the mischevious sorceries of ${vancian_wizards}", weight: 1 },
 	{ value: "the antics of dissolute ${humanoid_young} in the neighboring village of ${village_names}", weight: 1 },
 	{ value: "${travelers}s from the city of ${urbn_cityname} who recently passed through", weight: 1 },
+  ],
+  
+  fickle_goddess_transformation: [
+    { value: "a silent ${undead_intangible}", weight: 1 },
+	{ value: "${a:AnimalInsect}", weight: 1 },
+	{ value: "the constellation known as the ${uc:constellation_adj_person} ${tc:QuickNPCJob}", weight: 1 },
+	{ value: "${a:cod_tree_type} tree", weight: 1 },
+	{ value: "${a:AnimalWater}", weight: 1 },
   ],
   
   //urbn subject single whose missingthing is trapped in missingthing place
