@@ -486,6 +486,7 @@ const tables = {
 	{ value: " whose son went sailing island to island, robbing people,", weight: 1 },
 	{ value: " whose daughter went to live with the wild People of the ${uc:landscape_types_basic_singular},", weight: 1 },
 	{ value: " who burnt the entire Library of Axumandria to eradicate one specific text, 'the ${book_titles}',", weight: 1 },
+	{ value: " least among the devils,", weight: 1 },
   ],
 
   hundred_words: [
@@ -2366,6 +2367,7 @@ const tables = {
 	{ value: "${a:daemontype} daemon outfitted as a knight who hunts his own kind", weight: 1 },
 	{ value: "caverns under the earth where strange creatures slumber until the end of the world awakens them", weight: 1 },
 	{ value: "${a:AnimalBird} who was granted a vision of the enchanted ${otherworld_names} right before they died which is why their last song was so melodious", weight: 1 },
+	{ value: "a cruel prince who hated dryads and kept a glass jar filled with fresh water next to indoor plants, to watch them slowly wither with their salvation just out of reach", weight: 1 },
   ],
 
   feature: [
@@ -3447,6 +3449,7 @@ const tables = {
 	{ value: "smoke artists whose creations linger", weight: 1 },
 	{ value: "${a:humanoid_monsters} not fond of introspection", weight: 1 },
 	{ value: "a slobbering dog sphinx", weight: 1 },
+	{ value: "the King of the Sharks with ten sharks under him", weight: 1 },
   ],
 
   island_riches: [
@@ -3893,6 +3896,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, suffered an injury to their ${body_part} trying to do ${a:dance_adj} ${dance_type} called ${dance_name} that's popular with ${humanoid_young} in the city of ${urbn_cityname}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been blaming the ${blame_effect} on ${blame_cause} and claims to have proof", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC},${claim_to_fame} keeps an ancient ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale} in their ${local_domestic_spaces}", weight: 1 },
+	{ value: "they say ${heroes_and_villains} retired to live anonymously as ${a:QuickNPCJob} in the village of ${village_names} after returning alone from ${random_dungeons}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -4000,6 +4004,7 @@ const tables = {
 	{ value: "domesticate one of the ${animal_adj1} ${animal_adj2} ${AnimalPest}s found in ${foreignland}", weight: 1 },
 	{ value: "see the disorderly magnificence of the inside of a wizard's tower", weight: 1 },
 	{ value: "wrestle the Hag, who is Old Age, and win", weight: 1 },
+	{ value: "learn to eat jellyfish with chopsticks", weight: 1 },
   ],
 
   local_racist: [
@@ -7846,7 +7851,7 @@ trap_location: [
 	{ value: "a jumble of stones and ${a:magicalcommonobject} is all that remains of ${po:ntc} experimental settlement for ${huntingmonster}", weight: 1 },
 	{ value: "smoke still curls up to mingle with the clouds from where the God-Emperor Vibx had a scroll and the elixir of life burned ${when} ago", weight: 1 },
 	{ value: "a grey-haired knight in ${Colors} mail guards a burned down old castle, still faithful to his oaths", weight: 1 },
-	{ value: "a talking ${AnimalBird} guards a chest of iron", weight: 1 },
+	{ value: "a talking ${AnimalBird} guards a chest of ${natural_metal_type}", weight: 1 },
 	{ value: "sits the well of old Saint ${SaintName}, rumored to have a secret tunnel that leads into the Castle of ${castle_name} at the bottom", weight: 1 },
 	{ value: "the Knight ${taboo_consequence_knight} guards a bridge, geased to collect 100 swords from knights who seek to cross", weight: 1 },
 	{ value: "a grove of ${cod_tree_type} trees whose lumber is used to build and repair bridges in the ${underworld_names} is being logged by a ${daemontype} daemon and a team of captive ${humanoids_nonhuman}", weight: 1 },
@@ -7867,6 +7872,7 @@ trap_location: [
 	{ value: "lays the scattered wreckage of an ancient ${ship_type}, with the ${flag} faded but recognizable not far away", weight: 1 },
 	{ value: "${a:living_treasure_monster} has made its lair in the discarded boot of a giant", weight: 1 },
 	{ value: "there's a river where mimics who disguise themselves as golden treasures drown those who reach into the water for them, but someone has thrown a real treasure among them to keep it safe", weight: 1 },
+	{ value: "lays an abandoned ${liquid_containers_personal} that holds the soul of ${heroes_and_villains} whose only crime was bumping into ${vancian_wizards}", weight: 1 },
   ],
 
   wilds_locn: [
@@ -13585,6 +13591,7 @@ door_type: [
 	{ value: "the Factory of Blood", weight: 1 },
 	{ value: "the Chateau of the Black Fly", weight: 1 },
 	{ value: "the Ancient ${ancientpeople_singular} Treasure-House", weight: 1 },
+	{ value: "${classic_dungeons}", weight: 1 },
   ],
   
   pain_synonyms: [
@@ -14185,6 +14192,7 @@ door_type: [
 	{ value: "${dungeon_mural_human_adj} ${humanoids} ${dungeon_mural_human_verb}", weight: 1 },
 	{ value: "${a:AnimalWater} bearing the souls of the dead across ${Colors} waters to the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "${dungeon_mural_divine} smiting an army of ${trap_builder} who turn into black shadows and change sides", weight: 1 },
+	{ value: "${dungeon_mural_divine} in the process of giving birth to itself", weight: 1 },
   ],
   
   dungeon_mural_individual: [
