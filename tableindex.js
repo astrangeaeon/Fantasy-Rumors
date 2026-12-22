@@ -7889,6 +7889,8 @@ trap_location: [
     { value: "that you must say a holy word to see", weight: 1 },
 	{ value: "on a high hill", weight: 2 },
 	{ value: "in ${foreign_adj}${foreignland}${foreign_phrase}", weight: 2 },
+	{ value: "at the bottom of a very deep cenote", weight: 2 },
+	{ value: "in a dismal fen", weight: 2 },
   ],
 
   wilds_noun: [
@@ -7937,6 +7939,12 @@ trap_location: [
 	{ value: "beyond the Jade Gate", weight: 1 },
 	{ value: "among the ${landscape_types} near the village of ${village_names}", weight: 1 },
 	{ value: "near a forest of dark singing trees", weight: 1 },
+	{ value: "halfway up an alp named Quebra-ossos", weight: 1 },
+	{ value: "in the dry caldera ${CompassDirectionPrimary} of ${landmark}", weight: 1 },
+	{ value: "on the flat hilltop of ${tc:AnimalMainExpanded} Hill", weight: 1 },
+	{ value: "on a wind-swept mesa ${fairy_number} days from the city of ${urbn_cityname}", weight: 1 },
+	{ value: "deep in Mosquito Chott", weight: 1 },
+	{ value: "atop Saint ${po:SaintName} Plateau", weight: 1 },
   ],
 
   Wilds: [
