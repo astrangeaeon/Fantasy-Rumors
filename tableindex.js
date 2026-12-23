@@ -170,6 +170,12 @@ const tables = {
 	{ value: " where the experiments of ${vancian_wizards} with light amputated the rainbow, so it shines only red, yellow and green", weight: 1 },
 	{ value: " where anything dropped upon the ground quickly gets covered with tiny red bugs", weight: 1 },
 	{ value: " land of elephants and vampires", weight: 1 },
+	{ value: " with its uncountable ${severe_weather}s", weight: 1 },
+	{ value: " with its cloudbursts and neutercanes", weight: 1 },
+	{ value: " with its corn snow and corposant", weight: 1 },
+	{ value: " with its tremors and temblors", weight: 1 },
+	{ value: " with its red snow and murderous riptides", weight: 1 },
+	{ value: " with its teasing virga and breathtaking zodiacal light", weight: 1 },
   ],
 
   herdwith: [
@@ -3261,7 +3267,8 @@ const tables = {
   ],
 
   island: [
-    { value: "an island ${is}", weight: 1 },
+    { value: "an island ${is}", weight: 5 },
+	{ value: "an archipelago of islands called the Three ${uc:FamilyMember}s: ${tc:AnimalBird} Island, home to ${huntingmonster}; ${tc:AnimalLeather} Island, deserted ${when} ago; and ${tc:AnimalWater} Island, an island ${is}", weight: 1 },
   ],
 
   is: [
@@ -3309,7 +3316,7 @@ const tables = {
     { value: "a powerful wizard and his daughter", weight: 1 },
     { value: "a race of ancient stonemen", weight: 1 },
     { value: "a reclusive hermit ${facial_desc}", weight: 1 },
-    { value: "a religious community, disgusted with the world,", weight: 1 },
+    { value: "a religious community, disgusted with the world", weight: 1 },
     { value: "a seductive witch", weight: 1 },
     { value: "a simple harmonious people", weight: 1 },
     { value: "a somber miller who grinds all the grudges in the world", weight: 1 },
@@ -7891,6 +7898,9 @@ trap_location: [
 	{ value: "in ${foreign_adj}${foreignland}${foreign_phrase}", weight: 2 },
 	{ value: "at the bottom of a very deep cenote", weight: 2 },
 	{ value: "in a dismal fen", weight: 2 },
+	{ value: "amidst a field of wild ${FantasyMeal_Fruit_Berry}", weight: 1 },
+	{ value: "on a floating island", weight: 1 },
+	{ value: "by the old millpond", weight: 1 },
   ],
 
   wilds_noun: [
@@ -7945,6 +7955,10 @@ trap_location: [
 	{ value: "on a wind-swept mesa ${fairy_number} days from the city of ${urbn_cityname}", weight: 1 },
 	{ value: "deep in Mosquito Chott", weight: 1 },
 	{ value: "atop Saint ${po:SaintName} Plateau", weight: 1 },
+	{ value: "over the Narrows and past the old reservoir", weight: 1 },
+	{ value: "within earshot of the Great ${uc:constellation_adj_compass} Waterfall", weight: 1 },
+	{ value: "not far from Misery Bay", weight: 1 },
+	{ value: "on the far tip of Tyrant's Cape", weight: 1 },
   ],
 
   Wilds: [
@@ -8036,6 +8050,7 @@ trap_location: [
 	{ value: "several ancient ${historicalinfrastructure} recently uncovered in the ${landscape_types_basic} of ${foreign_adj}${foreignland}${foreign_phrase} have been attributed to a race of cyclopean giants who no longer stalk the earth", weight: 1 },
 	{ value: "ancient folk melodies like '${ballad_titles}' and '${ballad_titles}' derive from early ${bard_titles}s who overheard the invisible ${MusicalInstrument}s of fairies", weight: 1 },
 	{ value: "they say ${a:fairy_folk} can appear as a human if it desires, but in that form, they have ${short_inherited_trait}", weight: 1 },
+	{ value: "an entire mountain carved to look like an ancient king seated on his throne defies identification because the face has been eroded by wind and time", weight: 1 },
   ],
   
   
