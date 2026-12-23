@@ -493,6 +493,7 @@ const tables = {
 	{ value: " whose daughter went to live with the wild People of the ${uc:landscape_types_basic_singular},", weight: 1 },
 	{ value: " who burnt the entire Library of Axumandria to eradicate one specific text, 'the ${book_titles}',", weight: 1 },
 	{ value: " least among the devils,", weight: 1 },
+	{ value: " who cast their arrow over the heads of a bald man, a sightless man and a lame man,", weight: 1 },
   ],
 
   hundred_words: [
@@ -536,6 +537,7 @@ const tables = {
 	{ value: "looks like gold under ${light_type}", weight: 1 },
 	{ value: "will burn in a fire producing ${Colors} smoke", weight: 1 },
 	{ value: "can be used in a ritual to summon ${trap_summon} or ${summon_item}, depending on the season", weight: 1 },
+	{ value: "is believed by ${vancian_wizards} to be a potent aid to ${magic_schools} spells", weight: 1 },
   ],
 
   addiction: [
@@ -871,6 +873,7 @@ const tables = {
 	{ value: "the loud and loathsome clang of the bell which wakes the Dreamer from his slumbers will be heard across the land", weight: 1 },
 	{ value: "the Calendar of Martyrs on both sides of the ${slumberplace} heresy will receive a considerable augmentation", weight: 1 },
 	{ value: "Heaven, black and grim, will crash down upon the earth", weight: 1 },
+	{ value: "the mists that creep from the uplands will meet the mists that creep from the sea", weight: 1 },
   ],
 
   coastal: [
@@ -3268,7 +3271,7 @@ const tables = {
 
   island: [
     { value: "an island ${is}", weight: 5 },
-	{ value: "an archipelago of islands called the Three ${uc:FamilyMember}s: ${tc:AnimalBird} Island, home to ${huntingmonster}; ${tc:AnimalLeather} Island, deserted ${when} ago; and ${tc:AnimalWater} Island, an island ${is}", weight: 1 },
+	{ value: "an archipelago of islands called the Three ${uc:FamilyMember}s that consists of ${tc:AnimalBird} Island, home to hostile ${huntingmonster}; ${tc:AnimalLeather} Island, a former haunt of ${vancian_wizards} deserted ${when} ago but for a herd of ${herd_adj} ${herdanimal} that remain; and mysterious ${tc:AnimalWater} Island, protected by ${islandprotector}", weight: 1 },
   ],
 
   is: [
@@ -4457,6 +4460,7 @@ const tables = {
 	{ value: "a golden urn filled with the tears of Saint ${SaintName}", weight: 1 },
 	{ value: "a magic rod that can be adjusted to point towards the nearest ${magic_compass}, ${magic_compass} or ${magic_compass}", weight: 1 },
 	{ value: "${a:Jewel_singular} that can hold many objects, which appear as miniature versions within", weight: 1 },
+	{ value: "the legendary ${BladedWeapons_Sword} that rusted the instant ${ntc} broke their vow of ${vows} but still holds some small fairy magic", weight: 1 },
   ],
 
   membership: [
@@ -5650,6 +5654,7 @@ const tables = {
 	{ value: "${a:Metallic} eel that swam through ${elemntl_type}", weight: 1 },
 	{ value: "menacing octopus creatures with human hands at the ends of their tentacles", weight: 1 },
 	{ value: "cat-eels and cat-serpents", weight: 1 },
+	{ value: "a world of the dead that is below the ocean", weight: 1 },
   ],
 
   secret: [
@@ -5995,6 +6000,7 @@ const tables = {
 	{ value: "the fishermen bait their hooks with human flesh to catch large swarms of blood-eels", weight: 1 },
 	{ value: "they believe the ${AnimalMainExpanded} is so holy, not even the Devil, the ultimate shapeshifter, can assume its form", weight: 1 },
 	{ value: "the people believe ${a:Jewel_singular} is poisonous if swallowed, creates a rash if it touches skin and causes disease if kept in close proximity", weight: 1 },
+	{ value: "the people believe it is unlucky to point or look long at the sacred islands that appear and disappear on the horizon", weight: 1 },
   ],
 
   strangenoises: [
@@ -6277,6 +6283,7 @@ const tables = {
 	{ value: "a hinn, the dog of a djinn", weight: 1 },
 	{ value: "flowers like rooted snakes that hiss and lunge", weight: 1 },
 	{ value: "a high silver sound and golden tintinnabulation", weight: 1 },
+	{ value: "a strong-jawed and ferocious ${AnimalDogBreed} whose bites get to the very inside of the bones", weight: 1 },
   ],
   
   
@@ -6287,6 +6294,7 @@ const tables = {
 	{ value: "the ${corpse_condition} ${god_funeral_body} of ${ntc} can be seen ${obj_or_room} on the ${floors} floor", weight: 1 },
 	{ value: "a group of ${trap_builder} ${trap_builder_origin} have been worshipping the ${corpse_condition} ${god_funeral_body} of ${vancian_wizards} in ${a:DungeonRoom} on the ${floors} floor", weight: 2 },
 	{ value: "one of the ${trap_builder} ${trap_builder_origin} has been seen commanding ${undead_intangible}s with the aid of ${a:magicalcommonobject} they found ${obj_or_room} on the ${floors} floor", weight: 1 },
+	{ value: "a group of ${trap_builder} ${trap_builder_origin} have been venerating a floating ${Weapons} that kills whoever touches it ${obj_or_room} on the ${floors} floor", weight: 1 },
   ],
   
   trap_builder: [
@@ -6524,6 +6532,7 @@ trap_location: [
 	{ value: "for some mysterious reason, ${vancian_wizards} gave an arcane device known only as ${po:FantasyGodName} ${tc:magicalcommonobject} to ${a:humanoid_monsters} with ${a:vocal_range} voice on the ${floors} floor who has been creating havoc with it ever since", weight: 1 },
 	{ value: "${a:humanoid_monsters} roams the ${floors} floor wearing mismatched gloves, on the right hand ${a:duo_clothing_material} mitten that points towards the nearest ${magic_compass} and on the left ${a:Metallic} gauntlet that points towards the nearest ${magic_compass}", weight: 1 },
 	{ value: "${a:classic_classes} brought back an ancient ${ancientpeople_singular} ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale}; they claimed they found it in ${a:DungeonRoom} on the ${floors} floor", weight: 1 },
+	{ value: "${a:WeirdFantasyMonster} keeps a small ${living_treasure_mimic_children} ${obj_or_room} that when opened, makes spoken language sound like the squealing of rats or the songs of birds", weight: 1 },
   ],
 
   treasureA: [
@@ -11677,6 +11686,7 @@ celebration_type: [
 	{ value: "Room Below", weight: 1 },
 	{ value: "House of Lies", weight: 1 },
 	{ value: "House of No Cheer", weight: 1 },
+	{ value: "Country that Supports the Heavens", weight: 1 },
   ],
   
   hell_names: [
@@ -12432,6 +12442,7 @@ ship_type: [
 	{ value: "The Raccoon Opera", weight: 1 },
 	{ value: "Crossing the Border", weight: 1 },
 	{ value: "Jewels for Eyes, a Cape of Human Ears", weight: 1 },
+	{ value: "Sword Maiden, Axe Maiden, Spear Maiden", weight: 1 },
   ],
   
   
@@ -13706,7 +13717,7 @@ door_type: [
 	{ value: "${heroes_and_villains} spoke a magic word and climbed a ladder down to the ${underworld_names}", weight: 1 },
 	{ value: "${heroes_and_villains} gambled and lost a precious ${magicalcommonobject} playing ${board_games} with ${a:fairy_folk}", weight: 1 },
 	{ value: "${heroes_and_villains} was born to ${a:QuickNPCJobPoor} and ${a:QuickNPCJobMid}", weight: 1 },
-	{ value: "${heroes_and_villains} was found as an infant by ${a:QuickNPCJobPoor} who raised the child as their own", weight: 1 },
+	{ value: "${heroes_and_villains} was found as an infant, ${a:Jewel_singular} left amongst the taro buds and crushed sugarcanes, by ${a:QuickNPCJobPoor} who raised the child as their own", weight: 1 },
 	{ value: "${heroes_and_villains} was hatched out of ${a:MarbleTypes} ${DecorativeStone} egg, fully formed in the prime of life", weight: 1 },
 	{ value: "${ntc}, bewigged and wearing kohl and painted lips, snuck past the border sentinels when the land was still called ${foreignland}", weight: 1 },
 	{ value: "${heroes_and_villains} rang the Bells of Kwalish to bring their companion back from the ${underworld_names}", weight: 1 },
@@ -13756,6 +13767,7 @@ door_type: [
 	{ value: "a single ${flowers_singular}", weight: 1 },
 	{ value: "${a:magicalcommonobject}, the symbolism obscure", weight: 1 },
 	{ value: "a crude ${AnimalMain} made from clay", weight: 1 },
+	{ value: "a small ${Jewel_singular}", weight: 1 },
   ],
   
   hieroglyphics: [
@@ -13995,6 +14007,8 @@ door_type: [
 	{ value: "the ${cod_tree_type} tree that ${ntc} rested beneath on their way to the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "a cure for leprosy, plague, ${diseases} and hangover", weight: 1 },
 	{ value: "a vial of ${fairy_folk_female} tears", weight: 1 },
+	{ value: "a volume from the magnificent library of ${vancian_wizards}, popularly believed to be located in the belly of Kuna Loa the Long Eel, called the '${book_titles}'", weight: 1 },
+	{ value: "${thingbeyond} from ${placebeyond}", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -14187,7 +14201,7 @@ door_type: [
   
   dungeon_mural: [
     { value: "${dungeon_mural_individual}", weight: 1 },
-	{ value: "${a:dungeon_mural_human} ${dungeon_mural_human_dress} ${dungeon_mural_human_act}", weight: 10 },
+	{ value: "${a:dungeon_mural_human} ${dungeon_mural_human_dress} ${dungeon_mural_human_act}", weight: 1 },
 	{ value: "${dungeon_mural_divine} draping fur over the skeleton of ${a:AnimalBigCat}", weight: 1 },
 	{ value: "${dungeon_mural_divine} giving bloody birth to ${huntingmonster} through its open mouth", weight: 1 },
 	{ value: "${dungeon_mural_divine} placidly being eaten by a small group of ${humanoids} wearing distinctive ${duo_clothing}", weight: 1 },
@@ -14334,6 +14348,7 @@ door_type: [
 	{ value: "trapping ${a:dungeon_mural_monster_primal} inside a huge ${Jewel_singular}", weight: 1 },
 	{ value: "leading a parade of ${humanoid_young} away from a vanquished city towards ${a:landscape_types_basic_singular}", weight: 1 },
 	{ value: "playing ${a:MusicalInstrument} deep underground before ${a:dungeon_mural_monster_primal} that slumbers", weight: 1 },
+	{ value: "destroying ${a:liquid_containers_large} with ${a:HaftedWeapons} and ${a:severe_weather} emerging from the wreckage", weight: 1 },
   ],
   
   dungeon_mural_human_adj: [
@@ -15014,6 +15029,14 @@ door_type: [
 	{ value: "the constellation known as the ${uc:constellation_adj_person} ${tc:QuickNPCJob}", weight: 1 },
 	{ value: "${a:cod_tree_type} tree", weight: 1 },
 	{ value: "${a:AnimalWater}", weight: 1 },
+  ],
+  
+  magic_schools: [
+    { value: "conjuration", weight: 1 },
+	{ value: "divination", weight: 1 },
+	{ value: "illusion", weight: 1 },
+	{ value: "evocation", weight: 1 },
+	{ value: "necromancy", weight: 1 },
   ],
   
   //urbn subject single whose missingthing is trapped in missingthing place
