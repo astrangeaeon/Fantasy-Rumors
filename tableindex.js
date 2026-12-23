@@ -176,6 +176,7 @@ const tables = {
 	{ value: " with its tremors and temblors", weight: 1 },
 	{ value: " with its red snow and murderous riptides", weight: 1 },
 	{ value: " with its teasing virga and breathtaking zodiacal light", weight: 1 },
+	{ value: " with its fair and violent dreamers", weight: 1 },
   ],
 
   herdwith: [
@@ -494,6 +495,9 @@ const tables = {
 	{ value: " who burnt the entire Library of Axumandria to eradicate one specific text, 'the ${book_titles}',", weight: 1 },
 	{ value: " least among the devils,", weight: 1 },
 	{ value: " who cast their arrow over the heads of a bald man, a sightless man and a lame man,", weight: 1 },
+	{ value: " who ate the dogs of King Ka-ku-hi-hewa that had bitten the faces of the people,", weight: 1 },
+	{ value: " who hurled rocks and burning oaks at the sky from the moment of their birth,", weight: 1 },
+	{ value: " who was blinded in their left eye by an arrow and in their right eye by a javelin,", weight: 1 },
   ],
 
   hundred_words: [
@@ -1288,6 +1292,8 @@ const tables = {
 	{ value: "nibbling", weight: 1 },
 	{ value: "shouting", weight: 1 },
 	{ value: "hissing", weight: 1 },
+	{ value: "grinning", weight: 1 },
+	{ value: "smiling", weight: 1 },
   ],
 
   dance: [
@@ -2143,6 +2149,7 @@ const tables = {
 	{ value: "horse-medicine", weight: 1 },
 	{ value: "witch-lilies that bloom every ${fairy_number} years", weight: 1 },
 	{ value: "bottles of flavored smoke", weight: 1 },
+	{ value: "the black stones of the Temple", weight: 1 },
   ],
 
   excitingemployer: [
@@ -3051,6 +3058,7 @@ const tables = {
 	{ value: "smoking the pungent ${cod_tree_type} leaves", weight: 1 },
 	{ value: "organizing a three-day festival centered on the wonders of ${FantasyMeal_Vegetable_plural}", weight: 1 },
 	{ value: "revelling ${celebration_type} with flowers, singing, torches and bells", weight: 1 },
+	{ value: "granting their ${AnimalFarm}s the gift of speech for one day", weight: 1 },
   ],
 
   housething: [
@@ -3601,6 +3609,7 @@ const tables = {
 	{ value: "all the beings upon the earth", weight: 1 },
 	{ value: "all the beings below the earth", weight: 1 },
 	{ value: "the 14th Imperfection", weight: 1 },
+	{ value: "what the dead do not remember even when brought back to the upper world", weight: 1 },
   ],
 
   landmark: [
@@ -4169,6 +4178,7 @@ const tables = {
 	{ value: "${a:QuickNPC} has filled a hole with ${alcohol_wine} and begun stirring it with a stick", weight: 1 },
 	{ value: "a farmer's ${AnimalFarm}s were all tied with dozens of tiny bells overnight", weight: 1 },
 	{ value: "a Talking Dog from ${foreign_adj}${foreignland}${foreign_phrase} has arrived, warning about the rise of ${creepyvillain}", weight: 1 },
+	{ value: "${a:QuickNPC} has started collecting black pigs by the four hundred, red fish by the four hundred, and white chickens by the four hundred", weight: 1 },
   ],
 
   localtopic: [
@@ -4198,6 +4208,7 @@ const tables = {
 	{ value: "why the wells in the neighboring village of ${village_names} are square", weight: 1 },
 	{ value: "the ship of death that comes to gather souls", weight: 1 },
 	{ value: "${vancian_wizards}, for whom all mirrors were magic mirrors", weight: 1 },
+	{ value: "where to find the best octopus-spearing waters", weight: 1 },
   ],
 
   lucrativecareer: [
@@ -5555,6 +5566,7 @@ const tables = {
 	{ value: "which contains the eye of a god which allows one to see anything that transpires in darkness, no matter the distance", weight: 1 },
 	{ value: "that's infested with ${trap_builder} that have been polymorphed into bats", weight: 1 },
 	{ value: "where ${a:magicusertype} draws the circle and prepares the blue fire", weight: 1 },
+	{ value: "where ${vancian_wizards} bottled the dreams of the sleeping wyrm ${dragon_name}", weight: 1 },
   ],
 
   I_herd: [
@@ -5655,6 +5667,7 @@ const tables = {
 	{ value: "menacing octopus creatures with human hands at the ends of their tentacles", weight: 1 },
 	{ value: "cat-eels and cat-serpents", weight: 1 },
 	{ value: "a world of the dead that is below the ocean", weight: 1 },
+	{ value: "the devils who live under the sea", weight: 1 },
   ],
 
   secret: [
@@ -6861,6 +6874,7 @@ trap_location: [
     { value: "uncannily quiet", weight: 1 },
     { value: "underground", weight: 1 },
     { value: "well-guarded", weight: 1 },
+	{ value: "${humanoid}-only", weight: 1 },
   ],
 
   urbn_place: [
@@ -7630,6 +7644,7 @@ trap_location: [
 	{ value: "${a:magicalcommonobject} left by ${ancientpeople_singular} mariners {when} ago", weight: 1 },
 	{ value: "a grotesque deity, one head a serpent and the other head a sword,", weight: 1 },
 	{ value: "a huge stone body part", weight: 1 },
+	{ value: "the still-living hand of the giant Kantharos Thoon, cut off by ${ntc} ${when} ago", weight: 1 },
   ],
 
   weapon_land_type: [
@@ -7968,6 +7983,7 @@ trap_location: [
 	{ value: "within earshot of the Great ${uc:constellation_adj_compass} Waterfall", weight: 1 },
 	{ value: "not far from Misery Bay", weight: 1 },
 	{ value: "on the far tip of Tyrant's Cape", weight: 1 },
+	{ value: "at the bottom of the Black Pool", weight: 1 },
   ],
 
   Wilds: [
@@ -8060,6 +8076,7 @@ trap_location: [
 	{ value: "ancient folk melodies like '${ballad_titles}' and '${ballad_titles}' derive from early ${bard_titles}s who overheard the invisible ${MusicalInstrument}s of fairies", weight: 1 },
 	{ value: "they say ${a:fairy_folk} can appear as a human if it desires, but in that form, they have ${short_inherited_trait}", weight: 1 },
 	{ value: "an entire mountain carved to look like an ancient king seated on his throne defies identification because the face has been eroded by wind and time", weight: 1 },
+	{ value: "the ill-tempered ${humanoid_monsters} that lives in the cave near ${landmark_natural} gets downright wrathful when it smells the blood of ${a:humanoid}", weight: 1 },
   ],
   
   
@@ -13326,6 +13343,7 @@ door_type: [
 	{ value: "protected by thirteen dwarfs in padded battle-jerkin", weight: 1 },
 	{ value: "protected by a child with a third eye and serious countenance", weight: 1 },
 	{ value: "protected by an immortal ${AnimalSimian} with the brain of ${a:classic_classes}, the result of an experiment by ${vancian_wizards}", weight: 2 },
+	{ value: "protected by a giant who, if asleep, can only be woken by a clap of thunder", weight: 1 },
   ],
   
   god_funeral_body: [
@@ -13415,6 +13433,7 @@ door_type: [
 	{ value: "pouch of ${crowns_metal_type} ${coins} that went missing", weight: 2 },
 	{ value: "${FantasyMeal_Fruit_Berry} ${FantasyMeal_Fruit_Berry_Uses}", weight: 2 },
 	{ value: "${FantasyMeal_Fruit}-thief", weight: 2 },
+	{ value: "one man who refused to be hag-ridden anymore", weight: 1 },
   ],
   
   village_names: [
@@ -13444,6 +13463,8 @@ door_type: [
 	{ value: "Sackar", weight: 1 },
 	{ value: "Vimmerby", weight: 1 },
 	{ value: "Wild Rose Valley", weight: 1 },
+	{ value: "Rainsquall", weight: 1 },
+	{ value: "Child's Ercall", weight: 1 },
   ],
   
    flowers_singular: [
@@ -14201,7 +14222,7 @@ door_type: [
   
   dungeon_mural: [
     { value: "${dungeon_mural_individual}", weight: 1 },
-	{ value: "${a:dungeon_mural_human} ${dungeon_mural_human_dress} ${dungeon_mural_human_act}", weight: 1 },
+	{ value: "${a:dungeon_mural_human} ${dungeon_mural_human_dress} ${dungeon_mural_human_act}", weight: 10 },
 	{ value: "${dungeon_mural_divine} draping fur over the skeleton of ${a:AnimalBigCat}", weight: 1 },
 	{ value: "${dungeon_mural_divine} giving bloody birth to ${huntingmonster} through its open mouth", weight: 1 },
 	{ value: "${dungeon_mural_divine} placidly being eaten by a small group of ${humanoids} wearing distinctive ${duo_clothing}", weight: 1 },
@@ -14230,6 +14251,7 @@ door_type: [
 	{ value: "${a:AnimalWater} bearing the souls of the dead across ${Colors} waters to the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "${dungeon_mural_divine} smiting an army of ${trap_builder} who turn into black shadows and change sides", weight: 1 },
 	{ value: "${dungeon_mural_divine} in the process of giving birth to itself", weight: 1 },
+	{ value: "${dungeon_mural_divine} casting a naked man and woman out of a silver palace", weight: 1 },
   ],
   
   dungeon_mural_individual: [
