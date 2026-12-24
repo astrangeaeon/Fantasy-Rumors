@@ -177,6 +177,7 @@ const tables = {
 	{ value: " with its red snow and murderous riptides", weight: 1 },
 	{ value: " with its teasing virga and breathtaking zodiacal light", weight: 1 },
 	{ value: " with its fair and violent dreamers", weight: 1 },
+	{ value: " where the sun speeds past on sixteen legs", weight: 1 },
   ],
 
   herdwith: [
@@ -498,6 +499,10 @@ const tables = {
 	{ value: " who ate the dogs of King Ka-ku-hi-hewa that had bitten the faces of the people,", weight: 1 },
 	{ value: " who hurled rocks and burning oaks at the sky from the moment of their birth,", weight: 1 },
 	{ value: " who was blinded in their left eye by an arrow and in their right eye by a javelin,", weight: 1 },
+	{ value: " who for a long time lived under the sea, and flew kites, and knew magic,", weight: 1 },
+	{ value: " who broke the sixteen legs of the sun,", weight: 1 },
+	{ value: " for whom even the ants in the grasses sang their praises,", weight: 1 },
+	{ value: " at whose birth hairless dogs were seen,", weight: 1 },
   ],
 
   hundred_words: [
@@ -542,6 +547,7 @@ const tables = {
 	{ value: "will burn in a fire producing ${Colors} smoke", weight: 1 },
 	{ value: "can be used in a ritual to summon ${trap_summon} or ${summon_item}, depending on the season", weight: 1 },
 	{ value: "is believed by ${vancian_wizards} to be a potent aid to ${magic_schools} spells", weight: 1 },
+	{ value: "is an ingredient in a powder whose stench is so strong it can wake the sleeping dead", weight: 1 },
   ],
 
   addiction: [
@@ -957,6 +963,7 @@ const tables = {
 	{ value: "peculiar ${MusicalInstrument}s and other instruments from ${foreignland}", weight: 1 },
 	{ value: "the tiny skeletons of hobbits and gnomes and fairies", weight: 1 },
 	{ value: "ancient ${ancientpeople_singular} ${historical_object_category_plural}", weight: 1 },
+	{ value: "peculiar ${shapes3d}-shaped ${Jewels}, all that's left of the fantastic jewel-studded spires the ${ancientpeople} built in imitation of paradise", weight: 1 },
   ],
 
   construction_help: [
@@ -1112,6 +1119,7 @@ const tables = {
 	{ value: "Cipactli, the Chaos-Giant or Giantess", weight: 1 },
 	{ value: "the Stone Who Gets Blood From Men", weight: 1 },
 	{ value: "Kuna Loa the Long Eel", weight: 1 },
+	{ value: "the Goddess Who Lives In a Pit", weight: 1 },
   ],
 
   criminals: [
@@ -1600,6 +1608,10 @@ const tables = {
 	{ value: "Drunk Ken", weight: 1 },
 	{ value: "Ombudsman Bernadette", weight: 1 },
 	{ value: "Lady Ghost Crab", weight: 1 },
+	{ value: "Hina-of-the-Sea", weight: 1 },
+	{ value: "Hina-of-the-Night", weight: 1 },
+	{ value: "Hina-of-the-Fire", weight: 1 },
+	{ value: "Stray Virassa", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -2384,6 +2396,7 @@ const tables = {
 	{ value: "caverns under the earth where strange creatures slumber until the end of the world awakens them", weight: 1 },
 	{ value: "${a:AnimalBird} who was granted a vision of the enchanted ${otherworld_names} right before they died which is why their last song was so melodious", weight: 1 },
 	{ value: "a cruel prince who hated dryads and kept a glass jar filled with fresh water next to indoor plants, to watch them slowly wither with their salvation just out of reach", weight: 1 },
+	{ value: "a woman who wore a rainbow above her head like others wore a sun-bonnet", weight: 1 },
   ],
 
   feature: [
@@ -2802,6 +2815,8 @@ const tables = {
 	{ value: "to seek a rare ${Colors} mushroom that can be used to cure ${diseases} that only grows in the dung of ${trap_builder}", weight: 1 },
 	{ value: "to lay eyes upon the ${Jewel_singular} sculpture of ${a:elemntl_type_basic} elemental crafted by the ${dwarfclanname} Clan dwarfs during the Age of Miracles, said to be the most beautiful object ever created by mortal hands", weight: 1 },
 	{ value: "to recover the ${flag_color} ${flag_type} of the ${flag_provenance}${flag_extra} kept in the trophy chamber of ${a:humanoid} warlord", weight: 1 },
+	{ value: "to eat the Meat of Immortality, the Heart of the Goblin-Goddess", weight: 1 },
+	{ value: "to seek ${FantasyGods_noextra} who lives at the bottom of a pit", weight: 1 },
   ],
 
   heroname: [
@@ -3468,6 +3483,7 @@ const tables = {
 	{ value: "${a:humanoid_monsters} not fond of introspection", weight: 1 },
 	{ value: "a slobbering dog sphinx", weight: 1 },
 	{ value: "the King of the Sharks with ten sharks under him", weight: 1 },
+	{ value: "a wizard with control over the winds", weight: 1 },
   ],
 
   island_riches: [
@@ -3610,6 +3626,7 @@ const tables = {
 	{ value: "all the beings below the earth", weight: 1 },
 	{ value: "the 14th Imperfection", weight: 1 },
 	{ value: "what the dead do not remember even when brought back to the upper world", weight: 1 },
+	{ value: "barbarian science", weight: 1 },
   ],
 
   landmark: [
@@ -3916,6 +3933,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been blaming the ${blame_effect} on ${blame_cause} and claims to have proof", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC},${claim_to_fame} keeps an ancient ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale} in their ${local_domestic_spaces}", weight: 1 },
 	{ value: "they say ${heroes_and_villains} retired to live anonymously as ${a:QuickNPCJob} in the village of ${village_names} after returning alone from ${random_dungeons}", weight: 1 },
+	{ value: "${po:FantasyName} grandfather always claimed he gained the ${animal_analogy_noun} he was renowned for after besting ${a:daemontype} daemon at ${a:annualcontest} in the nearby village of ${village_names}", weight: 100 },
   ],
   
   local_obtain_art: [
@@ -4024,6 +4042,7 @@ const tables = {
 	{ value: "see the disorderly magnificence of the inside of a wizard's tower", weight: 1 },
 	{ value: "wrestle the Hag, who is Old Age, and win", weight: 1 },
 	{ value: "learn to eat jellyfish with chopsticks", weight: 1 },
+	{ value: "thatch their roof with the golden feathers of the o-o bird", weight: 1 },
   ],
 
   local_racist: [
@@ -4608,6 +4627,7 @@ const tables = {
 	{ value: "${a:humanoid_monsters} known to wield ${a:Weapons} forged in the Hell ${hell_names} by demon elf-smiths guards a stairway, challenging all comers to a blood-duel", weight: 1 },
 	{ value: "due to a powerful enchantment emanating from ${a:DungeonObject} on the ${floors} floor, the ghouls and living skeletons here must be slain in a single blow, for further attacks merely invest them with new energy", weight: 1 },
 	{ value: "${monstertype} will experience extreme narcosis if wounded by a weapon of ${natural_metal_type}", weight: 1 },
+	{ value: "a strange ${WeirdFantasyMonster} made of ${alt_metals} from the ${uc:Letters} Dimension has grown obese gorging itself on the shadows ${obj_or_room}", weight: 1 },
   ],
   
   monster_hybrid: [
@@ -4887,6 +4907,7 @@ const tables = {
     { value: "witnessing events of the future", weight: 1 },
     { value: "witnessing events of the past", weight: 1 },
 	{ value: "discovering the nature of the hazardous pink spores", weight: 1 },
+	{ value: "corrupting the ${tc:ordinal} of the Children of Puna", weight: 1 },
   ],
 
   ordinal: [
@@ -6014,6 +6035,7 @@ const tables = {
 	{ value: "they believe the ${AnimalMainExpanded} is so holy, not even the Devil, the ultimate shapeshifter, can assume its form", weight: 1 },
 	{ value: "the people believe ${a:Jewel_singular} is poisonous if swallowed, creates a rash if it touches skin and causes disease if kept in close proximity", weight: 1 },
 	{ value: "the people believe it is unlucky to point or look long at the sacred islands that appear and disappear on the horizon", weight: 1 },
+	{ value: "the fishermen bait their fishhooks of old bone with a struggling bird to catch the World Fish", weight: 1 },
   ],
 
   strangenoises: [
@@ -6207,6 +6229,7 @@ const tables = {
 	{ value: "mummified hawks, cats and horses", weight: 1 },
 	{ value: "the Book of Kings which details past and future lesser kings and high kings, kings of the north and kings of the south", weight: 1 },
 	{ value: "${a:Weapons} forged from starlight focused through a narrow hole", weight: 1 },
+	{ value: "${a:Weapons} forged by deep elves to wound the sun", weight: 1 },
   ],
 
   tombprotection: [
@@ -7343,6 +7366,8 @@ trap_location: [
 	{ value: "a dragonslayer from ${foreign_adj}${foreignland}", weight: 1 },
 	{ value: "a princess reverse-glamoured by ${fairy_folk_named} to appear as a ragged beggar-maid", weight: 1 },
 	{ value: "a wizard from the tomb-world Charn", weight: 1 },
+	{ value: "a teenage queen, half turned to stone,", weight: 1 },
+	{ value: "a barbarian scientist", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -9053,6 +9078,7 @@ trap_location: [
 	{ value: ", depicted as a gentleman or lady dressed in ${Colors} holding ${a:Weapons} in one hand and ${a:Tools} in the other", weight: 1 },
 	{ value: ", who appears as a shapeless dark mass like the trunk of a blasted tree", weight: 1 },
 	{ value: ", depicted with their ${rune_object} of furious living gold", weight: 1 },
+	{ value: ", who lives at the bottom of a deep pit", weight: 1 },
   ],
   
    FantasyGodExtraTaught: [
@@ -11303,6 +11329,7 @@ celebration_type: [
 	{ value: ", with its ${flag_extra_style} design of ${flag_extra_humanoids_adj} ${classic_classes} ${flag_extra_humanoids_verb3},", weight: 1 },
 	{ value: ", with its ${flag_extra_style} design of ${a:foreignland} ${ship_type} consumed by ${Colors} flames,", weight: 1 },
 	{ value: ", with its ${flag_extra_style} design of ${a:AnimalMammal} wearing ${a:Colors} ${duo_clothing_singular} and being struck by ${a:Weapons},", weight: 1 },
+	{ value: ", with its ${flag_extra_style} design of a trio of ${AnimalBird}s ${flag_extra_animal_verb} ${a:AnimalWater},", weight: 1 },
   ],
   
   
@@ -13889,6 +13916,7 @@ door_type: [
 	{ value: "Phasellus Vo", weight: 1 },
 	{ value: "the Recognizer", weight: 1 },
 	{ value: "the Warlock of Firetop Mountain", weight: 1 },
+	{ value: "Pi, King Ola's wizard", weight: 1 },
   ],
   
   handwriting: [
@@ -14118,6 +14146,7 @@ door_type: [
 	{ value: "have taken to wearing ${duo_clothing_adj} ${Colors} ${duo_clothing}", weight: 1 },
 	{ value: "sleep in stone sepulchres dreaming of ${creepyvillain}", weight: 1 },
 	{ value: "dwell in the labyrinthine series of cave tunnels the ancient ${ancientpeople} called the Paradise of Serpents", weight: 1 },
+	{ value: "dwell in hollow trees and dank caves living the lives of the forsaken", weight: 1 },
   ],
   
   dragon_name: [
@@ -14744,6 +14773,7 @@ door_type: [
 	{ value: "'${humanoids} sleep with ${AnimalFarm}s'", weight: 1 },
 	{ value: "'Gods may enter, men may not'", weight: 1 },
 	{ value: "'the mana house is at ${foreignland}, the drum house is at ${foreignland}'", weight: 1 },
+	{ value: "'the houses at Lima Loa stand, but there are no people'", weight: 1 },
   ],
   
   corpse_condition: [
@@ -14930,6 +14960,7 @@ door_type: [
 	{ value: "challenged ${ntc} to a singing contest and their rival's ${vocal_range} won the day", weight: 1 },
 	{ value: "swung the dragon ${dragon_name} over their head by the tail and hurled it onto the moon", weight: 1 },
 	{ value: "lost their left arm to the hungry ${HaftedWeapons} of ${ntc}", weight: 1 },
+	{ value: "bested ${a:daemontype} daemon at ${a:annualcontest}", weight: 1 },
   ],
   
   challenge: [
