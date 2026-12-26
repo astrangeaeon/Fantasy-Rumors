@@ -178,6 +178,7 @@ const tables = {
 	{ value: " with its teasing virga and breathtaking zodiacal light", weight: 1 },
 	{ value: " with its fair and violent dreamers", weight: 1 },
 	{ value: " where the sun speeds past on sixteen legs", weight: 1 },
+	{ value: " where they trap and butcher dolphins", weight: 1 },
   ],
 
   herdwith: [
@@ -1612,6 +1613,7 @@ const tables = {
 	{ value: "Hina-of-the-Night", weight: 1 },
 	{ value: "Hina-of-the-Fire", weight: 1 },
 	{ value: "Stray Virassa", weight: 1 },
+	{ value: "Anna Jarvis of Philadelphia", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -2597,6 +2599,7 @@ const tables = {
 	{ value: "wait at ${a:urbn_place} in ${urbn_cityname} until one dark and lithe and shiny-eyed provides further instructions", weight: 1 },
 	{ value: "climb Mount Taurus in ${foreign_adj}${foreignland}", weight: 1 },
 	{ value: "steal a kiss from ${a:AnimalBigCat}", weight: 1 },
+	{ value: "obtain a kiss from ${fairy_folk_named}", weight: 1 },
   ],
 
   geyserspray: [
@@ -2717,6 +2720,7 @@ const tables = {
 	{ value: "following the invisible imp who carries the fetch-light", weight: 1 },
 	{ value: "mocking ${FantasyGods}", weight: 1 },
 	{ value: "taunting ${creepyvillain}", weight: 1 },
+	{ value: "scorned a kiss from ${fairy_folk_named}", weight: 1 },
   ],
 
   hero_fate: [
@@ -6320,6 +6324,7 @@ const tables = {
 	{ value: "flowers like rooted snakes that hiss and lunge", weight: 1 },
 	{ value: "a high silver sound and golden tintinnabulation", weight: 1 },
 	{ value: "a strong-jawed and ferocious ${AnimalDogBreed} whose bites get to the very inside of the bones", weight: 1 },
+	{ value: "bewigged skeletons, vain and fond of dancing", weight: 1 },
   ],
   
   
@@ -8102,6 +8107,7 @@ trap_location: [
 	{ value: "they say ${a:fairy_folk} can appear as a human if it desires, but in that form, they have ${short_inherited_trait}", weight: 1 },
 	{ value: "an entire mountain carved to look like an ancient king seated on his throne defies identification because the face has been eroded by wind and time", weight: 1 },
 	{ value: "the ill-tempered ${humanoid_monsters} that lives in the cave near ${landmark_natural} gets downright wrathful when it smells the blood of ${a:humanoid}", weight: 1 },
+	{ value: "the wise say a kiss from ${fairy_folk_named} can solve a certain type of problem but almost always engenders troubles of a different sort", weight: 1 },
   ],
   
   
@@ -9983,6 +9989,7 @@ trap_location: [
 	{ value: "unwashed ${humanoid}", weight: 1 },
 	{ value: "${alcohol_liquor}", weight: 1 },
 	{ value: "burnt ${AnimalOrdinary}", weight: 1 },
+	{ value: "angel spoor", weight: 1 },
   ],
   
   Smells_Bad: [
@@ -10506,6 +10513,7 @@ saint_curse: [
 	{ value: "${prophetic_subject} scooped fistfuls of ${crowns_metal_type} ${coins} from a river of blood", weight: 1 },
 	{ value: "${a:AnimalBird} which was also a god breathed life into the corpse of ${ntc}", weight: 1 },
 	{ value: "${prophetic_subject} sobbed behind their shield upon seeing the towers of ${urbn_cityname}", weight: 1 },
+	{ value: "evil genii filled the chambers of the ${aristocratic_home} of ${prophetic_subject}, called the Castle of ${castle_name}", weight: 1 },
   ],
   
   prophetic_vision_born_subject: [
