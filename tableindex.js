@@ -14093,6 +14093,7 @@ door_type: [
 	{ value: "a spellbook in the ${handwriting} of ${vancian_wizards}", weight: 1 },
 	{ value: "${a:AnimalBird} that has fed from the Prophet's ear", weight: 1 },
 	{ value: "a fierce war-stallion, trained to kick and bite", weight: 1 },
+	{ value: "${a:living_treasure_mimic_children} filled with heaven-smelling angel spoor", weight: 1 },
   ],
   
   hallucination: [
@@ -14289,6 +14290,7 @@ door_type: [
 	{ value: "${dungeon_mural_divine} smiting an army of ${trap_builder} who turn into black shadows and change sides", weight: 1 },
 	{ value: "${dungeon_mural_divine} in the process of giving birth to itself", weight: 1 },
 	{ value: "${dungeon_mural_divine} casting a naked man and woman out of a silver palace", weight: 1 },
+	{ value: "${a:dungeon_mural_human} ${flag_extra_humanoids_verb3} while ${dungeon_mural_human_adj} ${humanoids} point at a comet", weight: 1 },
   ],
   
   dungeon_mural_individual: [
@@ -14301,6 +14303,7 @@ door_type: [
 	{ value: "Asterion giving laws to his waters and to his nymphs", weight: 1 },
 	{ value: "Ulysses sleeping in the cave of the nymphs", weight: 1 },
 	{ value: "Wu Yi burning ${a:AnimalBird} feather and summoning disaster against his enemies", weight: 1 },
+	{ value: "a beautiful flame spirit kissing Prince Axum", weight: 1 },
   ],
   
   boyorgirl: [
