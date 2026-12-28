@@ -1256,6 +1256,7 @@ const tables = {
     { value: "plagiarism", weight: 1 },
 	{ value: "sabotage", weight: 1 },
 	{ value: "water transgression", weight: 1 },
+	{ value: "meat fraud", weight: 1 },
   ],
 
   culprit: [
@@ -2575,6 +2576,7 @@ const tables = {
 	{ value: "tombs contain artificial stone skeletons, each individual bone carefully carved and polished", weight: 1 },
 	{ value: "the chiefs and their loved ones are buried secretly in a deep pit so their enemies can't dig up their bones to use as fishooks or as arrows to hunt mice with", weight: 1 },
 	{ value: "a body is always buried in a separate chamber from its ${body_part}", weight: 1 },
+	{ value: "${a:flowers_singular} is believed to be the soul of ${a:humanoid} who was ${a:criminal_singular} in life", weight: 1 },
   ],
 
   geas: [
@@ -2782,6 +2784,7 @@ const tables = {
 	{ value: "faced the wrath of ${FantasyGods_noextra}", weight: 1 },
 	{ value: "now their feet are back to front and they have no mouth", weight: 1 },
 	{ value: "their soul was split into three ${Jewels} that lay scattered among the hoard of the great ${monsterdragontype} drake ${dragon_name}", weight: 1 },
+	{ value: "now waits breathless and undreaming", weight: 1 },
   ],
 
   hero_goal: [
@@ -4495,6 +4498,7 @@ const tables = {
 	{ value: "a magic rod that can be adjusted to point towards the nearest ${magic_compass}, ${magic_compass} or ${magic_compass}", weight: 1 },
 	{ value: "${a:Jewel_singular} that can hold many objects, which appear as miniature versions within", weight: 1 },
 	{ value: "the legendary ${BladedWeapons_Sword} that rusted the instant ${ntc} broke their vow of ${vows} but still holds some small fairy magic", weight: 1 },
+	{ value: "a beautiful and sacred calumet", weight: 1 },
   ],
 
   membership: [
@@ -4699,6 +4703,7 @@ const tables = {
 	{ value: "an ancient ${humanoid_monsters} known as the Librarian, originally from the ${landscape_types_basic} of ${foreignland},", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who hoards false ${Jewels}, fool's gold and cursed objects,", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who wears ${shield} around its neck as a pendant,", weight: 1 },
+	{ value: "${EgyptianNameMale} the ${uc:ordinal}, a mummy whose wrappings are a map to ${treasure_map},", weight: 1 },
   ],
   
   monstertype_ntc: [
@@ -4727,6 +4732,7 @@ const tables = {
 	{ value: "an ancient ${humanoid_monsters} known as the Librarian", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who hoards false ${Jewels}, fool's gold and cursed objects", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who wears ${shield} around its neck as a pendant", weight: 1 },
+	{ value: "${EgyptianNameMale} the ${uc:ordinal}, a mummy whose wrappings are a map to ${treasure_map}", weight: 1 },
   ],
 
   monstervalue: [
@@ -6040,6 +6046,7 @@ const tables = {
 	{ value: "the people believe ${a:Jewel_singular} is poisonous if swallowed, creates a rash if it touches skin and causes disease if kept in close proximity", weight: 1 },
 	{ value: "the people believe it is unlucky to point or look long at the sacred islands that appear and disappear on the horizon", weight: 1 },
 	{ value: "the fishermen bait their fishhooks of old bone with a struggling bird to catch the World Fish", weight: 1 },
+	{ value: "a camel that produces ten young is considered sacred", weight: 1 },
   ],
 
   strangenoises: [
@@ -14304,6 +14311,8 @@ door_type: [
 	{ value: "Ulysses sleeping in the cave of the nymphs", weight: 1 },
 	{ value: "Wu Yi burning ${a:AnimalBird} feather and summoning disaster against his enemies", weight: 1 },
 	{ value: "a beautiful flame spirit kissing Prince Axum", weight: 1 },
+	{ value: "distraught King Half searching through a forest of ghosts at night", weight: 1 },
+	{ value: "Saint ${SaintName} hanging themselves with a tattered belt", weight: 1 },
   ],
   
   boyorgirl: [
@@ -14411,6 +14420,7 @@ door_type: [
 	{ value: "leading a parade of ${humanoid_young} away from a vanquished city towards ${a:landscape_types_basic_singular}", weight: 1 },
 	{ value: "playing ${a:MusicalInstrument} deep underground before ${a:dungeon_mural_monster_primal} that slumbers", weight: 1 },
 	{ value: "destroying ${a:liquid_containers_large} with ${a:HaftedWeapons} and ${a:severe_weather} emerging from the wreckage", weight: 1 },
+	{ value: "banishing ${a:severe_weather} with an enchanted ${magicalcommonobject}", weight: 1 },
   ],
   
   dungeon_mural_human_adj: [
