@@ -3634,6 +3634,7 @@ const tables = {
 	{ value: "the 14th Imperfection", weight: 1 },
 	{ value: "what the dead do not remember even when brought back to the upper world", weight: 1 },
 	{ value: "barbarian science", weight: 1 },
+	{ value: "the Mystery of the Pyramid, the Cube and the Sphere", weight: 1 },
   ],
 
   landmark: [
@@ -3940,7 +3941,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been blaming the ${blame_effect} on ${blame_cause} and claims to have proof", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC},${claim_to_fame} keeps an ancient ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale} in their ${local_domestic_spaces}", weight: 1 },
 	{ value: "they say ${heroes_and_villains} retired to live anonymously as ${a:QuickNPCJob} in the village of ${village_names} after returning alone from ${random_dungeons}", weight: 1 },
-	{ value: "${po:FantasyName} grandfather always claimed he gained the ${animal_analogy_noun} he was renowned for after besting ${a:daemontype} daemon at ${a:annualcontest} in the nearby village of ${village_names}", weight: 100 },
+	{ value: "${po:FantasyName} grandfather always claimed he gained the ${animal_analogy_noun} he was renowned for after besting ${a:daemontype} daemon at ${a:annualcontest} in the nearby village of ${village_names}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -4205,6 +4206,7 @@ const tables = {
 	{ value: "a farmer's ${AnimalFarm}s were all tied with dozens of tiny bells overnight", weight: 1 },
 	{ value: "a Talking Dog from ${foreign_adj}${foreignland}${foreign_phrase} has arrived, warning about the rise of ${creepyvillain}", weight: 1 },
 	{ value: "${a:QuickNPC} has started collecting black pigs by the four hundred, red fish by the four hundred, and white chickens by the four hundred", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, has been seeing things no one else can see, like a face on the moon, in agony", weight: 1 },
   ],
 
   localtopic: [
@@ -4704,6 +4706,7 @@ const tables = {
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who hoards false ${Jewels}, fool's gold and cursed objects,", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who wears ${shield} around its neck as a pendant,", weight: 1 },
 	{ value: "${EgyptianNameMale} the ${uc:ordinal}, a mummy whose wrappings are a map to ${treasure_map},", weight: 1 },
+	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who can only be injured by natural things like a branch or a stone,", weight: 1 },
   ],
   
   monstertype_ntc: [
@@ -4733,6 +4736,7 @@ const tables = {
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who hoards false ${Jewels}, fool's gold and cursed objects", weight: 1 },
 	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who wears ${shield} around its neck as a pendant", weight: 1 },
 	{ value: "${EgyptianNameMale} the ${uc:ordinal}, a mummy whose wrappings are a map to ${treasure_map}", weight: 1 },
+	{ value: "${dragon_name}, ${a:monsterdragontype} dragon who can only be injured by natural things like a branch or a stone", weight: 1 },
   ],
 
   monstervalue: [
@@ -5411,6 +5415,7 @@ const tables = {
 	{ value: "amputation of the ears, nose, tongue and right hand", weight: 1 },
 	{ value: "being made to carry bags of soil and clay", weight: 1 },
 	{ value: "being auctioned off by the state to buyers from foreign lands", weight: 1 },
+	{ value: "39 lashes and no more", weight: 1 },
   ],
 
   rm: [
@@ -8115,6 +8120,7 @@ trap_location: [
 	{ value: "an entire mountain carved to look like an ancient king seated on his throne defies identification because the face has been eroded by wind and time", weight: 1 },
 	{ value: "the ill-tempered ${humanoid_monsters} that lives in the cave near ${landmark_natural} gets downright wrathful when it smells the blood of ${a:humanoid}", weight: 1 },
 	{ value: "the wise say a kiss from ${fairy_folk_named} can solve a certain type of problem but almost always engenders troubles of a different sort", weight: 1 },
+	{ value: "those 'slain' by ${a:fairy_folk_female} can be brought back to life by the roar of ${a:AnimalBigCat}", weight: 1 },
   ],
   
   
