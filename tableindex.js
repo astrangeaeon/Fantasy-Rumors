@@ -179,6 +179,10 @@ const tables = {
 	{ value: " with its fair and violent dreamers", weight: 1 },
 	{ value: " where the sun speeds past on sixteen legs", weight: 1 },
 	{ value: " where they trap and butcher dolphins", weight: 1 },
+	{ value: " where witches send their souls out in the form of moths to possess others", weight: 1 },
+	{ value: " where disputes are resolved by battling trained ${AnimalReptile}s", weight: 1 },
+	{ value: " where the elephants practice surgery by pulling spears and arrows out of wounded men", weight: 1 },
+	{ value: " where wyverns and hydras search at night for each other's eggs", weight: 1 },
   ],
 
   herdwith: [
@@ -885,6 +889,7 @@ const tables = {
 	{ value: "the Calendar of Martyrs on both sides of the ${slumberplace} heresy will receive a considerable augmentation", weight: 1 },
 	{ value: "Heaven, black and grim, will crash down upon the earth", weight: 1 },
 	{ value: "the mists that creep from the uplands will meet the mists that creep from the sea", weight: 1 },
+	{ value: "the dead will return and demand their property back", weight: 1 },
   ],
 
   coastal: [
@@ -965,6 +970,7 @@ const tables = {
 	{ value: "the tiny skeletons of hobbits and gnomes and fairies", weight: 1 },
 	{ value: "ancient ${ancientpeople_singular} ${historical_object_category_plural}", weight: 1 },
 	{ value: "peculiar ${shapes3d}-shaped ${Jewels}, all that's left of the fantastic jewel-studded spires the ${ancientpeople} built in imitation of paradise", weight: 1 },
+	{ value: "the relics of executed ${criminals}", weight: 1 },
   ],
 
   construction_help: [
@@ -2400,6 +2406,9 @@ const tables = {
 	{ value: "${a:AnimalBird} who was granted a vision of the enchanted ${otherworld_names} right before they died which is why their last song was so melodious", weight: 1 },
 	{ value: "a cruel prince who hated dryads and kept a glass jar filled with fresh water next to indoor plants, to watch them slowly wither with their salvation just out of reach", weight: 1 },
 	{ value: "a woman who wore a rainbow above her head like others wore a sun-bonnet", weight: 1 },
+	{ value: "a clever damsel who vowed to cure her love's lycanthropy by blowing up the moon", weight: 1 },
+	{ value: "${a:QuickNPCJob} who went by mistake to the afterlife of ${AnimalCategory}", weight: 1 },
+	{ value: "a sorceress from ${foreignland} who turns her lovers into ${AnimalCategory} when she tires of them", weight: 1 },
   ],
 
   feature: [
@@ -2602,6 +2611,7 @@ const tables = {
 	{ value: "climb Mount Taurus in ${foreign_adj}${foreignland}", weight: 1 },
 	{ value: "steal a kiss from ${a:AnimalBigCat}", weight: 1 },
 	{ value: "obtain a kiss from ${fairy_folk_named}", weight: 1 },
+	{ value: "provide a service to the Sphinx of Ice who dwells in an ice cavern in ${foreign_adj}${foreignland}", weight: 1 },
   ],
 
   geyserspray: [
@@ -2722,7 +2732,8 @@ const tables = {
 	{ value: "following the invisible imp who carries the fetch-light", weight: 1 },
 	{ value: "mocking ${FantasyGods}", weight: 1 },
 	{ value: "taunting ${creepyvillain}", weight: 1 },
-	{ value: "scorned a kiss from ${fairy_folk_named}", weight: 1 },
+	{ value: "scorning a kiss from ${fairy_folk_named}", weight: 1 },
+	{ value: "not leaving an offering at the ${shrine_type} that marks where ${shrine}", weight: 1 },
   ],
 
   hero_fate: [
@@ -2785,6 +2796,7 @@ const tables = {
 	{ value: "now their feet are back to front and they have no mouth", weight: 1 },
 	{ value: "their soul was split into three ${Jewels} that lay scattered among the hoard of the great ${monsterdragontype} drake ${dragon_name}", weight: 1 },
 	{ value: "now waits breathless and undreaming", weight: 1 },
+	{ value: "returned to find their lovers dead, their children old and their deeds forgotten", weight: 1 },
   ],
 
   hero_goal: [
@@ -2860,6 +2872,8 @@ const tables = {
 	{ value: "during the Age of the Black Moon", weight: 1 },
 	{ value: "back before the city of ${urbn_cityname} was demolished by ${huntingmonster}", weight: 1 },
 	{ value: "during the reign of King ${FantasyNameMale} and Queen ${FantasyNameFemale}", weight: 1 },
+	{ value: "during the reign of King ${FantasyNameMale} and King ${FantasyNameMale}", weight: 1 },
+	{ value: "during the reign of Queen ${FantasyNameFemale} and Queen ${FantasyNameFemale}", weight: 1 },
 	{ value: "back before Captain ${FantasyLastName} set sail on ${ShipNames} for parts unknown", weight: 1 },
   ],
   
@@ -3081,6 +3095,7 @@ const tables = {
 	{ value: "organizing a three-day festival centered on the wonders of ${FantasyMeal_Vegetable_plural}", weight: 1 },
 	{ value: "revelling ${celebration_type} with flowers, singing, torches and bells", weight: 1 },
 	{ value: "granting their ${AnimalFarm}s the gift of speech for one day", weight: 1 },
+	{ value: "the drinking of blood", weight: 1 },
   ],
 
   housething: [
@@ -4207,6 +4222,7 @@ const tables = {
 	{ value: "a Talking Dog from ${foreign_adj}${foreignland}${foreign_phrase} has arrived, warning about the rise of ${creepyvillain}", weight: 1 },
 	{ value: "${a:QuickNPC} has started collecting black pigs by the four hundred, red fish by the four hundred, and white chickens by the four hundred", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been seeing things no one else can see, like a face on the moon, in agony", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, has been begging any god or daemon who will listen to transform they and their wife into ${AnimalPest}s", weight: 1 },
   ],
 
   localtopic: [
@@ -6052,6 +6068,8 @@ const tables = {
 	{ value: "the people believe it is unlucky to point or look long at the sacred islands that appear and disappear on the horizon", weight: 1 },
 	{ value: "the fishermen bait their fishhooks of old bone with a struggling bird to catch the World Fish", weight: 1 },
 	{ value: "a camel that produces ten young is considered sacred", weight: 1 },
+	{ value: "the soul of each individual resides in a wild ${AnimalMainExpanded} and their two fates are intertwined", weight: 1 },
+	{ value: "actors always play to an empty house", weight: 1 },
   ],
 
   strangenoises: [
@@ -7485,6 +7503,7 @@ trap_location: [
 	{ value: "brood gloomily on memories of temptations resisted", weight: 1 },
 	{ value: "tear pagan philosophers limb from limb", weight: 1 },
 	{ value: "keen the coronach for ${larger_than_life}", weight: 1 },
+	{ value: "have spent the last three years chasing the bunyip", weight: 1 },
   ],
 
   urbn_verbsingular: [
@@ -13182,6 +13201,7 @@ door_type: [
 	{ value: "euryale hair", weight: 1 },
 	{ value: "python rash", weight: 1 },
 	{ value: "barking lung", weight: 1 },
+	{ value: "stone tongue", weight: 1 },
   ],
   
   agreement: [
@@ -14169,6 +14189,7 @@ door_type: [
 	{ value: "sleep in stone sepulchres dreaming of ${creepyvillain}", weight: 1 },
 	{ value: "dwell in the labyrinthine series of cave tunnels the ancient ${ancientpeople} called the Paradise of Serpents", weight: 1 },
 	{ value: "dwell in hollow trees and dank caves living the lives of the forsaken", weight: 1 },
+	{ value: "live unmarred by the soiling hands of life", weight: 1 },
   ],
   
   dragon_name: [
