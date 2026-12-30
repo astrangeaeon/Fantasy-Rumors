@@ -508,6 +508,10 @@ const tables = {
 	{ value: " who broke the sixteen legs of the sun,", weight: 1 },
 	{ value: " for whom even the ants in the grasses sang their praises,", weight: 1 },
 	{ value: " at whose birth hairless dogs were seen,", weight: 1 },
+	{ value: " who abateth the pestilences,", weight: 1 },
+	{ value: " who the naiads snatched to be their playmate,", weight: 1 },
+	{ value: " who played wineskin, hatchet with the children,", weight: 1 },
+	{ value: " who crawled into the dark machine,", weight: 1 },
   ],
 
   hundred_words: [
@@ -4223,6 +4227,8 @@ const tables = {
 	{ value: "${a:QuickNPC} has started collecting black pigs by the four hundred, red fish by the four hundred, and white chickens by the four hundred", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been seeing things no one else can see, like a face on the moon, in agony", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been begging any god or daemon who will listen to transform they and their wife into ${AnimalPest}s", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, has been dreaming of conquering the Combine Empire with an army of armored ostriches and towering war-giraffes", weight: 1 },
+	{ value: "a herd of mutilated horses with their lips, eyelids and tails hacked off have been spotted in the fields outside of town", weight: 1 },
   ],
 
   localtopic: [
@@ -4601,6 +4607,7 @@ const tables = {
 	{ value: "a subterranean ${severe_weather}", weight: 1 },
 	{ value: "a subterranean prison for criminals from Dimension ${Letters}", weight: 1 },
 	{ value: "fossilized sunlight from the Second Sun whose light shines no longer", weight: 1 },
+	{ value: "grim faces of mirthless stone", weight: 1 },
   ],
 
   mirage: [
@@ -5619,6 +5626,7 @@ const tables = {
 	{ value: "that's infested with ${trap_builder} that have been polymorphed into bats", weight: 1 },
 	{ value: "where ${a:magicusertype} draws the circle and prepares the blue fire", weight: 1 },
 	{ value: "where ${vancian_wizards} bottled the dreams of the sleeping wyrm ${dragon_name}", weight: 1 },
+	{ value: "where ${vancian_wizards} kept ${a:fairy_folk} captive to use its blood as ink for magic scrolls", weight: 1 },
   ],
 
   I_herd: [
@@ -6070,6 +6078,7 @@ const tables = {
 	{ value: "a camel that produces ten young is considered sacred", weight: 1 },
 	{ value: "the soul of each individual resides in a wild ${AnimalMainExpanded} and their two fates are intertwined", weight: 1 },
 	{ value: "actors always play to an empty house", weight: 1 },
+	{ value: "children are given to the nymphs of the river and returned to their parents at adolescence", weight: 1 },
   ],
 
   strangenoises: [
@@ -7217,6 +7226,7 @@ trap_location: [
 	{ value: "seven King's-daughters", weight: 1 },
 	{ value: "two dreamy philosophers from ${foreignland}${foreign_phrase}", weight: 1 },
 	{ value: "dwarf connoisseurs of the brave smells of different stones", weight: 1 },
+	{ value: "the Princesses of Moths", weight: 1 },
   ],
 
   urbn_subjectsingular: [
@@ -7403,6 +7413,7 @@ trap_location: [
 	{ value: "a wizard from the tomb-world Charn", weight: 1 },
 	{ value: "a teenage queen, half turned to stone,", weight: 1 },
 	{ value: "a barbarian scientist", weight: 1 },
+	{ value: "the Wizard of the ${uc:CompassDirectionPrimary}", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -13461,6 +13472,7 @@ door_type: [
     { value: "dryad-themed cafe where the waitresses are beautiful nymphs and sounds of birdsong match the sylvan decor", weight: 1 },
 	{ value: "vampire-themed pub with trick mirrors that don't reflect people and lots of blood-punned drink names", weight: 1 },
 	{ value: "restaurant with decent food, cheap ${alcohol} and the main attraction, a house band of ${humanoids} who play ${music_desc} tunes on ${MusicalInstrument} while their singer hypnotizes with ${a:vocal_range} voice", weight: 1 },
+	{ value: "arena where bets can be placed on fights between anyone and anything, as long as they are under 3 feet tall", weight: 1 },
   ],
   
   missing_thing_place: [
@@ -13715,6 +13727,7 @@ door_type: [
 	{ value: "the Chateau of the Black Fly", weight: 1 },
 	{ value: "the Ancient ${ancientpeople_singular} Treasure-House", weight: 1 },
 	{ value: "${classic_dungeons}", weight: 1 },
+	{ value: "the Throwaway Place", weight: 1 },
   ],
   
   pain_synonyms: [
@@ -14127,6 +14140,7 @@ door_type: [
 	{ value: "${a:AnimalBird} that has fed from the Prophet's ear", weight: 1 },
 	{ value: "a fierce war-stallion, trained to kick and bite", weight: 1 },
 	{ value: "${a:living_treasure_mimic_children} filled with heaven-smelling angel spoor", weight: 1 },
+	{ value: "a golden ${Weapons} and twelve golden piglets", weight: 1 },
   ],
   
   hallucination: [
@@ -14611,6 +14625,7 @@ door_type: [
 	{ value: "found in the lair of the great dragon ${dragon_name}", weight: 2 },
 	{ value: "buried near ${landmark}", weight: 2 },
 	{ value: "found in the closet of the Whore-Queen hidden amongst the ${duo_clothing_adj} ${duo_clothing} laid out in orderly rows", weight: 2 },
+	{ value: "found in the great chasm the ${ancientpeople} called the Throwaway Place", weight: 2 },
   ],
   
   alt_metals: [
