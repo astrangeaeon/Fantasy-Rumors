@@ -1314,6 +1314,7 @@ const tables = {
 	{ value: "hissing", weight: 1 },
 	{ value: "grinning", weight: 1 },
 	{ value: "smiling", weight: 1 },
+	{ value: "light", weight: 1 },
   ],
 
   dance: [
@@ -1818,7 +1819,8 @@ const tables = {
 	{ value: "${a:Colors} curtain on the ${floors} floor conceals ${a:door_type} door that can only be passed through ${door_opened}", weight: 1 },
 	{ value: "${a:door_type} locked door on the ${floors} floor can only be unlocked with a key ${key_location}", weight: 1 },
 	{ value: "${a:door_type} trapdoor on the ${floors} floor is hidden under a pool of ${liquid_cargo}", weight: 1 },
-	{ value: "${a:door_type} door on the ${floors} floor tells a tale in a thick ${ancientpeople_singular} accent of ${fd_tale} ", weight: 1 },
+	{ value: "${a:door_type} door on the ${floors} floor tells a tale in a thick ${ancientpeople_singular} accent of ${fd_tale}", weight: 1 },
+	{ value: "${a:door_type} door on the ${floors} floor forces visiters to walk into the massive jaws of ${a:AnimalTrophy} carved out of ${DecorativeStone}", weight: 1 },
   ],
 
 
@@ -2175,6 +2177,7 @@ const tables = {
 	{ value: "witch-lilies that bloom every ${fairy_number} years", weight: 1 },
 	{ value: "bottles of flavored smoke", weight: 1 },
 	{ value: "the black stones of the Temple", weight: 1 },
+	{ value: "the menstrual blood of witches", weight: 1 },
   ],
 
   excitingemployer: [
@@ -3510,6 +3513,7 @@ const tables = {
 	{ value: "a slobbering dog sphinx", weight: 1 },
 	{ value: "the King of the Sharks with ten sharks under him", weight: 1 },
 	{ value: "a wizard with control over the winds", weight: 1 },
+	{ value: "a seven-headed giant", weight: 1 },
   ],
 
   island_riches: [
@@ -3654,6 +3658,7 @@ const tables = {
 	{ value: "what the dead do not remember even when brought back to the upper world", weight: 1 },
 	{ value: "barbarian science", weight: 1 },
 	{ value: "the Mystery of the Pyramid, the Cube and the Sphere", weight: 1 },
+	{ value: "the void in the sky where no stars shine", weight: 1 },
   ],
 
   landmark: [
@@ -3961,6 +3966,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC},${claim_to_fame} keeps an ancient ${liquid_containers_personal} inscribed with lines from ${a:poem_types} about ${fd_tale} in their ${local_domestic_spaces}", weight: 1 },
 	{ value: "they say ${heroes_and_villains} retired to live anonymously as ${a:QuickNPCJob} in the village of ${village_names} after returning alone from ${random_dungeons}", weight: 1 },
 	{ value: "${po:FantasyName} grandfather always claimed he gained the ${animal_analogy_noun} he was renowned for after besting ${a:daemontype} daemon at ${a:annualcontest} in the nearby village of ${village_names}", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names} recently returned from a trip to the city of ${urbn_cityname} with news: ${domain_events}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -4229,6 +4235,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been begging any god or daemon who will listen to transform they and their wife into ${AnimalPest}s", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been dreaming of conquering the Combine Empire with an army of armored ostriches and towering war-giraffes", weight: 1 },
 	{ value: "a herd of mutilated horses with their lips, eyelids and tails hacked off have been spotted in the fields outside of town", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC}, dreamt last night they had charmed ${creepyvillain} into an abeyance of daydream and illusion", weight: 1 },
   ],
 
   localtopic: [
@@ -4661,6 +4668,8 @@ const tables = {
 	{ value: "due to a powerful enchantment emanating from ${a:DungeonObject} on the ${floors} floor, the ghouls and living skeletons here must be slain in a single blow, for further attacks merely invest them with new energy", weight: 1 },
 	{ value: "${monstertype} will experience extreme narcosis if wounded by a weapon of ${natural_metal_type}", weight: 1 },
 	{ value: "a strange ${WeirdFantasyMonster} made of ${alt_metals} from the ${uc:Letters} Dimension has grown obese gorging itself on the shadows ${obj_or_room}", weight: 1 },
+	{ value: "${a:daemontype} daemon is ontologically incapable of giving a gift; the wise avoid any such trafficking, but if commerce is necessary, instead of foolishly accepting, one should offer to buy it with ${exchangething} or negotiate to earn it through high deeds", weight: 1 },
+	{ value: "the ${monster_hybrid} abomination which guards the entrance is unable to resist the meat of ${a:AnimalSacrifice_adj} ${AnimalSacrifice}", weight: 1 },
   ],
   
   monster_hybrid: [
@@ -6273,6 +6282,8 @@ const tables = {
 	{ value: "the Book of Kings which details past and future lesser kings and high kings, kings of the north and kings of the south", weight: 1 },
 	{ value: "${a:Weapons} forged from starlight focused through a narrow hole", weight: 1 },
 	{ value: "${a:Weapons} forged by deep elves to wound the sun", weight: 1 },
+	{ value: "the great braided beard ritually passed down from one dwarf elder to the next in the great under-mountain halls of the ${dwarfclanname} Clan", weight: 1 },
+	{ value: "${a:Weapons} made from a cold metal daylight has never shone upon", weight: 1 },
   ],
 
   tombprotection: [
@@ -6364,6 +6375,10 @@ const tables = {
 	{ value: "a high silver sound and golden tintinnabulation", weight: 1 },
 	{ value: "a strong-jawed and ferocious ${AnimalDogBreed} whose bites get to the very inside of the bones", weight: 1 },
 	{ value: "bewigged skeletons, vain and fond of dancing", weight: 1 },
+	{ value: "the animated skeletons of bats", weight: 1 },
+	{ value: "ageless women with ${jewel_eyes} for eyes that slay men as the basilisk does", weight: 1 },
+	{ value: "white oozes, slimes and jellies", weight: 1 },
+	{ value: "a human-headed tiger", weight: 1 },
   ],
   
   
@@ -6375,6 +6390,7 @@ const tables = {
 	{ value: "a group of ${trap_builder} ${trap_builder_origin} have been worshipping the ${corpse_condition} ${god_funeral_body} of ${vancian_wizards} in ${a:DungeonRoom} on the ${floors} floor", weight: 2 },
 	{ value: "one of the ${trap_builder} ${trap_builder_origin} has been seen commanding ${undead_intangible}s with the aid of ${a:magicalcommonobject} they found ${obj_or_room} on the ${floors} floor", weight: 1 },
 	{ value: "a group of ${trap_builder} ${trap_builder_origin} have been venerating a floating ${Weapons} that kills whoever touches it ${obj_or_room} on the ${floors} floor", weight: 1 },
+	{ value: "an abstract chunk of ${MarbleTypes} marble on the ${floors} floor, if kissed, inspires one with knowledge useful for ${monster_manual_verb} ${huntingmonster}", weight: 1 },
   ],
   
   trap_builder: [
@@ -14661,6 +14677,7 @@ door_type: [
 	{ value: "a great castle has fallen down and a great forest has grown up, surely the work of god-magic", weight: 1 },
 	{ value: "the male children of the ${RoyalTitleFemale} have been transformed into ${AnimalBigCat} cubs", weight: 1 },
 	{ value: "a high edict from the king's spiritual advisor has forbidden the meeting places of ${RealGods} worshippers from being called churches or temples", weight: 1 },
+	{ value: "an epidemic of ${diseases} believed to have started in the ${uc:Jewel_singular} District and spread through the handling of silver coins has swept the entire city", weight: 1 },
   ],
   
   damaged_city_thing: [
@@ -14779,6 +14796,7 @@ door_type: [
 	{ value: "kingdom", weight: 1 },
 	{ value: "barony", weight: 1 },
 	{ value: "domain", weight: 1 },
+	{ value: "district", weight: 1 },
   ],
   //know the difference between a false false_monsters and a true
   false_monsters: [
