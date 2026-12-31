@@ -208,6 +208,7 @@ const tables = {
     { value: " with the hair of maidens", weight: 1 },
 	{ value: " stamped with a brand of ${tattoos}", weight: 1 },
 	{ value: " whose cries sound like a woman screaming", weight: 1 },
+	{ value: " with horns of glass", weight: 1 },
   ],
 
   sign: [
@@ -512,6 +513,8 @@ const tables = {
 	{ value: " who the naiads snatched to be their playmate,", weight: 1 },
 	{ value: " who played wineskin, hatchet with the children,", weight: 1 },
 	{ value: " who crawled into the dark machine,", weight: 1 },
+	{ value: " whose natural form was a blinding formless light,", weight: 1 },
+	{ value: " who ate Leviathan and Behemoth at the great feast of the last day of the Age of Miracles,", weight: 1 },
   ],
 
   hundred_words: [
@@ -557,6 +560,7 @@ const tables = {
 	{ value: "can be used in a ritual to summon ${trap_summon} or ${summon_item}, depending on the season", weight: 1 },
 	{ value: "is believed by ${vancian_wizards} to be a potent aid to ${magic_schools} spells", weight: 1 },
 	{ value: "is an ingredient in a powder whose stench is so strong it can wake the sleeping dead", weight: 1 },
+	{ value: "can make a tiger and a unicorn lay down together", weight: 1 },
   ],
 
   addiction: [
@@ -1626,6 +1630,7 @@ const tables = {
 	{ value: "Hina-of-the-Fire", weight: 1 },
 	{ value: "Stray Virassa", weight: 1 },
 	{ value: "Anna Jarvis of Philadelphia", weight: 1 },
+	{ value: "Early Charlie", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -2416,6 +2421,8 @@ const tables = {
 	{ value: "a clever damsel who vowed to cure her love's lycanthropy by blowing up the moon", weight: 1 },
 	{ value: "${a:QuickNPCJob} who went by mistake to the afterlife of ${AnimalCategory}", weight: 1 },
 	{ value: "a sorceress from ${foreignland} who turns her lovers into ${AnimalCategory} when she tires of them", weight: 1 },
+	{ value: "a land so unholy, those who wear a holy symbol can't even see it", weight: 1 },
+	{ value: "a great prince whose headless corpse ran three times around the palace before collapsing", weight: 1 },
   ],
 
   feature: [
@@ -2843,6 +2850,7 @@ const tables = {
 	{ value: "to recover the ${flag_color} ${flag_type} of the ${flag_provenance}${flag_extra} kept in the trophy chamber of ${a:humanoid} warlord", weight: 1 },
 	{ value: "to eat the Meat of Immortality, the Heart of the Goblin-Goddess", weight: 1 },
 	{ value: "to seek ${FantasyGods_noextra} who lives at the bottom of a pit", weight: 1 },
+	{ value: "to visit the Hell ${hell_names} and pray the devil for a mighty weapon", weight: 1 },
   ],
 
   heroname: [
@@ -3593,6 +3601,7 @@ const tables = {
 	{ value: "the ${AnimalFamiliar}-god ${FantasyGodName}", weight: 1 },
 	{ value: "the ${uc:Colors} Priests and ${uc:Jewel_singular}-wearers of ${foreign_adj}${foreignland}", weight: 1 },
 	{ value: "${dragon_name}, an elephant-dragon from distant ${foreignland}${foreign_phrase}", weight: 1 },
+	{ value: "a long-lived giant, said to have helped build the Combine Empire", weight: 1 },
   ],
 
   kinganimal: [
@@ -3659,6 +3668,7 @@ const tables = {
 	{ value: "barbarian science", weight: 1 },
 	{ value: "the Mystery of the Pyramid, the Cube and the Sphere", weight: 1 },
 	{ value: "the void in the sky where no stars shine", weight: 1 },
+	{ value: "the curious language of brooks and rivers", weight: 1 },
   ],
 
   landmark: [
@@ -3890,6 +3900,7 @@ const tables = {
 	{ value: "glowing ${Jewels} in the floor, walls and ceiling", weight: 1 },
 	{ value: "pulsing, blood-colored lamps", weight: 1 },
 	{ value: "torches that can only be extinguished by the blood of ${humanoids}", weight: 1 },
+	{ value: "a blinding formless light", weight: 1 },
   ],
 
   Local: [
@@ -3956,7 +3967,7 @@ const tables = {
 	{ value: "the grudge between ${vancian_wizards} and ${vancian_wizards} originated ${historicalage}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been described as having the ${animal_analogy_noun} of ${a:animal_analogy_subject}", weight: 1 },
 	{ value: "the locals still tell tales of the deeds and exploits of the heroes of an earlier age, like when ${heroes_and_villains} ${tale_of_old}", weight: 1 },
-	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, believes cities like ${urbn_cityname} are desperate warrens peopled solely by worshippers of gold and stranglers of the weak", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, believes cities like ${urbn_cityname} are desperate warrens peopled solely by silk-garbed worshippers of gold and stranglers of the weak", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been known to ${mindaltering} at ${boundary_times} in their ${local_domestic_spaces} to make theosophical ventures into the garden of esoteric knowledge", weight: 1 },
 	{ value: "${a:fairy_folk} fell in love with ${a:QuickNPCJob} and carried them off to the enchanted ${otherworld_names}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names}, found a cave with seven sleeping men attired like ancient ${ancientpeople} in ${duo_clothing_adj} ${Colors} ${duo_clothing}; when they tried to disrobe one of them, their arm withered", weight: 1 },
@@ -3967,6 +3978,8 @@ const tables = {
 	{ value: "they say ${heroes_and_villains} retired to live anonymously as ${a:QuickNPCJob} in the village of ${village_names} after returning alone from ${random_dungeons}", weight: 1 },
 	{ value: "${po:FantasyName} grandfather always claimed he gained the ${animal_analogy_noun} he was renowned for after besting ${a:daemontype} daemon at ${a:annualcontest} in the nearby village of ${village_names}", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC} from the village of ${village_names} recently returned from a trip to the city of ${urbn_cityname} with news: ${domain_events}", weight: 1 },
+	{ value: "the ${humanoid_young} play at courting each other with ${a:dance_adj} ${dance_type} called ${dance_name} that often involves ${dance_prop}", weight: 1 },
+	{ value: "${FantasyName}, ${a:QuickNPCDescriptor} ${humanoid}, found a field of magic stones that ${magic_stone_property}", weight: 1 },
   ],
   
   local_obtain_art: [
@@ -4076,6 +4089,7 @@ const tables = {
 	{ value: "wrestle the Hag, who is Old Age, and win", weight: 1 },
 	{ value: "learn to eat jellyfish with chopsticks", weight: 1 },
 	{ value: "thatch their roof with the golden feathers of the o-o bird", weight: 1 },
+	{ value: "eat Leviathan and Behemoth at the great feast of the last day", weight: 1 },
   ],
 
   local_racist: [
@@ -5707,6 +5721,7 @@ const tables = {
 	{ value: "the horseshoe reef of jagged black rocks", weight: 1 },
 	{ value: "the eastern waters where the islands drift around like lazy clouds", weight: 1 },
 	{ value: "the Sand Gyre, a dangerous eddy", weight: 1 },
+	{ value: "one of the twelve vile vortexes that plague the world's seas", weight: 1 },
   ],
 
   seaterror: [
@@ -6779,6 +6794,7 @@ trap_location: [
 	{ value: "some call ${urbn_cityname} the ${uc:Jewel_singular} of the ${uc:CompassDirectionPrimary}; others call it the ${tc:Smells_Bad}", weight: 1 },
 	{ value: "all the ${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} called ${dance_name} that often involves ${dance_prop}", weight: 1 },
 	{ value: "an ancient ${ancientpeople_singular} ${liquid_containers_personal} painted with scenes from a story about ${fd_tale} recently surfaced in a vendor's tent on ${urbn_street_names}", weight: 3 },
+	{ value: "the citizens of ${urbn_cityname} believe their home the greatest city in the world, so great that it casts a double-shadow, having both an infernal and celestial counterpart", weight: 1 },
   ],
 
    urbn_traders: [
@@ -7430,6 +7446,7 @@ trap_location: [
 	{ value: "a teenage queen, half turned to stone,", weight: 1 },
 	{ value: "a barbarian scientist", weight: 1 },
 	{ value: "the Wizard of the ${uc:CompassDirectionPrimary}", weight: 1 },
+	{ value: "the silent brother of ${ntc}", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -7880,6 +7897,7 @@ trap_location: [
 	{ value: "marks a plot of land where fallen trees lay undecayed, where nature's works are stopt", weight: 1 },
 	{ value: "marks where a group of ${huntingmonster}, blessed by the ${AnimalFamiliar}-god ${FantasyGodName}, make their home", weight: 1 },
 	{ value: "marks where an atavistic tribe of ${trap_builder}, ignorant of how to start a fire, drag burning logs with them wherever they go", weight: 1 },
+	{ value: "marks the border of a field of magic stones that ${magic_stone_property} called ${po:vancian_wizards} Garth", weight: 1 },
   ],
 
   wilds_hook2: [
@@ -10192,6 +10210,7 @@ trap_location: [
 	{ value: " who can recite the ${poem_types} '${ballad_titles}',", weight: 1 },
 	{ value: " who has friends in every village from ${landmark} to ${landmark},", weight: 1 },
 	{ value: " who composed ${a:poem_types} celebrating ${ntc},", weight: 1 },
+	{ value: " who comes from a long and venerable line of well-respected ${QuickNPCJobExotic}s,", weight: 1 },
   ],
   
   pet_adj: [
@@ -12554,6 +12573,7 @@ ship_type: [
 	{ value: "Crossing the Border", weight: 1 },
 	{ value: "Jewels for Eyes, a Cape of Human Ears", weight: 1 },
 	{ value: "Sword Maiden, Axe Maiden, Spear Maiden", weight: 1 },
+	{ value: "Deirdre Sees the Raven", weight: 1 },
   ],
   
   
@@ -14128,6 +14148,7 @@ door_type: [
 	{ value: "a vial of ${fairy_folk_female} tears", weight: 1 },
 	{ value: "a volume from the magnificent library of ${vancian_wizards}, popularly believed to be located in the belly of Kuna Loa the Long Eel, called the '${book_titles}'", weight: 1 },
 	{ value: "${thingbeyond} from ${placebeyond}", weight: 1 },
+	{ value: "the church bells which drove the fairies and dwarfs and ${huntingmonster} out of ${foreign_adj}${foreignland}${foreign_phrase}", weight: 1 },
   ],
   
   fetch_quest_reward: [
@@ -15171,6 +15192,22 @@ door_type: [
 	{ value: "illusion", weight: 1 },
 	{ value: "evocation", weight: 1 },
 	{ value: "necromancy", weight: 1 },
+  ],
+  //found a field of magic stones that xxx
+  magic_stone_property: [
+    { value: "glow ${Colors} under starlight", weight: 1 },
+	{ value: "grow gradually when unobserved", weight: 1 },
+	{ value: "grow coarse hair", weight: 1 },
+	{ value: "bleed if punctured", weight: 1 },
+	{ value: "are shaped like ${shapes}", weight: 1 },
+	{ value: "mimic ${strangenoises}", weight: 1 },
+	{ value: "float slightly off the ground", weight: 1 },
+	{ value: "are invisible", weight: 1 },
+	{ value: "weigh much more than they would appear", weight: 1 },
+	{ value: "rebuke the hammer and chisel", weight: 1 },
+	{ value: "flinch from fire and shirk from water", weight: 1 },
+	{ value: "can be shaped like clay by the hands of ${a:humanoid}", weight: 1 },
+	{ value: "can heal a grevious wound", weight: 1 },
   ],
   
   //urbn subject single whose missingthing is trapped in missingthing place
