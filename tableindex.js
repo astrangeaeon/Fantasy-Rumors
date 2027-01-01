@@ -183,6 +183,7 @@ const tables = {
 	{ value: " where disputes are resolved by battling trained ${AnimalReptile}s", weight: 1 },
 	{ value: " where the elephants practice surgery by pulling spears and arrows out of wounded men", weight: 1 },
 	{ value: " where wyverns and hydras search at night for each other's eggs", weight: 1 },
+	{ value: " where the birds sing queer unrecognizable songs", weight: 1 },
   ],
 
   herdwith: [
@@ -515,6 +516,9 @@ const tables = {
 	{ value: " who crawled into the dark machine,", weight: 1 },
 	{ value: " whose natural form was a blinding formless light,", weight: 1 },
 	{ value: " who ate Leviathan and Behemoth at the great feast of the last day of the Age of Miracles,", weight: 1 },
+	{ value: " who died spent and ancient at the age of twenty,", weight: 1 },
+	{ value: " who built seven adjoining palaces, each devoted to pleasures of a different sense,", weight: 1 },
+	{ value: " who took ${a:fairy_folk_female} as a lover,", weight: 1 },
   ],
 
   hundred_words: [
@@ -979,6 +983,7 @@ const tables = {
 	{ value: "ancient ${ancientpeople_singular} ${historical_object_category_plural}", weight: 1 },
 	{ value: "peculiar ${shapes3d}-shaped ${Jewels}, all that's left of the fantastic jewel-studded spires the ${ancientpeople} built in imitation of paradise", weight: 1 },
 	{ value: "the relics of executed ${criminals}", weight: 1 },
+	{ value: "the first ${flowers_singular} of each spring beginning ${alcohol_vintage}", weight: 1 },
   ],
 
   construction_help: [
@@ -1135,6 +1140,7 @@ const tables = {
 	{ value: "the Stone Who Gets Blood From Men", weight: 1 },
 	{ value: "Kuna Loa the Long Eel", weight: 1 },
 	{ value: "the Goddess Who Lives In a Pit", weight: 1 },
+	{ value: "the Seven Eyes of Kumarbi", weight: 1 },
   ],
 
   criminals: [
@@ -1631,6 +1637,7 @@ const tables = {
 	{ value: "Stray Virassa", weight: 1 },
 	{ value: "Anna Jarvis of Philadelphia", weight: 1 },
 	{ value: "Early Charlie", weight: 1 },
+	{ value: "Lad of Yamm", weight: 1 },
   ],
 
   deadadventurerloot: [
@@ -1826,6 +1833,7 @@ const tables = {
 	{ value: "${a:door_type} trapdoor on the ${floors} floor is hidden under a pool of ${liquid_cargo}", weight: 1 },
 	{ value: "${a:door_type} door on the ${floors} floor tells a tale in a thick ${ancientpeople_singular} accent of ${fd_tale}", weight: 1 },
 	{ value: "${a:door_type} door on the ${floors} floor forces visiters to walk into the massive jaws of ${a:AnimalTrophy} carved out of ${DecorativeStone}", weight: 1 },
+	{ value: "beyond a translucent crystal door, supposedly locked by ${vancian_wizards}, can be seen black space and distant stars", weight: 1 },
   ],
 
 
@@ -2183,6 +2191,7 @@ const tables = {
 	{ value: "bottles of flavored smoke", weight: 1 },
 	{ value: "the black stones of the Temple", weight: 1 },
 	{ value: "the menstrual blood of witches", weight: 1 },
+	{ value: "foul-smelling chaos mushrooms", weight: 1 },
   ],
 
   excitingemployer: [
@@ -2811,6 +2820,7 @@ const tables = {
 	{ value: "their soul was split into three ${Jewels} that lay scattered among the hoard of the great ${monsterdragontype} drake ${dragon_name}", weight: 1 },
 	{ value: "now waits breathless and undreaming", weight: 1 },
 	{ value: "returned to find their lovers dead, their children old and their deeds forgotten", weight: 1 },
+	{ value: "now lives exiled on Green Sands Island where the people speak through hisses like the cave serpents they eat", weight: 1 },
   ],
 
   hero_goal: [
@@ -2851,6 +2861,7 @@ const tables = {
 	{ value: "to eat the Meat of Immortality, the Heart of the Goblin-Goddess", weight: 1 },
 	{ value: "to seek ${FantasyGods_noextra} who lives at the bottom of a pit", weight: 1 },
 	{ value: "to visit the Hell ${hell_names} and pray the devil for a mighty weapon", weight: 1 },
+	{ value: "to see the true face of the Lamia", weight: 1 },
   ],
 
   heroname: [
@@ -3361,6 +3372,7 @@ const tables = {
 	{ value: "where all share the same evil dream of two serpents intertwined, ${a:AnimalPest} with the voice of a man, a blood-stained ${duo_clothing_singular} and a talking ${magicalcommonobject}", weight: 1 },
 	{ value: "where a choir of ${AnimalBird}s sing the song that conjures up the storm", weight: 1 },
 	{ value: "with an inscription carved in huge letters on the cliff facing the bay: '${tc:AnimalMainExpanded} Island / Discovered by ${FantasyNameMale} X / King of ${foreignland} / ${tomb_anecdote} etc. / in the ${ordinal} / year of his reign / Here, as we suppose, the Lord ${FantasyLastName} / had his death'", weight: 1 },
+	{ value: "where sea-dragons come onto the beaches to mate once every century", weight: 1 },
   ],
 
   island_bound: [
@@ -3557,7 +3569,7 @@ const tables = {
     { value: "the Mysteries of the Cabiri carved into walls of living rock", weight: 1 },
     { value: "the nest of the World Toad, who keeps an entire dimension in its mouth", weight: 1 },
     { value: "the Table of the Sun", weight: 1 },
-    { value: "vast fields of ${Jewels}", weight: 1 },
+    { value: "vast fields of carnivorous ${Jewels}", weight: 1 },
 	{ value: "a herd of zebra whose striped coats are a map of ${random_dungeons}", weight: 1 },
 	{ value: "a ten-colored stone", weight: 1 },
 	{ value: "a globe of fire with a human face within it", weight: 1 },
@@ -4090,6 +4102,7 @@ const tables = {
 	{ value: "learn to eat jellyfish with chopsticks", weight: 1 },
 	{ value: "thatch their roof with the golden feathers of the o-o bird", weight: 1 },
 	{ value: "eat Leviathan and Behemoth at the great feast of the last day", weight: 1 },
+	{ value: "cultivate ${a:flowers_singular} that sings in three octaves", weight: 1 },
   ],
 
   local_racist: [
@@ -4250,6 +4263,7 @@ const tables = {
 	{ value: "${FantasyName}, ${a:QuickNPC}, has been dreaming of conquering the Combine Empire with an army of armored ostriches and towering war-giraffes", weight: 1 },
 	{ value: "a herd of mutilated horses with their lips, eyelids and tails hacked off have been spotted in the fields outside of town", weight: 1 },
 	{ value: "${FantasyName}, ${a:QuickNPC}, dreamt last night they had charmed ${creepyvillain} into an abeyance of daydream and illusion", weight: 1 },
+	{ value: "the trees in the nearby forest have developed blood-curdling screams when they experience the pain of an ax or saw", weight: 1 },
   ],
 
   localtopic: [
@@ -4544,6 +4558,7 @@ const tables = {
 	{ value: "${a:Jewel_singular} that can hold many objects, which appear as miniature versions within", weight: 1 },
 	{ value: "the legendary ${BladedWeapons_Sword} that rusted the instant ${ntc} broke their vow of ${vows} but still holds some small fairy magic", weight: 1 },
 	{ value: "a beautiful and sacred calumet", weight: 1 },
+	{ value: "${a:liquid_containers_personal} that when placed against the ear sounds like ${strangenoises}", weight: 1 },
   ],
 
   membership: [
@@ -5201,6 +5216,7 @@ const tables = {
 	{ value: "${vancian_wizards} captured the secret lore of ${knowledgething} in a book with ${Metallic} pages in a dream they had after celebrating ${holiday}", weight: 1 },
 	{ value: "The ${uc:prophetic_visionary} of ${urbn_cityname} revealed that the ${prophecyartifact}, a powerful artifact, can be found in the once glorious city of ${urbn_cityname}, its ruins crawling with ${huntingmonster} and ${undead_intangible}s now", weight: 2 },
 	{ value: "The Grand Magician of ${urbn_cityname} challenged ${vancian_wizards} to wizard-duel; afterwards, all that remained of their tower was ${deadlootmisc}", weight: 2 },
+	{ value: "In the books of the future it is written that a tower ${ruinedtower} sprouting from the ${landscape_types_basic} outside the city of ${urbn_cityname} is the first omen of the advent of ${creepyvillain}", weight: 1 },
 
   ],
 
@@ -5407,6 +5423,7 @@ const tables = {
 	{ value: "they punish strangers the same way they martyred Saint ${SaintName}, who was ${martyrdom}", weight: 2 },
 	{ value: "confessions drawn from Fire Torture are weighted less than confessions drawn from Blade or Blood Torture", weight: 1 },
 	{ value: "those accused of wizardism are left out for the imp Vinegar Tom to take his share", weight: 1 },
+	{ value: "the crime of shoelessness is punished by ${punishment}", weight: 1 },
   ],
 
   punishment: [
@@ -5462,6 +5479,9 @@ const tables = {
 	{ value: "being made to carry bags of soil and clay", weight: 1 },
 	{ value: "being auctioned off by the state to buyers from foreign lands", weight: 1 },
 	{ value: "39 lashes and no more", weight: 1 },
+	{ value: "a punishment worse than fire and iron could inflict", weight: 1 },
+	{ value: "toe amputation", weight: 1 },
+	{ value: "being tossed into the pit of the warrior-devouring Grendel", weight: 1 },
   ],
 
   rm: [
@@ -5613,6 +5633,7 @@ const tables = {
     { value: "First Gardener", weight: 1 },
 	{ value: "Minister of Perfect Pleasures", weight: 1 },
     { value: "Counselor of Just Torments", weight: 1 },
+	{ value: "Master of the Talismans", weight: 1 },
   ],
 
   ruinedtower: [
@@ -5650,6 +5671,7 @@ const tables = {
 	{ value: "where ${a:magicusertype} draws the circle and prepares the blue fire", weight: 1 },
 	{ value: "where ${vancian_wizards} bottled the dreams of the sleeping wyrm ${dragon_name}", weight: 1 },
 	{ value: "where ${vancian_wizards} kept ${a:fairy_folk} captive to use its blood as ink for magic scrolls", weight: 1 },
+	{ value: "where the unnatural cold can only be dispersed by burning mummies looted from deep catacombs for warmth", weight: 1 },
   ],
 
   I_herd: [
@@ -6394,6 +6416,7 @@ const tables = {
 	{ value: "ageless women with ${jewel_eyes} for eyes that slay men as the basilisk does", weight: 1 },
 	{ value: "white oozes, slimes and jellies", weight: 1 },
 	{ value: "a human-headed tiger", weight: 1 },
+	{ value: "bearded war rats", weight: 1 },
   ],
   
   
@@ -6795,6 +6818,7 @@ trap_location: [
 	{ value: "all the ${humanoid_young} in ${urbn_cityname} have gone crazy over ${a:dance_adj} ${dance_type} called ${dance_name} that often involves ${dance_prop}", weight: 1 },
 	{ value: "an ancient ${ancientpeople_singular} ${liquid_containers_personal} painted with scenes from a story about ${fd_tale} recently surfaced in a vendor's tent on ${urbn_street_names}", weight: 3 },
 	{ value: "the citizens of ${urbn_cityname} believe their home the greatest city in the world, so great that it casts a double-shadow, having both an infernal and celestial counterpart", weight: 1 },
+	{ value: "${urbn_cityname} has become hard to find since it was shrunk by ${vancian_wizards}; its once towering walls are now a mere 30 inches high", weight: 1 },
   ],
 
    urbn_traders: [
@@ -7447,6 +7471,7 @@ trap_location: [
 	{ value: "a barbarian scientist", weight: 1 },
 	{ value: "the Wizard of the ${uc:CompassDirectionPrimary}", weight: 1 },
 	{ value: "the silent brother of ${ntc}", weight: 1 },
+	{ value: "a lad of Yamm", weight: 1 },
   ],
 
   urbn_subjectverb: [
@@ -11702,6 +11727,8 @@ celebration_type: [
 	{ value: "nymph", weight: 1 },
 	{ value: "swan-may", weight: 1 },
 	{ value: "dryad", weight: 1 },
+	{ value: "harpy", weight: 1 },
+	{ value: "mermaid", weight: 1 },
   ],
   
   fairy_folk_named: [
@@ -12201,6 +12228,7 @@ vehicle: [
 	{ value: "from the bottom of the ocean", weight: 1 },
 	{ value: "from a terrible river in ${foreign_adj}${foreignland} that dissolves glass, stone, pottery and gold", weight: 1 },
 	{ value: "from the netherwaters on which the entire world floats", weight: 1 },
+	{ value: "from a secret lake that still contains waters from the Great Flood", weight: 1 },
   ],
   
   exotic_water_types: [
@@ -13424,6 +13452,7 @@ door_type: [
 	{ value: "to have trained ${AnimalSimian}s that dance ${dance}", weight: 1 },
 	{ value: "to have a well that draws elf blood from the river that runs beneath the world", weight: 1 },
 	{ value: "to have been installed with nightingale floors", weight: 1 },
+	{ value: "to have a secret submerged door in a moat ${castle_moat}", weight: 1 },
   ],
   
   castle_moat: [
@@ -13581,6 +13610,7 @@ door_type: [
 	{ value: "Wild Rose Valley", weight: 1 },
 	{ value: "Rainsquall", weight: 1 },
 	{ value: "Child's Ercall", weight: 1 },
+	{ value: "Brightspoon", weight: 1 },
   ],
   
    flowers_singular: [
@@ -13764,6 +13794,7 @@ door_type: [
 	{ value: "the Ancient ${ancientpeople_singular} Treasure-House", weight: 1 },
 	{ value: "${classic_dungeons}", weight: 1 },
 	{ value: "the Throwaway Place", weight: 1 },
+	{ value: "the Tomb of the Old Dwarfish Kingwife", weight: 1 },
   ],
   
   pain_synonyms: [
@@ -13917,6 +13948,7 @@ door_type: [
 	{ value: "${humanoids} bringing a tribute of ${Jewels} to the Queen of the ${tc:huntingmonster}", weight: 1 },
 	{ value: "chained ${humanoids} having their spirits offered up in sacrifice to ${creepyvillain}", weight: 1 },
 	{ value: "the legendary city of ${urbn_cityname} being overrun by ${flag_extra_animal_adj} ${herdanimal} and bearded ${violent_profession_plural} clad in archaic armor", weight: 1 },
+	{ value: "workers forging massive spears to launch into the hearts of gods/stars", weight: 1 },
   ],
   
   hiero_a: [
@@ -14007,6 +14039,7 @@ door_type: [
 	{ value: "the Recognizer", weight: 1 },
 	{ value: "the Warlock of Firetop Mountain", weight: 1 },
 	{ value: "Pi, King Ola's wizard", weight: 1 },
+	{ value: "Athtar the Awesome", weight: 1 },
   ],
   
   handwriting: [
@@ -14178,6 +14211,7 @@ door_type: [
 	{ value: "a fierce war-stallion, trained to kick and bite", weight: 1 },
 	{ value: "${a:living_treasure_mimic_children} filled with heaven-smelling angel spoor", weight: 1 },
 	{ value: "a golden ${Weapons} and twelve golden piglets", weight: 1 },
+	{ value: "the preserved 'corpse' of ${a:fairy_folk_female}", weight: 1 },
   ],
   
   hallucination: [
@@ -14272,6 +14306,7 @@ door_type: [
 	{ value: "${landmark}", weight: 1 },
 	{ value: "a badly neglected ${aristocratic_home} in the wilds, where screech-owls nest", weight: 1 },
 	{ value: "an underground water-cave said to house the ${prophecyartifact}", weight: 1 },
+	{ value: "a Pavilion neither in the Sky nor on the Earth", weight: 1 },
   ],
   
   tax_table: [
@@ -14391,6 +14426,7 @@ door_type: [
 	{ value: "a beautiful flame spirit kissing Prince Axum", weight: 1 },
 	{ value: "distraught King Half searching through a forest of ghosts at night", weight: 1 },
 	{ value: "Saint ${SaintName} hanging themselves with a tattered belt", weight: 1 },
+	{ value: "Adapa breaking the wing of the South Wind", weight: 1 },
   ],
   
   boyorgirl: [
@@ -14457,7 +14493,7 @@ door_type: [
 	{ value: "a being of pure light", weight: 1 },
 	{ value: "a being of pure darkness", weight: 1 },
 	{ value: "${a:severe_weather} given vaguely human form", weight: 1 },
-	{ value: "a hideous, horribly wise, ${Colors} slime", weight: 1 },
+	{ value: "a hideous, horribly wise, horribly old ${Colors} slime", weight: 1 },
 	{ value: "an enormous floating ${Colors} ${shapes3d}", weight: 1 },
 	{ value: "a monstrously large ${AnimalBird}", weight: 1 },
   ],
@@ -14876,6 +14912,10 @@ door_type: [
 	{ value: "'Gods may enter, men may not'", weight: 1 },
 	{ value: "'the mana house is at ${foreignland}, the drum house is at ${foreignland}'", weight: 1 },
 	{ value: "'the houses at Lima Loa stand, but there are no people'", weight: 1 },
+	{ value: "'the spirit of the Age is the spirit of the beer cellar'", weight: 1 },
+	{ value: "'no one is on the side of the People, not even the People themselves'", weight: 1 },
+	{ value: "'it won't always be the Saturnalia'", weight: 1 },
+	{ value: "'enjoy yourself; it's later than you think'", weight: 1 },
   ],
   
   corpse_condition: [
